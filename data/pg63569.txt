@@ -10,8 +10,6 @@ CONCLUDED
 BY
 L. OULTON
 
-[Illustration: Logo]
-
 D. APPLETON AND COMPANY NEW YORK :: :: :: MCMXXIII
 
 COPYRIGHT, 1923, BY D. APPLETON AND COMPANY
@@ -20,7 +18,7 @@ PRINTED IN THE UNITED STATES OF AMERICA
 
 PREFACE
 
-This work was left by its author, a fragment without a name, in so elementary a state as not even to be divided into chapters, and some obscurities and inaccuracies of expression may be observed in it which the author would probably have corrected. The original manuscript is the property of my sister, Miss Austen, by whose permission it is now published. I have called it _The Watsons_, for the sake of having a title by which to designate it. Two questions may be asked concerning it. When was it written? And, why was it never finished? I was unable to answer the first question, so long as I had only the internal evidence of the style to guide me. I felt satisfied, indeed, that it did not belong to that early class of her writings which are mentioned at page 46 of the _Memoir_, but rather bore marks of her more mature style, though it had never been subjected to the filing and polishing process by which she was accustomed to impart a high finish to her published works. At last, on a close inspection of the original manuscript, the water-marks of 1803 and 1804 were found in the paper on which it was written. It is therefore probable that it was composed at Bath, before she ceased to reside there in 1805. This would place the date a few years later than the composition, but earlier than the publication of _Sense and Sensibility_, and _Pride and Prejudice_. To the second question, why was it never finished? I can give no satisfactory answer. I think it will be generally admitted that there is much in it which promised well; that some of the characters are drawn with her wonted vigour, and some with a delicate discrimination peculiarly her own; and that it is rich in her especial power of telling the story, and bringing out the characters by conversation rather than by description. It could not have been broken up for the purpose of using the materials in another fabric; for, with the exception of Mrs. Robert Watson, in whom a resemblance to the future Mrs. Elton is very discernible, it would not be easy to trace much resemblance between this and any of her subsequent works. She must have felt some regret at leaving Tom Musgrave's character incomplete; yet he never appears elsewhere. My own idea is, but it is only a guess, that the author became aware of the evil of having placed her heroine too low, in such a position of poverty and obscurity as, though not necessarily connected with vulgarity, has a sad tendency to degenerate into it; and, therefore, like a singer who has begun on too low a note, she discontinued the strain. It was an error of which she was likely to become more sensible, as she grew older and saw more of Society; certainly she never repeated it by placing the heroine of any subsequent work under circumstances likely to be unfavourable to the refinement of a lady.
+This work was left by its author, a fragment without a name, in so elementary a state as not even to be divided into chapters, and some obscurities and inaccuracies of expression may be observed in it which the author would probably have corrected. The original manuscript is the property of my sister, Miss Austen, by whose permission it is now published. I have called it The Watsons, for the sake of having a title by which to designate it. Two questions may be asked concerning it. When was it written? And, why was it never finished? I was unable to answer the first question, so long as I had only the internal evidence of the style to guide me. I felt satisfied, indeed, that it did not belong to that early class of her writings which are mentioned at page 46 of the Memoir, but rather bore marks of her more mature style, though it had never been subjected to the filing and polishing process by which she was accustomed to impart a high finish to her published works. At last, on a close inspection of the original manuscript, the water-marks of 1803 and 1804 were found in the paper on which it was written. It is therefore probable that it was composed at Bath, before she ceased to reside there in 1805. This would place the date a few years later than the composition, but earlier than the publication of Sense and Sensibility, and Pride and Prejudice. To the second question, why was it never finished? I can give no satisfactory answer. I think it will be generally admitted that there is much in it which promised well; that some of the characters are drawn with her wonted vigour, and some with a delicate discrimination peculiarly her own; and that it is rich in her especial power of telling the story, and bringing out the characters by conversation rather than by description. It could not have been broken up for the purpose of using the materials in another fabric; for, with the exception of Mrs. Robert Watson, in whom a resemblance to the future Mrs. Elton is very discernible, it would not be easy to trace much resemblance between this and any of her subsequent works. She must have felt some regret at leaving Tom Musgrave's character incomplete; yet he never appears elsewhere. My own idea is, but it is only a guess, that the author became aware of the evil of having placed her heroine too low, in such a position of poverty and obscurity as, though not necessarily connected with vulgarity, has a sad tendency to degenerate into it; and, therefore, like a singer who has begun on too low a note, she discontinued the strain. It was an error of which she was likely to become more sensible, as she grew older and saw more of Society; certainly she never repeated it by placing the heroine of any subsequent work under circumstances likely to be unfavourable to the refinement of a lady.
 
 J. E. AUSTEN LEIGH
 
@@ -38,7 +36,7 @@ As they splashed along the dirty lane Miss Watson thus instructed and cautioned 
 
 "A young man of very good fortune, quite independent, and remarkably agreeable, an universal favourite wherever he goes. Most of the girls hereabouts are in love with him, or have been. I believe I am the only one among them that have escaped with a whole heart; and yet I was the first he paid attention to when he came into this country six years ago; and very great attention did he pay me. Some people say that he has never seemed to like any girl so well since, though he is always behaving in a particular way to one or another."
 
-"And how came _your_ heart to be the only cold one?" asked Emma, smiling.
+"And how came your heart to be the only cold one?" asked Emma, smiling.
 
 "There was a reason for that," replied Miss Watson, changing colour. "I have not been very well used among them, Emma. I hope you will have better luck."
 
@@ -48,7 +46,7 @@ As they splashed along the dirty lane Miss Watson thus instructed and cautioned 
 
 A sigh accompanied these words, which Emma respected in silence. But her sister, after a short pause, went on.
 
-"You will naturally ask why it did not take place, and why he is married to another woman, while I am still single. But you must ask him--not me--you must ask Penelope. Yes, Emma, Penelope was at the bottom of it all. She thinks everything fair for a husband. I trusted her: she set him against me, with a view of gaining him herself, and it ended in his discontinuing his visits, and, soon after, marrying somebody else. Penelope makes light of her conduct, but _I_ think such treachery very bad. It has been the ruin of my happiness. I shall never love any man as I loved Purvis. I do not think Tom Musgrave should be named with him in the same day."
+"You will naturally ask why it did not take place, and why he is married to another woman, while I am still single. But you must ask him--not me--you must ask Penelope. Yes, Emma, Penelope was at the bottom of it all. She thinks everything fair for a husband. I trusted her: she set him against me, with a view of gaining him herself, and it ended in his discontinuing his visits, and, soon after, marrying somebody else. Penelope makes light of her conduct, but I think such treachery very bad. It has been the ruin of my happiness. I shall never love any man as I loved Purvis. I do not think Tom Musgrave should be named with him in the same day."
 
 "You quite shock me by what you say of Penelope," said Emma. "Could a sister do such a thing? Rivalry, treachery between sisters! I shall be afraid of being acquainted with her. But I hope it was not so; appearances were against her."
 
@@ -72,7 +70,7 @@ Emma shook her head in acquiescence.
 
 "I am sorry for her anxieties," said Emma, "but I do not like her plans or her opinions. I shall be afraid of her. She must have too masculine and bold a temper. To be so bent on marriage--to pursue a man merely for the sake of situation, is a sort of thing that shocks me; I cannot understand it. Poverty is a great evil; but to a woman of education and feeling it ought not, it cannot be, the greatest. I would rather be teacher at a school--and I can think of nothing worse--than marry a man I did not like."
 
-"I would rather do anything than be teacher at a school," said her sister. "_I_ have been at school, Emma, and know what a life they lead; _you_ never have. I should not like marrying a disagreeable man any more than yourself, but I do not think there _are_ many very disagreeable men; I think I could like any good-humoured man with a comfortable income. I suppose my aunt brought you up to be rather refined."
+"I would rather do anything than be teacher at a school," said her sister. "I have been at school, Emma, and know what a life they lead; you never have. I should not like marrying a disagreeable man any more than yourself, but I do not think there are many very disagreeable men; I think I could like any good-humoured man with a comfortable income. I suppose my aunt brought you up to be rather refined."
 
 "Indeed, I do not know. My conduct must tell you how I have been brought up. I am no judge of it myself. I cannot compare my aunt's method with any other person's, because I know no other."
 
@@ -92,9 +90,9 @@ Emma shook her head in acquiescence.
 
 "No, indeed, I dislike and despise him."
 
-"Dislike and despise Tom Musgrave! No, _that_ you never can. I defy you not to be delighted with him if he takes notice of you. I hope he will dance with you, and I daresay he will, unless the Osbornes come with a large party, and then he will not speak to anybody else."
+"Dislike and despise Tom Musgrave! No, that you never can. I defy you not to be delighted with him if he takes notice of you. I hope he will dance with you, and I daresay he will, unless the Osbornes come with a large party, and then he will not speak to anybody else."
 
-"He seems to have most engaging manners!" said Emma. "Well, we shall see how irresistible Mr. Tom Musgrave and I find each other. I suppose I shall know him as soon as I enter the ball-room: he _must_ carry some of his charms in his face."
+"He seems to have most engaging manners!" said Emma. "Well, we shall see how irresistible Mr. Tom Musgrave and I find each other. I suppose I shall know him as soon as I enter the ball-room: he must carry some of his charms in his face."
 
 "You will not find him in the ball-room, I can tell you; you will go early, that Mrs. Edwards may get a good place by the fire, and he never comes till late; if the Osbornes are coming, he will wait in the passage and come in with them. I should like to look in upon you, Emma. If it was but a good day with my father, I would wrap myself up, and James should drive me over as soon as I had made tea for him, and I should be with you by the time the dancing began."
 
@@ -118,7 +116,7 @@ Emma expressed her gratitude, and for a few minutes they jogged on in silence. E
 
 "Is Sam attached to Miss Edwards?"
 
-"Did not you know _that_?"
+"Did not you know that?"
 
 "How should I know it? How should I know in Shropshire what is passing of that nature in Surrey? It is not likely that circumstances of such delicacy should have made any part of the scanty communication which passed between you and me for the last fourteen years."
 
@@ -168,11 +166,11 @@ Mary apologised, in some confusion--
 
 "I know nothing of my brother's beauty," said Emma, "for I have not seen him since he was seven years old; but my father reckons us alike."
 
-"Mr. Watson!" cried Mr. Edwards, "well, you astonish me. There is not the least likeness in the world; your brother's eyes are grey, yours are brown; he has a long face, and a wide mouth. My dear, do _you_ perceive the least resemblance?"
+"Mr. Watson!" cried Mr. Edwards, "well, you astonish me. There is not the least likeness in the world; your brother's eyes are grey, yours are brown; he has a long face, and a wide mouth. My dear, do you perceive the least resemblance?"
 
 "Not the least; Miss Emma Watson puts me very much in mind of her eldest sister, and sometimes I see a look of Miss Penelope, and once or twice there has been a glance of Mr. Robert; but I cannot perceive any likeness to Mr. Samuel."
 
-"I see the likeness between her and Miss Watson," replied Mr. Edwards, "very strongly, but I am not sensible of the others. I do not much think she is like any of the family _but_ Miss Watson; but I am very sure there is no resemblance between her and Sam."
+"I see the likeness between her and Miss Watson," replied Mr. Edwards, "very strongly, but I am not sensible of the others. I do not much think she is like any of the family but Miss Watson; but I am very sure there is no resemblance between her and Sam."
 
 This matter was settled, and they went to dinner.
 
@@ -182,7 +180,7 @@ This matter was settled, and they went to dinner.
 
 "Your club would be better fitted for an invalid," said Mrs. Edwards, "if you did not keep it up so late." This was an old grievance.
 
-"So late, my dear! What are you talking of?" cried her husband with sturdy pleasantry. "We are always at home before midnight. They would laugh at Osborne Castle to hear you call _that_ late. They are but just rising from dinner at midnight."
+"So late, my dear! What are you talking of?" cried her husband with sturdy pleasantry. "We are always at home before midnight. They would laugh at Osborne Castle to hear you call that late. They are but just rising from dinner at midnight."
 
 "That is nothing to the purpose," retorted the lady calmly. "The Osbornes are to be no rule for us. You had better meet every night and break up two hours sooner."
 
@@ -200,7 +198,7 @@ So far the subject was very often carried; but Mr. and Mrs. Edwards were so wise
 
 "O'Brien."
 
-"Irish! Ah, I remember; and she is gone to settle in Ireland. I do not wonder that you should not wish to go with her into _that_ country, Miss Emma; but it must be a great deprivation to her, poor lady! after bringing you up like a child of her own."
+"Irish! Ah, I remember; and she is gone to settle in Ireland. I do not wonder that you should not wish to go with her into that country, Miss Emma; but it must be a great deprivation to her, poor lady! after bringing you up like a child of her own."
 
 "I was not so ungrateful, sir," said Emma, warmly, "as to wish to be anywhere but with her. It did not suit Captain O'Brien that I should be of the party."
 
@@ -230,7 +228,7 @@ In passing along a short gallery to the assembly room, brilliant in lights befor
 
 "I like to get a good seat by the fire, you know, Mr. Musgrave," replied Mrs. Edwards.
 
-"I am this moment going to dress," said he. "I am waiting for my stupid fellow. We shall have a famous ball. The Osbornes are certainly coming; you may depend upon _that_, for I was with Lord Osborne this morning."
+"I am this moment going to dress," said he. "I am waiting for my stupid fellow. We shall have a famous ball. The Osbornes are certainly coming; you may depend upon that, for I was with Lord Osborne this morning."
 
 The party passed on. Mrs. Edwards' satin gown swept along the clean floor of the ball-room to the fireplace at the upper end, where one party only were formally seated, while three or four officers were lounging together, passing in and out from the adjoining card-room. A very stiff meeting between these near neighbours ensued, and as soon as they were all duly placed again, Emma, in a low whisper, which became the solemn scene, said to Miss Edwards--
 
@@ -244,7 +242,7 @@ Miss Edwards answered hesitatingly: "Yes, he is very much liked by many people; 
 
 The cold and empty appearance of the room, and the demure air of the small cluster of females at one end of it, began soon to give way. The inspiriting sound of other carriages was heard, and continual accessions of portly chaperones, and strings of smartly dressed girls, were received, with now and then a fresh gentleman straggler, who, if not enough in love to station himself near any fair creature, seemed glad to escape into the card-room.
 
-Among the increasing number of military men, one now made his way to Miss Edwards with an air of _empressement_ which decidedly said to her companion: "I am Captain Hunter"; and Emma, who could not but watch her at such a moment, saw her looking rather distressed, but by no means displeased, and heard an engagement formed for the two first dances, which made her think her brother Sam's a hopeless case.
+Among the increasing number of military men, one now made his way to Miss Edwards with an air of empressement which decidedly said to her companion: "I am Captain Hunter"; and Emma, who could not but watch her at such a moment, saw her looking rather distressed, but by no means displeased, and heard an engagement formed for the two first dances, which made her think her brother Sam's a hopeless case.
 
 Emma, in the meanwhile, was not unobserved or unadmired herself. A new face, and a very pretty one, could not be slighted. Her name was whispered from one party to another, and no sooner had the signal been given by the orchestra's striking up a favourite air, which seemed to call the young to their duty, and people the centre of the room, than she found herself engaged to dance with a brother officer, introduced by Captain Hunter.
 
@@ -276,7 +274,7 @@ Charles was now free enough to hazard a few questions in his turn. "What o'clock
 
 "Eleven! and I am not at all sleepy. Mamma said I should be asleep before ten. Do you think Miss Osborne will keep her word with me when tea is over?"
 
-"Oh, yes; I suppose so," though she felt that she had no better reason to give than that Miss Osborne had _not_ kept it before.
+"Oh, yes; I suppose so," though she felt that she had no better reason to give than that Miss Osborne had not kept it before.
 
 "When shall you come to Osborne Castle?"
 
@@ -308,9 +306,9 @@ The gentleman, a little disconcerted, could only hope he might be fortunate anot
 
 "My eldest sister is the only one at home, and she could not leave my father."
 
-"Miss Watson the only one at home! You astonish me! It seems but the day before yesterday that I saw them all three in the town. But I am afraid I have been a very sad neighbour of late. I hear dreadful complaints of my negligence wherever I go, and I confess it is a shameful length of time since I was at Stanton. But I shall _now_ endeavour to make myself amends for the past."
+"Miss Watson the only one at home! You astonish me! It seems but the day before yesterday that I saw them all three in the town. But I am afraid I have been a very sad neighbour of late. I hear dreadful complaints of my negligence wherever I go, and I confess it is a shameful length of time since I was at Stanton. But I shall now endeavour to make myself amends for the past."
 
-Emma's calm curtsey in reply must have struck him as very unlike the encouraging warmth he had been used to receive from her sisters; and gave him probably the novel sensation of doubting his own influence, and of wishing for more attention than she bestowed. The dancing now recommenced. Miss Carr being impatient to _call_, everybody was required to stand up; and Tom Musgrave's curiosity was appeased on seeing Mr. Howard come forward and claim Emma's hand.
+Emma's calm curtsey in reply must have struck him as very unlike the encouraging warmth he had been used to receive from her sisters; and gave him probably the novel sensation of doubting his own influence, and of wishing for more attention than she bestowed. The dancing now recommenced. Miss Carr being impatient to call, everybody was required to stand up; and Tom Musgrave's curiosity was appeased on seeing Mr. Howard come forward and claim Emma's hand.
 
 "That will do as well for me," was Lord Osborne's remark, when his friend carried him the news, and he was continually at Howard's elbow during the two dances.
 
@@ -334,7 +332,7 @@ A great deal of kind pleasure was expressed in her having enjoyed the evening so
 
 "I was always engaged when they asked me."
 
-"I thought you were to have stood up with Mr. James the two last dances; Mrs. Tomlinson told me he was gone to ask you, and I had heard you say two minutes before that you were _not_ engaged?"
+"I thought you were to have stood up with Mr. James the two last dances; Mrs. Tomlinson told me he was gone to ask you, and I had heard you say two minutes before that you were not engaged?"
 
 "Yes, but there was a mistake; I had misunderstood. I did not know I was engaged. I thought it had been for the two dances after, if we stayed so long; but Captain Hunter assured me it was for those very two."
 
@@ -376,7 +374,7 @@ Emma felt distressed; she did not like the proposal--she did not wish to be on t
 
 This was precisely what Emma longed for, and she accepted the offer most thankfully; acknowledging that as Elizabeth was entirely alone, it was her wish to return home to dinner. The plan was warmly opposed by their visitor.
 
-"I cannot suffer it, indeed. I must not be deprived of the happiness of escorting you. I assure you there is not a possibility of fear with my horses. You might guide them yourself. Your sisters all know how quiet they are; they have none of them the smallest scruple intrusting themselves with me, even on a racecourse. Believe me," added he, lowering his voice, "_you_ are quite safe--the danger is only _mine_."
+"I cannot suffer it, indeed. I must not be deprived of the happiness of escorting you. I assure you there is not a possibility of fear with my horses. You might guide them yourself. Your sisters all know how quiet they are; they have none of them the smallest scruple intrusting themselves with me, even on a racecourse. Believe me," added he, lowering his voice, "you are quite safe--the danger is only mine."
 
 Emma was not more disposed to oblige him for all this.
 
@@ -398,9 +396,9 @@ Emma said this, though against her conscience.
 
 "I do not think her handsome," replied Emma, to whom all this was chiefly addressed.
 
-"Perhaps she is not critically handsome, but her manners are delightful. And Fanny Carr is a most interesting little creature. You can imagine nothing more naïve or _piquante_; and what do you think of Lord Osborne, Miss Watson?"
+"Perhaps she is not critically handsome, but her manners are delightful. And Fanny Carr is a most interesting little creature. You can imagine nothing more naïve or piquante; and what do you think of Lord Osborne, Miss Watson?"
 
-"He would be handsome even though he were _not_ a lord, and perhaps better himself pleased in a right place."
+"He would be handsome even though he were not a lord, and perhaps better himself pleased in a right place."
 
 "Upon my word, you are severe upon my friend! I assure you Lord Osborne is a very good fellow."
 
@@ -422,7 +420,7 @@ Nanny brought in the dinner.
 
 "If you are guided by me you will not encourage him to think of Miss Edwards. The father is decidedly against him, the mother shows him no favour, and I doubt his having any interest with Mary. She danced twice with Captain Hunter, and I think shows him in general as much encouragement as is consistent with her disposition and the circumstances she is placed in. She once mentioned Sam, and certainly with a little confusion; but that was perhaps merely owing to the consciousness of his liking her, which may very probably have come to her knowledge.
 
-"Oh! dear, yes. She has heard enough of _that_ from us all! Poor Sam! he is out of luck as well as other people. For the life of me, Emma, I cannot help feeling for those that are crossed in love. Well, now begin and give me an account of everything as it happened."
+"Oh! dear, yes. She has heard enough of that from us all! Poor Sam! he is out of luck as well as other people. For the life of me, Emma, I cannot help feeling for those that are crossed in love. Well, now begin and give me an account of everything as it happened."
 
 Emma obeyed her, and Elizabeth listened with very little interruption till she heard of Mr. Howard as a partner.
 
@@ -436,17 +434,17 @@ Emma concluded her narration.
 
 "And so you really did not dance with Tom Musgrave at all, but you must have liked him--you must have been struck with him altogether?"
 
-"I do _not_ like him, Elizabeth. I allow his person and air to be good; and that his manners to a certain point--his address rather--is pleasing. But I see nothing else to admire in him. On the contrary, he seems very vain, very conceited, absurdly anxious for distinction, and absolutely contemptible in some of the measures he takes for being so. There is a ridiculousness about him that entertains me; but his company gives me no other agreeable emotion."
+"I do not like him, Elizabeth. I allow his person and air to be good; and that his manners to a certain point--his address rather--is pleasing. But I see nothing else to admire in him. On the contrary, he seems very vain, very conceited, absurdly anxious for distinction, and absolutely contemptible in some of the measures he takes for being so. There is a ridiculousness about him that entertains me; but his company gives me no other agreeable emotion."
 
-"My dearest Emma! You are like nobody else in the world. It is well Margaret is not by. You do not offend _me_, though I hardly know how to believe you; but Margaret would never forgive such words."
+"My dearest Emma! You are like nobody else in the world. It is well Margaret is not by. You do not offend me, though I hardly know how to believe you; but Margaret would never forgive such words."
 
 "I wish Margaret could have heard him profess his ignorance of her being out of the country; he declared it seemed only two days since he had seen her."
 
-"Aye, that is just like him; and yet this is the man she _will_ fancy so desperately in love with her. He is no favourite of mine, as you well know, Emma; but you must think him agreeable. Can you lay your hand on your heart and say you do not?"
+"Aye, that is just like him; and yet this is the man she will fancy so desperately in love with her. He is no favourite of mine, as you well know, Emma; but you must think him agreeable. Can you lay your hand on your heart and say you do not?"
 
 "Indeed I can, both hands; and spread them to their widest extent."
 
-"I should like to know the man you _do_ think agreeable."
+"I should like to know the man you do think agreeable."
 
 "His name is Howard."
 
@@ -470,7 +468,7 @@ CHAPTER IV
 
 On the third day after the ball, as Nanny at five minutes before three, was beginning to bustle into the parlour with the tray and knife case, she was suddenly called to the front door by the sound of as smart a rap as the end of a riding whip could give; and though charged by Miss Watson to let nobody in, returned in half a minute with a look of awkward dismay to hold the parlour door open for Lord Osborne and Tom Musgrave. The surprise of the young ladies may be imagined. No visitors would have been welcome at such a moment, but such visitors as these--such an one as Lord Osborne at least, a nobleman and a stranger, was really distressing.
 
-He looked a little embarrassed himself, as, on being introduced by his easy voluble friend, he muttered something of doing himself the honour of waiting upon Mr. Watson. Though Emma could not but take the compliment of the visit to herself, she was very far from enjoying it. She felt all the inconsistency of such an acquaintance with the very humble style in which they were obliged to live; and having in her aunt's family been used to many of the elegancies of life, was fully sensible of all that must be open to the ridicule of richer people in her present home. Of the pain of such feelings, Elizabeth knew very little. Her simple mind or juster reason saved her from such mortification; and though shrinking under a general sense of inferiority, she felt no particular shame. Mr. Watson, as the gentlemen had already heard from Nanny, was not well enough to be down stairs. With much concern they took their seats; Lord Osborne near Emma, and the convenient Mr. Musgrave, in high spirits at his own importance, on the other side of the fireplace with Elizabeth. _He_ was at no loss for words; but when Lord Osborne had hoped that Emma had not caught cold at the ball, he had nothing more to say for some time, and could only gratify his eye by occasional glances at his fair companion. Emma was not inclined to give herself much trouble for his entertainment; and after hard labour of mind, he produced the remark of its being a very fine day; and followed it up with the question of "Have you been walking this morning?"
+He looked a little embarrassed himself, as, on being introduced by his easy voluble friend, he muttered something of doing himself the honour of waiting upon Mr. Watson. Though Emma could not but take the compliment of the visit to herself, she was very far from enjoying it. She felt all the inconsistency of such an acquaintance with the very humble style in which they were obliged to live; and having in her aunt's family been used to many of the elegancies of life, was fully sensible of all that must be open to the ridicule of richer people in her present home. Of the pain of such feelings, Elizabeth knew very little. Her simple mind or juster reason saved her from such mortification; and though shrinking under a general sense of inferiority, she felt no particular shame. Mr. Watson, as the gentlemen had already heard from Nanny, was not well enough to be down stairs. With much concern they took their seats; Lord Osborne near Emma, and the convenient Mr. Musgrave, in high spirits at his own importance, on the other side of the fireplace with Elizabeth. He was at no loss for words; but when Lord Osborne had hoped that Emma had not caught cold at the ball, he had nothing more to say for some time, and could only gratify his eye by occasional glances at his fair companion. Emma was not inclined to give herself much trouble for his entertainment; and after hard labour of mind, he produced the remark of its being a very fine day; and followed it up with the question of "Have you been walking this morning?"
 
 "No, my lord, we thought it too dirty."
 
@@ -488,7 +486,7 @@ He looked a little embarrassed himself, as, on being introduced by his easy volu
 
 "If they knew how much it became them, they would all have the inclination; and I fancy, Miss Watson, when once they had the inclination, the means would soon follow."
 
-"Your lordship thinks we always have our own way. _That_ is a point on which ladies and gentlemen have long disagreed; but without pretending to decide it, I may say that there are some circumstances which even _women_ cannot control. Female economy will do a great deal, my lord; but it cannot turn a small income into a large one."
+"Your lordship thinks we always have our own way. That is a point on which ladies and gentlemen have long disagreed; but without pretending to decide it, I may say that there are some circumstances which even women cannot control. Female economy will do a great deal, my lord; but it cannot turn a small income into a large one."
 
 Lord Osborne was silenced. Her manner had been neither sententious nor sarcastic, but there was a something in its mild seriousness, as well as in the words themselves, which made his lordship think; and when he addressed her again, it was with a degree of considerable propriety totally unlike the half-awkward, half-fearless style of his former remarks. It was a new thing with him to wish to please a woman; it was the first time that he had ever felt what was due to a woman in Emma's situation; but as he was wanting neither in sense nor a good disposition, he did not feel it without effect.
 
@@ -552,7 +550,7 @@ Such she feared would be Margaret's common voice when the novelty of her own app
 
 "I hope you will find things tolerably comfortable, Jane," said Elizabeth, as she opened the door of the spare bedchamber.
 
-"My good creature," replied she, "use no ceremony with me, I entreat you. I am one of those who always take things as they find them. I hope I can put up with a small apartment for two or three nights without making a piece of work. I always wish to be treated quite _en famille_ when I come to see you. And now I do hope you have not been getting a great dinner for us. Remember, we never eat suppers."
+"My good creature," replied she, "use no ceremony with me, I entreat you. I am one of those who always take things as they find them. I hope I can put up with a small apartment for two or three nights without making a piece of work. I always wish to be treated quite en famille when I come to see you. And now I do hope you have not been getting a great dinner for us. Remember, we never eat suppers."
 
 "I suppose," said Margaret rather quickly to Emma, "you and I are to be together; Elizabeth always takes care to have a room to herself."
 
@@ -566,7 +564,7 @@ Emma was the first of the females in the parlour again; on entering it, she foun
 
 "So, Emma," said he, "you are quite a stranger at home. It must seem odd enough for you to be here. A pretty piece of work your Aunt Turner has made of it! By heaven! A woman should never be trusted with money. I always said she ought to have settled something on you, as soon as her husband died."
 
-"But that would have been trusting _me_ with money," replied Emma; "and I am a woman, too."
+"But that would have been trusting me with money," replied Emma; "and I am a woman, too."
 
 "It might have been secured to your future use, without your having any power over it now. What a blow it must have been upon you! To find yourself, instead of heiress of eight thousand pounds or nine thousand pounds, sent back a weight upon your family, without a sixpence. I hope the old woman will smart for it."
 
@@ -578,7 +576,7 @@ Emma was the first of the females in the parlour again; on entering it, she foun
 
 "That's odd sort of talking. He might have provided decently for his widow, without leaving everything that he had to dispose of, or any part of it, at her mercy."
 
-"My aunt may have erred," said Emma warmly; "she _has_ erred, but my uncle's conduct was faultless; I was her own niece, and he left to her the power of providing for me."
+"My aunt may have erred," said Emma warmly; "she has erred, but my uncle's conduct was faultless; I was her own niece, and he left to her the power of providing for me."
 
 "But unluckily she has left the pleasure of providing for you to your father, and without the power. That's the long and short of the business. After keeping you at a distance from your family for such a length of time as must do away with all natural affection among us, and breeding you up (I suppose) in a superior style, you are returned upon their hands without a sixpence."
 
@@ -634,7 +632,7 @@ He stood a few seconds in silent amazement. "Musgrave," ejaculated Margaret, in 
 
 "You were gone a great while, were not you? A fortnight, I suppose?"
 
-"_You_ may call a _fortnight_ a great while, Mr. Musgrave," said Mrs. Robert, sharply; "but _we_ think a _month_ very little. I assure you we bring her home at the end of a month much against our will."
+"You may call a fortnight a great while, Mr. Musgrave," said Mrs. Robert, sharply; "but we think a month very little. I assure you we bring her home at the end of a month much against our will."
 
 "A month! Have you really been gone a month? 'Tis amazing how time flies."
 
@@ -648,7 +646,7 @@ It was lucky that he added that finish.
 
 "Not absolutely," he answered; "but I was thinking of you, as many at a greater distance are probably doing at this moment. Fine open weather, Miss Emma--charming season for hunting."
 
-"Emma is delightful, is not she?" whispered Margaret; "I have found her more than answer my warmest hopes. Did you ever see anything more perfectly beautiful? I think even _you_ must be a convert to a brown complexion."
+"Emma is delightful, is not she?" whispered Margaret; "I have found her more than answer my warmest hopes. Did you ever see anything more perfectly beautiful? I think even you must be a convert to a brown complexion."
 
 He hesitated. Margaret was fair herself, and he did not particularly want to compliment her; but Miss Osborne and Miss Carr were likewise fair, and his devotion to them carried the day.
 
@@ -668,11 +666,11 @@ When the tea-things were removed, Tom began to talk of his carriage; but the old
 
 "What's the game?" cried he, as they stood round the table.
 
-"Speculation, I believe," said Elizabeth. "My sister recommends it, and I fancy we all like it. I know _you_ do, Tom."
+"Speculation, I believe," said Elizabeth. "My sister recommends it, and I fancy we all like it. I know you do, Tom."
 
 "It is the only round game played at Croydon now," said Mrs. Robert; "we never think of any other. I am glad it is a favourite with you."
 
-"Oh! _me_," said Tom. "Whatever you decide on will be a favourite with _me_. I have had some pleasant hours at speculation in my time; but I have not been in the way of it for a long while. Vingt-un is the game at Osborne Castle. I have played nothing but vingt-un of late. You would be astonished to hear the noise we make there--the fine old lofty drawing-room rings again. Lady Osborne sometimes declares she cannot hear herself speak. Lord Osborne enjoys it famously, and he makes the best dealer without exception that I ever beheld--such quickness and spirit; he lets nobody dream over their cards. I wish you could see him overdraw himself on both his own cards. It is worth anything in the world!"
+"Oh! me," said Tom. "Whatever you decide on will be a favourite with me. I have had some pleasant hours at speculation in my time; but I have not been in the way of it for a long while. Vingt-un is the game at Osborne Castle. I have played nothing but vingt-un of late. You would be astonished to hear the noise we make there--the fine old lofty drawing-room rings again. Lady Osborne sometimes declares she cannot hear herself speak. Lord Osborne enjoys it famously, and he makes the best dealer without exception that I ever beheld--such quickness and spirit; he lets nobody dream over their cards. I wish you could see him overdraw himself on both his own cards. It is worth anything in the world!"
 
 "Dear me!" cried Margaret, "why should not we play vingt-un? I think it is a much better game than speculation. I cannot say I am very fond of speculation."
 
@@ -692,7 +690,7 @@ The clock struck nine while he was thus agreeably occupied; and when Nanny came 
 
 Margaret, in the joy of her heart, under circumstances which she chose to consider as peculiarly propitious, would willingly have made a confidante of Emma, when they were alone for a short time the next morning, and had proceeded so far as to say: "The young man who was here last night, my dear Emma, and returns to-day, is more interesting to me than perhaps you may be aware"; but Emma, pretending to understand nothing extraordinary in the words, made some very inapplicable reply, and, jumping up, ran away from a subject which was odious to her. As Margaret would not allow a doubt to be repeated of Musgrave's coming to dinner, preparations were made for his entertainment much exceeding what had been deemed necessary the day before; and taking the office of superintendence entirely from her sister, she was half the morning in the kitchen herself, directing and scolding.
 
-After a great deal of indifferent cooking and anxious suspense, however, they were obliged to sit down without their guest. Tom Musgrave never came; and Margaret was at no pains to conceal her vexation under the disappointment, or repress the peevishness of her temper. The peace of the party for the remainder of that day and the whole of the next, which comprised the length of Robert and Jane's visit, was continually invaded by her fretful displeasure and querulous attacks. Elizabeth was the usual object of both. Margaret had just respect enough for her brother's and sister's opinion to behave properly by _them_, but Elizabeth and the maids could never do right; and Emma, whom she seemed no longer to think about, found the continuance of the gentle voice beyond calculation short. Eager to be as little among them as possible, Emma was delighted with the alternative of sitting above with her father, and warmly entreated to be his constant companion each evening; and as Elizabeth loved company of any kind too well not to prefer being below at all risks; as she had rather talk of Croydon with Jane, with every interruption of Margaret's perverseness, than sit with only her father, who frequently could not endure talking at all, the affair was so settled, as soon as she could be persuaded to believe it no sacrifice on her sister's part. To Emma, the change was most acceptable and delightful. Her father, if ill, required little more than gentleness and silence; and being a man of sense and education, was, if able to converse, a welcome companion. In _his_ chamber, Emma was at peace from the dreadful mortifications of unequal society and family discord, and from the immediate endurance of hard-hearted prosperity, low-minded conceit, and wrong-headed folly engrafted on an untoward disposition. She still suffered from them in the contemplation of their existence, in memory and in prospect, but for the moment she ceased to be tortured by their effects. She was at leisure; she could read and think, though her situation was hardly such as to make reflection very soothing. The evils arising from the loss of her uncle were neither trifling nor likely to lessen; and when thought had been freely indulged, in contrasting the past and the present, the employment of mind and dissipation of unpleasant ideas, which only reading could produce, made her thankfully return to a book.
+After a great deal of indifferent cooking and anxious suspense, however, they were obliged to sit down without their guest. Tom Musgrave never came; and Margaret was at no pains to conceal her vexation under the disappointment, or repress the peevishness of her temper. The peace of the party for the remainder of that day and the whole of the next, which comprised the length of Robert and Jane's visit, was continually invaded by her fretful displeasure and querulous attacks. Elizabeth was the usual object of both. Margaret had just respect enough for her brother's and sister's opinion to behave properly by them, but Elizabeth and the maids could never do right; and Emma, whom she seemed no longer to think about, found the continuance of the gentle voice beyond calculation short. Eager to be as little among them as possible, Emma was delighted with the alternative of sitting above with her father, and warmly entreated to be his constant companion each evening; and as Elizabeth loved company of any kind too well not to prefer being below at all risks; as she had rather talk of Croydon with Jane, with every interruption of Margaret's perverseness, than sit with only her father, who frequently could not endure talking at all, the affair was so settled, as soon as she could be persuaded to believe it no sacrifice on her sister's part. To Emma, the change was most acceptable and delightful. Her father, if ill, required little more than gentleness and silence; and being a man of sense and education, was, if able to converse, a welcome companion. In his chamber, Emma was at peace from the dreadful mortifications of unequal society and family discord, and from the immediate endurance of hard-hearted prosperity, low-minded conceit, and wrong-headed folly engrafted on an untoward disposition. She still suffered from them in the contemplation of their existence, in memory and in prospect, but for the moment she ceased to be tortured by their effects. She was at leisure; she could read and think, though her situation was hardly such as to make reflection very soothing. The evils arising from the loss of her uncle were neither trifling nor likely to lessen; and when thought had been freely indulged, in contrasting the past and the present, the employment of mind and dissipation of unpleasant ideas, which only reading could produce, made her thankfully return to a book.
 
 CHAPTER VI
 
@@ -700,7 +698,7 @@ The change in Emma's home society and style of life, in consequence of the death
 
 She was very much pressed by Robert and Jane to return with them to Croydon, and had some difficulty in getting a refusal accepted, as they thought too highly of their own kindness and situation to suppose the offer could appear in less advantageous light to anybody else. Elizabeth gave them her interest, though evidently against her own, in privately urging Emma to go.
 
-"You do not know what you refuse, Emma," said she, "nor what you have to bear at home. I would advise you by all means to accept the invitation; there is always something lively going on at Croydon. You will be in company almost every day, and Robert and Jane will be very kind to you. As for me, I shall be no worse off without you than I have been used to be; but poor Margaret's disagreeable ways are new to _you_, and they would vex you more than you think for, if you stay at home."
+"You do not know what you refuse, Emma," said she, "nor what you have to bear at home. I would advise you by all means to accept the invitation; there is always something lively going on at Croydon. You will be in company almost every day, and Robert and Jane will be very kind to you. As for me, I shall be no worse off without you than I have been used to be; but poor Margaret's disagreeable ways are new to you, and they would vex you more than you think for, if you stay at home."
 
 Emma was, of course, uninfluenced, except to greater esteem for Elizabeth by such representations; and the visitors departed without her.
 
@@ -728,7 +726,7 @@ Turning to Lord Osborne, Mr. Howard said--
 
 "As I cannot very well, my lord, ask Mr. Watson to hand in his daughter, I must ask him to conduct Mrs. Blake; and I will lead with Miss Watson if you will be good enough to give your arm to Miss Emma Watson; while Mr. Musgrave takes in Miss Margaret."
 
-This arrangement was agreeable to all, except Mr. Musgrave, who, had he been of greater sensibility, would have been embarrassed by Margaret's manner towards him; and, as it was, felt not a little irritated by her determination to consider his escort as a _personal compliment_, rather than as _inevitable_ on his part.
+This arrangement was agreeable to all, except Mr. Musgrave, who, had he been of greater sensibility, would have been embarrassed by Margaret's manner towards him; and, as it was, felt not a little irritated by her determination to consider his escort as a personal compliment, rather than as inevitable on his part.
 
 He had long since tired of his fancy for her, which indeed had always been of the slightest; and now in his determination to free himself from her, did not hesitate to go beyond the limits of propriety, openly disregarding her, and entering into conversation with everyone else in preference to her. Greatly mortified, she would have sunk under this neglect but for the kindness of Mrs. Blake, who addressed her as often as possible; and even Lord Osborne, vaguely aware that there was something wanting in ease, observed to her across the table that the roads were monstrous wet when it rained.
 
@@ -782,9 +780,9 @@ During the drive back, Mr. Watson was in very good humour, speaking several time
 
 This was cruelly mortifying to Margaret, who was nevertheless forced to constrain her feelings in the presence of her father; but on their return home, as he went directly to his room, she gave way to her agitation--quite shocking Emma by the violence of her passion, as well as by a wholly unexpected attack on her own conduct.
 
-Elizabeth endeavoured in vain to interpose, but Margaret would not be stayed; and Emma stood motionless under a shower of angry accusations. She was running after Lord Osborne--her intentions were plain to everyone, and she would only have herself despised! Lord Osborne would never _look at her_!
+Elizabeth endeavoured in vain to interpose, but Margaret would not be stayed; and Emma stood motionless under a shower of angry accusations. She was running after Lord Osborne--her intentions were plain to everyone, and she would only have herself despised! Lord Osborne would never look at her!
 
-Mr. Musgrave saw through her! No doubt he was in Miss Osborne's confidence, and knew she was coming--_that_ was why he had been so wanting in civility to herself!--he did not want the Osbornes to think he was mixed up with them--but Lord Osborne would never think of her, except to insult her!
+Mr. Musgrave saw through her! No doubt he was in Miss Osborne's confidence, and knew she was coming--that was why he had been so wanting in civility to herself!--he did not want the Osbornes to think he was mixed up with them--but Lord Osborne would never think of her, except to insult her!
 
 At this, Emma, in silent indignation, took up her candlestick and retired to her room.
 
@@ -860,7 +858,7 @@ Miss Osborne, though in some awe of her mother, had done all in her power to pre
 
 "You do not know her, ma'am; there is a sort of independence in her which I find insupportable."
 
-"I believe I am the better judge--and it is not a question of _her_ conduct, but of _mine_."
+"I believe I am the better judge--and it is not a question of her conduct, but of mine."
 
 Miss Osborne, finding nothing to reply, curtsied and left the room.
 
@@ -898,7 +896,7 @@ Lord Osborne was to open the ball with the Countess of X----, but he engaged Emm
 
 Miss Osborne, who was near to her at the moment, turned and looked at her in cold surprise, then passed on; but Emma's face was at once so arch and sweet that Mr. Howard was wholly charmed, and bending slightly over her, took a white rose from his coat and begged her to honour him by wearing it. Then as the violins were playing, and several couples leaving the room, they followed in their wake.
 
-As Emma entered the ball-room, all eyes were fixed on her--it passed from mouth to mouth that she was the prettiest woman in the room, and she was speedily acclaimed the _belle_.
+As Emma entered the ball-room, all eyes were fixed on her--it passed from mouth to mouth that she was the prettiest woman in the room, and she was speedily acclaimed the belle.
 
 Gentlemen flocked round her, begging for introductions; and Tom Musgrave was foremost in presenting himself; but Emma felt so keenly all the misery he had caused her sister, that she declined to give him an engagement for any dance, and without affording him any semblance of excuse.
 
@@ -1136,17 +1134,15 @@ During the drive home, Jane was in more ill-humour than Emma could have conceive
 
 Emma remained silent.
 
-"I assure you I am very much offended at the way you have been treating my friends. Mrs. Burton has more style than you; and Captain Conway is quite the gentleman. I never saw anyone of more fashion--and such attentions he paid you! Mrs. Burton told me he was wild to know you; and anyone could see how he was struck with you. Good Lord! Emma, what more do you want--a _Captain_!--and _second cousin_ to the _Marquis of H_----!--Mrs. Burton told me so!--Why do not you answer?"
+"I assure you I am very much offended at the way you have been treating my friends. Mrs. Burton has more style than you; and Captain Conway is quite the gentleman. I never saw anyone of more fashion--and such attentions he paid you! Mrs. Burton told me he was wild to know you; and anyone could see how he was struck with you. Good Lord! Emma, what more do you want--a Captain!--and second cousin to the Marquis of H----!--Mrs. Burton told me so!--Why do not you answer?"
 
 "I cannot permit his attentions."
 
-"You cannot permit his attentions!--did anyone ever hear the like! Well, let me tell you, Miss Emma, you _must_ permit them--You should be only too thankful he should _wish_ to pay them, when you are just nothing!--you are all of you beggars!"
+"You cannot permit his attentions!--did anyone ever hear the like! Well, let me tell you, Miss Emma, you must permit them--You should be only too thankful he should wish to pay them, when you are just nothing!--you are all of you beggars!"
 
 Emma covered her face with her hands.
 
 "There, Emma--I did not mean to make you cry."
-
-* * * * * *
 
 On the evening on which Mrs. Burton and Captain Conway were expected, Augusta was laid up with a feverish cold, and Emma steadily refused to leave her bedside. Jane was at first angry, but, seeing the child's flushed cheeks, was obliged to give way and send for the apothecary, who prescribed a soothing draught.
 
@@ -1200,9 +1196,9 @@ Later on in the evening, Lord Osborne entered the private sitting-room of his la
 
 "Musgrave told me.'
 
-"_Musgrave!_ I would place monstrous little faith in anything he said!"
+"Musgrave! I would place monstrous little faith in anything he said!"
 
-"He was certainly never _my_ friend, but I understood him to be _yours_," replied Mr. Howard, coldly.
+"He was certainly never my friend, but I understood him to be yours," replied Mr. Howard, coldly.
 
 "What can a man do in that delectable neighbourhood?--He helps one to get through the time. I dare swear he made the whole thing up!" So saying, Lord Osborne swung out of the room.
 
@@ -1210,7 +1206,7 @@ He had not been long gone when there was a timid knock, and Miss Osborne entered
 
 Mr. Howard rose and placed a chair for her; but did not sit down himself.
 
-"I came to ask you if you would be so very good as to help me with this passage in Dante's _Inferno_," she said.
+"I came to ask you if you would be so very good as to help me with this passage in Dante's Inferno," she said.
 
 He read it at once without any hesitation, as the portion indicated presented no special difficulty that he could see; and he was constrained to wonder wherefore she had selected it--the truth being that she had opened the volume at random.
 
@@ -1268,7 +1264,7 @@ As though divining something of the trend of his thought, she began to speak of 
 
 "She seems to be attached to her eldest sister."
 
-"_She_ impressed me much more favourably than her other sisters, whose conduct has attracted my attention on different occasions--she is too simple to be accused of vulgarity."
+"She impressed me much more favourably than her other sisters, whose conduct has attracted my attention on different occasions--she is too simple to be accused of vulgarity."
 
 They walked along in silence for a brief space; and then Lady Osborne continued--
 
@@ -1276,9 +1272,7 @@ They walked along in silence for a brief space; and then Lady Osborne continued-
 
 Her companion looked at her in wonder, not unmixed with sorrow, though the appeal in her voice held no meaning for him; and he was constrained to walk along in silence at her side.
 
-Later on, as she sat beneath Botticelli's _Fortitude_, with her hand on her parasol, the likeness between them struck him with almost a sense of dismay. Her bright colour had faded, and there was a look of weariness and lassitude on her face. As in the picture, it was the face of one who had suffered, and would yet again suffer, before she had laid her head on the quiet pillow of her grave.
-
-* * * * * *
+Later on, as she sat beneath Botticelli's Fortitude, with her hand on her parasol, the likeness between them struck him with almost a sense of dismay. Her bright colour had faded, and there was a look of weariness and lassitude on her face. As in the picture, it was the face of one who had suffered, and would yet again suffer, before she had laid her head on the quiet pillow of her grave.
 
 Towards the end of May, the Osbornes returned to London to prepare for Miss Osborne's wedding, whilst Mr. Howard went on his way to Spain.
 
@@ -1290,7 +1284,7 @@ Emma was very sensible of the want of propriety in having company within a year 
 
 About a week before the entertainment was to take place, Lord Osborne called. He was shown into the drawing-room where Emma was working at her embroidery; while Jane sat near her, making out a list of the dishes that would be necessary for the supper.
 
-It was with a sinking heart that Emma rose and curtsied to him. She had hoped that he had forgotten her; and his persistence in once more following her could only serve to aggravate the difficulty of her position. Jane was not a little agitated at finding herself, for the first time in her life, in the society of a man of his position; and was also a good deal disconcerted by having thrown her second best tippet round her shoulders, when her _best_ would have been so much more suitable to such an important occasion.
+It was with a sinking heart that Emma rose and curtsied to him. She had hoped that he had forgotten her; and his persistence in once more following her could only serve to aggravate the difficulty of her position. Jane was not a little agitated at finding herself, for the first time in her life, in the society of a man of his position; and was also a good deal disconcerted by having thrown her second best tippet round her shoulders, when her best would have been so much more suitable to such an important occasion.
 
 As Emma remained silent, she believed it to be incumbent on her to express her sense of the honour he had done them in calling, enquiring with immense affability for Lady Osborne and Lady Edward Sothern.
 
@@ -1328,8 +1322,6 @@ Jane had been watching her, with shrewd eyes, in silence.
 
 "I declare I never met a girl like her!" she exclaimed. "I am as certain as anything that she is not wanting to have him! But mark my words, Robert, Lord Osborne is in earnest! He is not for flirting at all. And, unless she is a born fool, Emma will be 'my lady'!"
 
-* * * * * *
-
 On the night of the party, Augusta was allowed to remain up for half-an-hour; Sam had got leave to join them; and Lord Osborne and Mr. Musgrave were amongst the first arrivals.
 
 After the usual civilities, Lord Osborne sat down by Emma; and as the guests began to arrive in quick succession, and were not long in being informed by Jane as to his quality, inquisitive glances were constantly directed towards them. Seeing this, Emma presently excused herself, and went to sit by a lady to whom she had been previously introduced; but in a few moments he had followed her. She then presented him to the lady, who was only too pleased to form the acquaintance; and moved on to speak to a pretty girl who was sitting somewhat apart, and who appeared to know as few people as Emma herself. But again he came after her; and although she did her best to engage the two in conversation, the former was so shy, and the latter so dull, that it appeared to her as though they had simultaneously embarked on a game as to which should limit their observations to the fewest words of one syllable. In response to an imploring eye, Sam came over, and she introduced them; and shortly afterwards they were joined by little Augusta. Lord Osborne was at once attracted by the pretty child; and, lifting her up on his knee, presented her with his silver comfit-box. It was soon time for her to retire, and Emma took her, herself, up to her room, remaining with her until Sam was sent in search of her.
@@ -1357,8 +1349,6 @@ Robert, however, interposed by coming forward and requesting his sister to be so
 At supper, Lord Osborne found himself separated by the length of the room from the object of his admiration; and when he endeavoured to engage her afterwards as his partner, Sam had already secured her for another table.
 
 Jane was perfectly aware of the manoeuvres of her husband and brother, and was not a little entertained by them. "It will only serve to inflame Lord Osborne," she thought to herself. "They could not be playing her cards better!"
-
-* * * * * *
 
 Sam was obliged to leave them on the following day; but, before going, he urged Robert to put a stop to Lord Osborne calling.
 
@@ -1428,7 +1418,7 @@ Emma was obliged to smile.
 
 "Shall not you marry him after a while?" she continued.
 
-"Would _you_ like to marry him, Augusta?"
+"Would you like to marry him, Augusta?"
 
 "No," replied the child, after a little hesitation; "it always seems a long time when he is there."
 
@@ -1442,7 +1432,7 @@ Emma admitted it.
 
 "No."
 
-"You have _not_ accepted him! Good heavens! Emma!--do you tell me you have _refused_ him?--refused _Lord Osborne_!"
+"You have not accepted him! Good heavens! Emma!--do you tell me you have refused him?--refused Lord Osborne!"
 
 "Yes."
 
@@ -1456,7 +1446,7 @@ Emma looked at her haughtily.
 
 "I shall speak to my brother," she replied coldly.
 
-"It is your brother who will speak to _you_--Minx! Do not look at me like that! You are insufferable with your airs--and you _just nothing_! Owing every stick on your back to your brother and to me!"
+"It is your brother who will speak to you--Minx! Do not look at me like that! You are insufferable with your airs--and you just nothing! Owing every stick on your back to your brother and to me!"
 
 Jane had completely lost all self-control; and little Augusta, terrified, clung to Emma, crying bitterly.
 
@@ -1490,7 +1480,7 @@ Emma remained silent, with her eyes on the ground and her cheeks burning.
 
 "I cannot promise. I can never marry him."
 
-"You _can_, and _will_ marry him! Obstinate girl! What are you aiming at? Would you prefer to attract the attentions of a royal prince?"
+"You can, and will marry him! Obstinate girl! What are you aiming at? Would you prefer to attract the attentions of a royal prince?"
 
 Robert had no sooner uttered these words than he would gladly have recalled them--shrinking from the flash of his sister's eyes. The next moment she had swept past him, unlocked the door, and was gone.
 
@@ -1506,7 +1496,7 @@ They sat together by the wide hearth, and it seemed to him that in the soft ligh
 
 They had been chatting of one thing and another--principally of Lady Edward Sothern, and the wedding--when suddenly it occurred to him that he had not enquired for Lord Osborne, and, to his amazement, learned that he was in Paris.
 
-"Upon my word I do not understand him," he said, rising to his feet, and leaning against the mantelpiece. "When we were in Italy he was for ever playing the _rôle_ of lonely exile, and pining for his native land!"
+"Upon my word I do not understand him," he said, rising to his feet, and leaning against the mantelpiece. "When we were in Italy he was for ever playing the rôle of lonely exile, and pining for his native land!"
 
 He looked down at Lady Osborne, and she coloured.
 
@@ -1562,7 +1552,7 @@ After a pause Mr. Howard then announced that he had written to his agent to expe
 
 "I have yet to learn that I am in a galloping consumption. I assure you there is no country more delightful and wonderful than Cumberland in the grasp of winter!"
 
-"I am well aware a Northman will swear _anything_ with respect to his country!"
+"I am well aware a Northman will swear anything with respect to his country!"
 
 "Madam! I protest!"
 
@@ -1669,8 +1659,6 @@ Lady Edward Sothern's comment was perhaps characteristic--
 "There must be something singularly wanting in Arthur Howard to marry a woman of the lower orders."
 
 In a remote room of the Castle Lady Osborne sat, with her head bowed on her hands. No one could have condemned her more severely than she condemned herself. Having missed all hope of romance in her youth, she had endeavoured to secure some measure of it when it was no longer reasonable to expect it; and now she felt that her punishment was almost greater than she well might bear--standing alone, as the slow years went by.
-
-* * * * * *
 
 Emma's wedding morning shone fair, and people flocked from far and near to see her married.
 

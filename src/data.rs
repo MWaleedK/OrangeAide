@@ -7,7 +7,59 @@ use tokenizers::models::bpe::{BPE, BpeTrainer};
 use tokenizers::pre_tokenizers::byte_level::ByteLevel as ByteLevelPreTokenizer;
 use tokenizers::tokenizer::{Tokenizer, TokenizerImpl};
 
+/// Number of text pieces the tokenizer learns. To change it: edit this
+/// number, run `train-tokenizer`, then train with `--fresh` (a new
+/// vocabulary makes old checkpoints unusable).
+pub const TOKENIZER_VOCAB_SIZE: usize = 2000;
+
+/// Trains the tokenizer on every .txt file in `data/` and saves it to
+/// `tokenizer/tokenizer.json`.
 pub fn train_tokenizer() -> Result<()> {
+    let files: Vec<PathBuf> = list_text_files(Path::new("data"))?;
+
+    if files.is_empty() {
+        anyhow::bail!("No .txt files found in the data directory");
+    }
+
+    println!("Training tokenizer on {} file(s):", files.len());
+    for file in &files {
+        println!("  {}", file.display());
+    }
+
+    std::fs::create_dir_all("tokenizer")?;
+
+    let actual: usize = train_tokenizer_from(
+        &files,
+        Path::new("tokenizer/tokenizer.json"),
+        TOKENIZER_VOCAB_SIZE,
+    )?;
+
+    println!(
+        "Tokenizer trained and saved. Vocabulary size: {actual} (requested {TOKENIZER_VOCAB_SIZE})."
+    );
+
+    Ok(())
+}
+
+/// Trains a tokenizer on the given files, saves it to `output_path`, and
+/// returns the vocabulary size it actually ended up with.
+///
+/// Words are split first (GPT-2 style), so no token ever glues several
+/// words together, and all 256 byte values are in the starting alphabet,
+/// so any character can be encoded and decoded.
+pub fn train_tokenizer_from(
+    files: &[PathBuf],
+    output_path: &Path,
+    vocab_size: usize,
+) -> Result<usize> {
+    if files.is_empty() {
+        anyhow::bail!("No files to train the tokenizer on");
+    }
+
+    if vocab_size == 0 {
+        anyhow::bail!("Vocabulary size must be greater than zero");
+    }
+
     let mut tokenizer: TokenizerImpl<
         BPE,
         tokenizers::normalizers::NormalizerWrapper,
@@ -16,12 +68,18 @@ pub fn train_tokenizer() -> Result<()> {
         tokenizers::decoders::DecoderWrapper,
     > = TokenizerImpl::new(BPE::default());
 
-    tokenizer.with_pre_tokenizer(Some(ByteLevelPreTokenizer::new(false, true, false)));
+    // The last argument turns on word splitting (use_regex).
+    tokenizer.with_pre_tokenizer(Some(ByteLevelPreTokenizer::new(false, true, true)));
     tokenizer.with_decoder(Some(ByteLevelDecoder::default()));
 
     let mut trainer: BpeTrainer = BpeTrainer::builder()
-        .vocab_size(2000) //20000
+        .vocab_size(vocab_size)
         .min_frequency(2)
+        .initial_alphabet(
+            ByteLevelPreTokenizer::alphabet()
+                .into_iter()
+                .collect::<std::collections::HashSet<char>>(),
+        )
         .special_tokens(vec![
             AddedToken::from("<PAD>", true),
             AddedToken::from("<UNK>", true),
@@ -30,29 +88,18 @@ pub fn train_tokenizer() -> Result<()> {
         ])
         .build();
 
-    let corpus_files: Vec<String> = list_text_files(Path::new("data"))?
+    let file_names: Vec<String> = files
         .iter()
         .map(|path| path.to_string_lossy().to_string())
         .collect();
 
-    if corpus_files.is_empty() {
-        anyhow::bail!("No .txt files found in the data directory");
-    }
-
-    println!("Training tokenizer on {} file(s):", corpus_files.len());
-    for file in &corpus_files {
-        println!("  {file}");
-    }
-
     tokenizer
-        .train_from_files(&mut trainer, corpus_files)
+        .train_from_files(&mut trainer, file_names)
         .map_err(|e| anyhow::anyhow!(e.to_string()))?;
 
     tokenizer
-        .save("tokenizer/tokenizer.json", false)
+        .save(output_path, false)
         .map_err(|e| anyhow::anyhow!(e.to_string()))?;
-
-    println!("Tokenizer trained and saved.");
 
     let test_cases: [&str; 3] = ["Once upon a time", "Hello, world!", "The Verdict\nA story."];
 
@@ -78,7 +125,7 @@ pub fn train_tokenizer() -> Result<()> {
         println!();
     }
 
-    Ok(())
+    Ok(tokenizer.get_vocab_size(true))
 }
 
 pub fn batch_to_tensors(

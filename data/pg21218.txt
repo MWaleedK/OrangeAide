@@ -1,14 +1,8 @@
-E-text prepared by Susan Skinner and the Project Gutenberg Online Distributed Proofreading Team (https://www.pgdp.net)
-
-Note: Project Gutenberg also has an HTML version of this file which includes the original maps and illustration. See 21218-h.htm or 21218-h.zip: (https://www.gutenberg.org/dirs/2/1/2/1/21218/21218-h/21218-h.htm) or (https://www.gutenberg.org/dirs/2/1/2/1/21218/21218-h.zip)
-
 The Fascination of London
 
 MAYFAIR, BELGRAVIA, AND BAYSWATER
 
-* * * * *
-
-_IN THIS SERIES._
+IN THIS SERIES.
 
 Cloth, price 1s. 6d. net; leather, price 2s. net each.
 
@@ -40,10 +34,6 @@ HAMMERSMITH, FULHAM, AND PUTNEY.
 
 By G. E. MITTON and J. C. GEIKIE.
 
-* * * * *
-
-[Illustration: HYDE PARK CORNER]
-
 The Fascination of London
 
 MAYFAIR, BELGRAVIA AND BAYSWATER
@@ -54,7 +44,9 @@ G. E. MITTON AND OTHERS
 
 Edited by Sir Walter Besant
 
-London Adam & Charles Black
+London
+Adam & Charles Black
+1903
 
 PREFATORY NOTE
 
@@ -244,8 +236,6 @@ At No. 18, now a jeweller's, was Steven's Hotel, fashionable during the Regency,
 
 At No. 169, on the west side, was the Clarendon Hotel, formerly the town house of the Dukes of Grafton, and afterwards the residence, about 1741, of the elder Pitt. The hotel was closed in 1877, and replaced by a row of shops.
 
-Inhabitants: Swift, 1727; Mrs. Delany, 1731; Lords Craven, Abergavenny, and Coventry, 1732; George Selwyn, 1751; Dr. Johnson, 1767; Thomson, the poet; No. 141, Lord Nelson, 1797; 146, Sir Thomas Picton, 1797-1800; 147, Mrs. and Miss Gunning, 1792; 148, Lord Camelford, 1803-04; 150, Lady Hamilton, 1813.
-
 Old Bond Street, and the adjoining Stafford Street, Albemarle and Dover Streets, occupy the site of old Clarendon House, the grounds of which covered nearly 30 acres, granted to Hyde, Earl of Clarendon, by Charles II. The house, described by Evelyn as a noble pile, was erected in 1664, and after being leased, in 1670, to the Duke of Ormonde, was sold in 1675 to the second Duke of Albemarle, who parted with it to Sir Thomas Bond for £20,000. The latter, in 1686, built Bond Street, the west side of which was first called Albemarle Buildings. Residents: 1708, Lords Coningsby, Abingdon, and Anglesea; 1725, the Duke of St. Albans, Countess of Gainsborough; 1741, Duke of Kingston; 1753, Countess of Macclesfield; at the present No. 41, in 1768, died Laurence Sterne; Pascal Paoli, 1761; Boswell, 1769; No. 24, 1791, Sir Thomas Lawrence, R.A., afterwards the offices of the Artists' Benevolent Institution, founded 1814, the Artists' Orphan Fund, and the Arundel Society for promoting the knowledge of Art, established 1848. These have now been removed.
 
 Halfway down on the west side is the Royal Arcade, a short passage leading to Albemarle Street, containing shops, with a handsome entrance at each end. It was opened in 1883.
@@ -300,8 +290,6 @@ No. 36 was the Hogarth Club for gentlemen associated with the arts, founded as t
 
 The Literary Club met in 1785 at Le Telier's in this street.
 
-Other inhabitants: John Evelyn, 1699-1706; Marquis of Wharton; Harley, Earl of Oxford; Dr. Arbuthnot, 1714-21; Pope, 1729; Bolingbroke, 1730; Sir William Wyndham, 1731; Archdeacon Coxe, b. 1741; No. 23, Lady Byron, 1841; 29, John Nash, Architect; 35, Samuel Whitbread, M.P., d. 1815; 33, Earl of Mexborough, 1895.
-
 The steep descent of Hay Hill was so called from a farm in the neighbourhood, which, perhaps, took its name from Tyburn (the "Ayburn," the "Eia Burn"), which flowed at the foot. Here in 1554 Sir Thomas Wyatt's head was exposed, and three of his companions hung in chains. In 1617 Hay Hill was granted to Hector Johnstone for services to the Elector Palatine. By Queen Anne it was granted to the Speaker of the House of Commons, who sold it for £200 and gave the proceeds to the poor. It afterwards came into the hands of the Pomfret family, and was sold prior to 1759 for £20,300.
 
 Berkeley Square was built about 1698 on the site of the gardens of Berkeley House, the residence of Sir John Berkeley, afterwards Lord Berkeley, of Stratton, to whose descendant, Earl Fitzhardinge, the property still belongs. It slopes somewhat steeply to the south, and has a well-wooded garden in the centre, planted about the end of the eighteenth century. The equestrian statue of George III., by Beaupré and Wilton, erected by Princess Amelia in 1766, was removed in 1827, and the pedestal is vacant, but a drinking-fountain, the gift of the Marquis of Lansdowne, stands at the south end. In 1805 the north side was occupied by small tradesmen's shops, which have been replaced; but some of the other houses are old, and still have the iron link extinguishers before the door, which may be seen at many houses in this district. No. 25 is Thomas's Hotel, which dates from 1809. Charles James Fox lived here in 1803. No. 40 is noteworthy for the style of its architecture, but the finest house in the Square is Lansdowne House (Marquis of Lansdowne), standing in its own garden on the south side. It was built by Robert Adam for the Earl of Bute in 1765, and sold while still unfinished to the Earl of Shelburne, afterwards Marquis of Lansdowne, for £22,500. It contains a sculpture gallery commenced in 1778, with a collection of statuary by Gavin Hamilton. The pictures were collected by the third Marquis (1807-50), and comprise specimens by Raphael, Murillo, Velasquez, Hogarth, Reynolds, Landseer, and others. The library was added in 1790. Priestley was librarian when, in 1774, he discovered oxygen.
@@ -314,7 +302,7 @@ Berkeley Street was built on the grounds of Berkeley House in 1684 by Lady Berke
 
 Here lived: Richard Cosway, R.A., 1770-80; No. 4, Shackleton, painter; 9, Pope's Martha Blount, 1731-63; General Bulkeley, d. 1815; Mrs. Howard, mistress of Louis Napoleon.
 
-Bruton Street, built _circa_ 1727, was named after Lord Berkeley's Dorsetshire estate. It contains large private houses, the most noticeable being No. 17, now Lord Stratheden and Campbell. At No. 22 (now Earl Bathurst) was the Pioneer Club for ladies.
+Bruton Street, built circa 1727, was named after Lord Berkeley's Dorsetshire estate. It contains large private houses, the most noticeable being No. 17, now Lord Stratheden and Campbell. At No. 22 (now Earl Bathurst) was the Pioneer Club for ladies.
 
 Other inhabitants: The Duke of Argyle, d. 1743; Horace Walpole, 1749; William Pitt, 1760; General Lawrence, d. 1775; R. Brinsley Sheridan, 1786; Mrs. Jamieson, 1851-54; General Sir G. Macdonald, d. 1850; 15, Right Hon. Lord Hobhouse, P.C.; 16, Lord Granville, d. 1846; Lord Chancellor Cottenham, 1847; 23, Sir W. H. Humphery, Bart.; 23A, Marquis of Granby, M.P., 1895; 24, George Canning, 1809; Countess of Longford; 26, Sir Matthew Tierney, physician, 1841; 33, William Owen, R.A., d. 1825; 36, Earl of Orford.
 
@@ -322,29 +310,27 @@ The district west of Berkeley Square, bounded by Piccadilly and Park Lane, has a
 
 In Hill Street (1743) lived: Lord Lyttelton, 1755-73; Admiral Byng, 1756; Smollett's Lady Vane, d. 1788; Mrs. Montagu, 1795; Lord Chief Justice Camden, d. 1794; Earl of Carlisle, b. 1802; Sir J. F. Leicester, 1829; No. 5, Mr. Henry Brougham (Lord Brougham), 1824, Lord Londesborough, 1835; 6 (a new house), Marquis of Tweeddale, 1895; 9, Admiral Sir Philip Durham, 1841; 8, The Mackintosh of Mackintosh; 20, Lord Barrymore; 21, William Grant, Earl of Malmesbury, d. 1820, Countess Darnley; 26, Lord Revelstoke; 27, Countess of Roden, 1895; 30, Lord Westbury; 33, Lord Hindlip; 34, Sir Charles G. Earle-Welby, Bart.; 41, Sir Evelyn Ruggles-Brise, Bart.
 
-In Farm Street (_circa_ 1750), named from a neighbouring farm, and now a mews, is the Jesuit Church of the Immaculate Conception, a handsome and lofty Gothic structure in Decorated style, designed by Scoles, and built in 1849. The front is a miniature reproduction of the cathedral at Beauvais. The high altar, designed by Pugin, was a gift by Miss Tempest, and cost £1,000. The church is lit by a clerestory.
+In Farm Street (circa 1750), named from a neighbouring farm, and now a mews, is the Jesuit Church of the Immaculate Conception, a handsome and lofty Gothic structure in Decorated style, designed by Scoles, and built in 1849. The front is a miniature reproduction of the cathedral at Beauvais. The high altar, designed by Pugin, was a gift by Miss Tempest, and cost £1,000. The church is lit by a clerestory.
 
-In South Street (_circa_ 1737), up to 1845, stood a Roman Catholic chapel, attached to the Portuguese Embassy. Here is a school endowed by General Stewart in 1726, and carried on in conjunction with the Hanover Branch Schools.
+In South Street (circa 1737), up to 1845, stood a Roman Catholic chapel, attached to the Portuguese Embassy. Here is a school endowed by General Stewart in 1726, and carried on in conjunction with the Hanover Branch Schools.
 
 Inhabitants: No. 10, Miss Florence Nightingale, 1895; 22, Beau Brummell; 33, Lord Holland; 36, Mlle. d'Este, daughter of the Duke of Sussex, 1835; 39, Lord Melbourne, 1837.
 
-Aldford Street (_circa_ 1734) was named Chapel Street (from Grosvenor Chapel) until 1886. Part of the north side has been lately pulled down, and with it No. 13, where Beau Brummell lived in 1816 and Sir Thomas Rivers Wilson in 1841.
+Aldford Street (circa 1734) was named Chapel Street (from Grosvenor Chapel) until 1886. Part of the north side has been lately pulled down, and with it No. 13, where Beau Brummell lived in 1816 and Sir Thomas Rivers Wilson in 1841.
 
 Other inhabitants: No. 23, Shelley, 1813; 5, Earl of Kilmorey.
 
-Deanery Street was built _circa_ 1737, and was first called Dean and Chapel Street, from the Chapter of Westminster, the ground landlords. In Tilney Street (_circa_ 1750) lived Soame Jenyns, d. 1787; No. 2, Viscount Esher; 5, Lord Brampton; 6, Mrs. Fitzherbert, wife of George IV.
+Deanery Street was built circa 1737, and was first called Dean and Chapel Street, from the Chapter of Westminster, the ground landlords. In Tilney Street (circa 1750) lived Soame Jenyns, d. 1787; No. 2, Viscount Esher; 5, Lord Brampton; 6, Mrs. Fitzherbert, wife of George IV.
 
-Great Stanhope Street, built _circa_ 1750 by Lord Chesterfield, is broad, and contained fifteen spacious houses, of which No. 7 was demolished to build a mansion in Park Lane for a millionaire.
+Great Stanhope Street, built circa 1750 by Lord Chesterfield, is broad, and contained fifteen spacious houses, of which No. 7 was demolished to build a mansion in Park Lane for a millionaire.
 
-Inhabitants: No. 1, Lord Southampton, 1796, Duke of Bedford, 1810, Earl Bathurst, 1822, Duke of Manchester, 1890; No. 1, Viscount Clifden; 4, Earl of Mansfield, 1823, Marquis of Exeter, 1829, Lord Brougham, 1834; 5, Lord Raglan, 1853; 6, Lord Reay; 9, Lord Palmerston, 1814-1843; 10, Bamber Gascoyne, grandfather of the present Marquis of Salisbury; 12, Colonel Barré, d. 1802; Sir Robert Peel, 1820-25; 15, Viscount Hardinge, d. 1856.
-
-Waverton Street was renamed in 1886, instead of Union Street, built _circa_ 1750. Charles Street is so called after Charles, Earl of Falmouth, brother of Lord Berkeley. At the corner of Hayes Street a public-house bears the sign of a running footman in the dress of the last century, with the inscription, "I am the only running footman."
+Waverton Street was renamed in 1886, instead of Union Street, built circa 1750. Charles Street is so called after Charles, Earl of Falmouth, brother of Lord Berkeley. At the corner of Hayes Street a public-house bears the sign of a running footman in the dress of the last century, with the inscription, "I am the only running footman."
 
 Inhabitants of Charles Street: No. 22, H.R.H. the Duke of Clarence (William IV.); Admiral Sir G. Osborn, d. 1792; Sir G. Bulwer Lytton; the Earl of Ellenborough, Viceroy of India; J. H. Scott, of Abbotsford; Thomas Baring, M.P.; Lady Grenville, widow of the Premier, 1806-07; 33, Admiral Sherard Osborn, 1795; Lady Margaret Fitzgerald, d. 1815; Sydney Smith, 1835; 37, Earl of Dartmouth; 39, Earl of Camperdown; 40, Earl of Cork and Orrery; 48, Lord Burghclere; 49, Lord Romilly.
 
-In John Street (_circa_ 1730) is Berkeley Chapel, the property of Lord Fitzhardinge, which dates from about 1750. It is a plain building both within and without. The interior was redecorated in 1874, and the east end and chancel in 1895, when a window was put up to the memory of the late Duke of Clarence. Sydney Smith and Rev. H. F. Cary (1812) are the best known among the incumbents.
+In John Street (circa 1730) is Berkeley Chapel, the property of Lord Fitzhardinge, which dates from about 1750. It is a plain building both within and without. The interior was redecorated in 1874, and the east end and chancel in 1895, when a window was put up to the memory of the late Duke of Clarence. Sydney Smith and Rev. H. F. Cary (1812) are the best known among the incumbents.
 
-In Queen Street (_circa_ 1753) lived: No. 13, Dr. Merriman, 1796-1810; 20, Thomas Duncombe, M.P., 1824; 22, Sir Robert Adair, d. 1855; 21, Duke of Hamilton, d. 1895; 25, R. Brinsley Sheridan, 1810.
+In Queen Street (circa 1753) lived: No. 13, Dr. Merriman, 1796-1810; 20, Thomas Duncombe, M.P., 1824; 22, Sir Robert Adair, d. 1855; 21, Duke of Hamilton, d. 1895; 25, R. Brinsley Sheridan, 1810.
 
 In Chesterfield Street lived George Selwyn, 1776; No. 3, Sir Ian Hamilton; 4, Beau Brummell till 1810; 1, Sir W. H. Bennett.
 
@@ -352,7 +338,7 @@ Chesterfield Gardens contain fine red-brick houses built by Mr. Magniac on the s
 
 Inhabitants: No. 2, Lord Hothfield; 6, Duke of Grafton; 9, Lord Leconfield.
 
-Some fine houses with an outlet by steps to Pitt's Head Mews form Seamore Place (_circa_ 1761).
+Some fine houses with an outlet by steps to Pitt's Head Mews form Seamore Place (circa 1761).
 
 Inhabitants: No. 8, Lady Blessington, 1832-36; 1, Alfred de Rothschild; 2, Lord Blythswood; 7, Sir James Lyle Mackay; 9, Hon. A. de Tatton Egerton.
 
@@ -382,11 +368,9 @@ Half-Moon Street, so called from a public-house at the corner of Piccadilly, was
 
 Here lived: Boswell, 1768; Shelley, 1813; No. 5, Mrs. Pope, actress, d. 1797; 26, Dr. Merriman; 27, Lola Montes, 1849; 29, John Galt, 1830; 40, William Hazlitt, 1827-29; 45, the widow of Charles James Fox, 1809.
 
-On either side of Mayfair Chapel are East and West Chapel Streets, built _circa_ 1785. In the latter, at No. 7, lived Chantrey in 1804. They lead to Shepherd's Market, a congeries of small streets, which occupy the site of Brook Field, so called from Tyburn, which flowed through it. Here was held the May Fair, from which the district derives its name. First held in 1688, it lasted with many vicissitudes till the reign of George III., when the Earl of Coventry, d. 1809, procured its abolition. The ground in 1722 was an irregular open space, but in 1735 Shepherd's Market was built by Edward Shepherd, the lower story consisting of butchers' shops, and the upper containing a theatre where plays were given during the fair time. The block was built in 1860, and now consists of small provision shops.
+On either side of Mayfair Chapel are East and West Chapel Streets, built circa 1785. In the latter, at No. 7, lived Chantrey in 1804. They lead to Shepherd's Market, a congeries of small streets, which occupy the site of Brook Field, so called from Tyburn, which flowed through it. Here was held the May Fair, from which the district derives its name. First held in 1688, it lasted with many vicissitudes till the reign of George III., when the Earl of Coventry, d. 1809, procured its abolition. The ground in 1722 was an irregular open space, but in 1735 Shepherd's Market was built by Edward Shepherd, the lower story consisting of butchers' shops, and the upper containing a theatre where plays were given during the fair time. The block was built in 1860, and now consists of small provision shops.
 
 Whitehorse Street, built about 1738, is so called from a public-house. In Carrington Street (1738) was the residence of Kitty Fisher and of Samuel Carte, the antiquary. Here also was the Dog and Duck tavern, behind which was a pond 200 feet square, where the sport of duck-hunting was pursued in the eighteenth century. The site is now marked by Ducking Pond Mews. In Carrington Mews are the Curzon Schools in connection with Christ Church, Down Street; they were built about 1826, and provide tuition for 85 boys, 90 girls, and 110 infants. In Derby Street, No. 5 is the parish mission-house, used also for parochial meetings. Little Stanhope Street was built about 1761, and leads to Hertford Street (1764), now chiefly inhabited by doctors.
-
-Here lived: Lord Charlemont, 1766; Lord Goderich, 1782; Earl of Mornington, 1788-97; No. 10, General Burgoyne, d. 1792; R. Brinsley Sheridan, 1796-1800; Mr. Dent, d. 1819; 11, Earl of Sandwich, d. 1792; 12, George Tierney, 1796-99; 14, Earl Grey, 1799, Sir W. Jenner; 23, Robert Dundas, 1810, Charles Bathurst, 1822; 26, Earl of Liverpool, d. 1818; 36, Lord Langdale, 1829, Lord Lytton, 1831-34; 37, Granville Penn, 1822-24.
 
 In this street also the Duke of Cumberland, brother of George III., married Miss Horton, the actress. On the site of Down Street (1730) stood Mr. Deane's school, where Pope was educated. The north end was called Carrington Place (1774) until 1867. On the west side is Christ Church, a building of great beauty erected in 1863, with a one-sided transept. The east window was presented by the Hope family. The street has been lately rebuilt with red-brick flats and chambers.
 
@@ -394,7 +378,7 @@ Inhabitants: William Hazlitt, 1823-27; No. 8, Rev. H. F. Cary, translator of Dan
 
 Brick Street at its southern end was until 1878 called Engine Street, from a water-wheel by the Tyburn, which here crossed Piccadilly.
 
-Piccadilly enters our district at the end of Bond Street, and forms its boundary as far as Hyde Park Corner. The origin of the name is obscure; the street is first so called in Gerard's "Herbal," 1633, but as early as 1623 (and up to 1685) a gaming-house named Piccadilly Hall stood near Coventry Street. In 1617, and for some years afterwards, the name "Piccadill" was given to a fashionable collar, according to Gifford, derived from _picca_, a spearhead, owing to the spiky nature of the folds. Hence it may have been applied as a nickname to the hall and street, but there are numerous other conjectural derivations. The name was originally given to the part extending from the Haymarket to Sackville Street. From that point to Brick Street was styled Portugal Row, from Catharine of Braganza, wife of Charles II. The stone bridge over Tyburn gave its name to the short distance between Brick Street and Down Street; west of that was Hyde Park Road. As the houses were built the name Piccadilly spread westwards, until, soon after 1770, the whole street was so called. From the Park to Berkeley Street was also popularly known as Hyde Park Corner, now confined to the actual vicinity of the Park. In the sixteenth century Piccadilly was a lonely country road known as the "Way to Redinge." In 1700 the western portion was occupied by statuary yards, which soon after 1757 gave way to houses. The remainder contains many large private houses, and in recent years has been further changed by the erection of numerous handsome club-houses. In 1844 it was widened between Bolton Street and Park Lane by taking in a strip of the Green Park with a row of trees, near the entrance to Constitution Hill, and throwing it into the roadway; and again in 1902 by cutting off a part of the Park. The following are the principal buildings:
+Piccadilly enters our district at the end of Bond Street, and forms its boundary as far as Hyde Park Corner. The origin of the name is obscure; the street is first so called in Gerard's "Herbal," 1633, but as early as 1623 (and up to 1685) a gaming-house named Piccadilly Hall stood near Coventry Street. In 1617, and for some years afterwards, the name "Piccadill" was given to a fashionable collar, according to Gifford, derived from picca, a spearhead, owing to the spiky nature of the folds. Hence it may have been applied as a nickname to the hall and street, but there are numerous other conjectural derivations. The name was originally given to the part extending from the Haymarket to Sackville Street. From that point to Brick Street was styled Portugal Row, from Catharine of Braganza, wife of Charles II. The stone bridge over Tyburn gave its name to the short distance between Brick Street and Down Street; west of that was Hyde Park Road. As the houses were built the name Piccadilly spread westwards, until, soon after 1770, the whole street was so called. From the Park to Berkeley Street was also popularly known as Hyde Park Corner, now confined to the actual vicinity of the Park. In the sixteenth century Piccadilly was a lonely country road known as the "Way to Redinge." In 1700 the western portion was occupied by statuary yards, which soon after 1757 gave way to houses. The remainder contains many large private houses, and in recent years has been further changed by the erection of numerous handsome club-houses. In 1844 it was widened between Bolton Street and Park Lane by taking in a strip of the Green Park with a row of trees, near the entrance to Constitution Hill, and throwing it into the roadway; and again in 1902 by cutting off a part of the Park. The following are the principal buildings:
 
 At the corner of Albemarle Street the Albemarle Hotel. Hatchett's restaurant, formerly called the New White Horse Cellar. After the resuscitation of stage-coaching in 1886, Hatchett's was a favourite starting-place, but is now little patronized. The new White Horse Cellar was named after the White Horse Cellar (No. 55) on the south side, so called from the crest of the House of Hanover, which existed in 1720, and was widely renowned as a coaching centre. It is now closed.
 
@@ -466,10 +450,6 @@ Park Side, the north side of Knightsbridge, is freehold of the Dean and Chapter,
 
 West of the chapel on the site of the hospital stood the Cannon Brewery, erected in 1804, and demolished in 1841 to make Albert Gate. The French Embassy, east of the gate, was built by Cubitt in 1852 for Hudson, the Railway King, and has lately been enlarged. The stone bridge was removed, and the stream arched over in 1841.
 
-[Illustration: MAYFAIR DISTRICT.
-
-Published by A. & C. Black, London.]
-
 In 1765 George II. attempted to buy the fields adjoining Buckingham Palace to the west, but as Granville refused to sanction the expenditure of £20,000 for the purpose, the property was bought by Lord Grosvenor for £30,000, and Grosvenor Place was built in 1767-70, overlooking the Palace gardens. It has always been a fashionable place of residence. The houses below St. George's Hospital were formerly small and plain. The best-known inhabitants were: No. 1, Dr. Lewes' School of Anatomy and Medicine; 4, Lord Egremont (the third); north corner of Halkin Street, the Earl of Carlisle, Byron's guardian.
 
 These houses were replaced in 1873-76 by five palatial stone houses built for the Duke of Grafton, Duke of Northumberland, Sir Anthony Rothschild, and Earl Stanhope.
@@ -500,11 +480,11 @@ Wilton Place stands on the site of a cow-yard, and is a broad street with fine h
 
 Here lived: No. 4, Miss Reynolds, actress; 13, Hon. Thomas Stapleton, antiquary; 15, Sir James Macdonald, the defender of Hougoumont, d. 1857; 21, Mr. Westmacott.
 
-In the adjoining Kinnerton Street (1826), so called from one of the Grosvenor estates, stood the dissecting school and anatomical museum of St. George's Hospital, removed to the new wing in 1868. At No. 75 is an institute for providing and promoting humane treatment of animals, founded by Lady Frances Trevanion _circa_ 1890. It is supported by voluntary contributions.
+In the adjoining Kinnerton Street (1826), so called from one of the Grosvenor estates, stood the dissecting school and anatomical museum of St. George's Hospital, removed to the new wing in 1868. At No. 75 is an institute for providing and promoting humane treatment of animals, founded by Lady Frances Trevanion circa 1890. It is supported by voluntary contributions.
 
 Motcomb Street was built in 1828, and named after the property of the Dowager Marchioness of Westminster in Dorset.
 
-On the north side is the Pantechnicon, built _circa_ 1834 as a bazaar for the sale of carriages, furniture, etc.; it had also a wine and toy department. It was burnt down in 1874, but has been rebuilt, and is now used for storing furniture, etc.
+On the north side is the Pantechnicon, built circa 1834 as a bazaar for the sale of carriages, furniture, etc.; it had also a wine and toy department. It was burnt down in 1874, but has been rebuilt, and is now used for storing furniture, etc.
 
 West Halkin Street and Halkin Place on the west side, and Halkin Street on the east side of the Square, are named after Halkin Castle, the Duke of Westminster's seat in Flintshire. The first contains a chapel of singular shape, the northern end being wider than the southern. It was built by Seth Smith as an Episcopal church, but is now Presbyterian.
 
@@ -522,7 +502,7 @@ Inhabitants: General Caulfield; Sir Robert Gardiner, Sir H. Duncan, d. 1836; Sir
 
 Off Eaton Place is West Eaton Place, where lived General Sir Peregrine Maitland, d. 1852.
 
-Belgrave Place, so named in 1879 instead of Upper Eccleston Street; and Upper Belgrave Street, built _circa_ 1827, have the same general characteristics.
+Belgrave Place, so named in 1879 instead of Upper Eccleston Street; and Upper Belgrave Street, built circa 1827, have the same general characteristics.
 
 Inhabitants: No. 2, Mrs. Gore; 3, Lord Charles Wellesley; 13, Earl of Munster, son of William IV., who shot himself in 1842. It is now Lord Harewood's residence.
 
@@ -556,7 +536,7 @@ On the west side, at the corner of Buckingham Palace Road, are Belgrave Mansions
 
 At the north-east end of Ebury Street is Victoria Square, a small square of plain houses built about 1837, out of which Albert Street leads to Grosvenor Place. In the square lived, at No. 8, Thomas Campbell, 1841-43; 5, Earl of Mount Edgcumbe.
 
-At the other end, near Ebury Bridge, is Ebury Square, built about 1820 on the site of Ebury Farm. This ancient property, which derives its name from the Saxon _ey_, water, and _burgh_, a fortified place, is mentioned in 1307, when permission was granted by Edward I. to John de Benstede to fortify it. In Queen Elizabeth's time it consisted of a farm of 430 acres, let on lease for £21 per annum. In 1676 it came into the possession of the Grosvenor family, and in 1725 embraced a long narrow area, reaching from Buckingham House to the Thames between the Westbourne and the present Westmoreland Street.
+At the other end, near Ebury Bridge, is Ebury Square, built about 1820 on the site of Ebury Farm. This ancient property, which derives its name from the Saxon ey, water, and burgh, a fortified place, is mentioned in 1307, when permission was granted by Edward I. to John de Benstede to fortify it. In Queen Elizabeth's time it consisted of a farm of 430 acres, let on lease for £21 per annum. In 1676 it came into the possession of the Grosvenor family, and in 1725 embraced a long narrow area, reaching from Buckingham House to the Thames between the Westbourne and the present Westmoreland Street.
 
 The square was partially destroyed in 1868, but the old houses remain on the north-west and south sides. In the centre is a garden, and the ground between it and Buckingham Palace Road is occupied by St. Michael's National Schools, opened in 1870, a spacious building, accommodating about a thousand scholars; there is a large playground. The site had been previously occupied by the Pimlico Literary Institution, built in 1830 from designs by J. P. Deering.
 
@@ -632,9 +612,9 @@ In Gloucester Street is the Belgrave Hospital for Children, founded in 1866 by t
 
 Clarendon Street (1858) absorbed Warwick Place in 1870. Stanley Street (1851) was renamed Alderney Street in 1879, Winchester Street 1852, Cumberland Street 1852.
 
-Ebury Bridge is the oldest of the bridges over the railway and canal. It was known in early days as Chelsea, and afterwards as Waterworks Bridge, a wooden structure. A turnpike existed here until 1825. At the south end stood Jenny's Whim, a celebrated tavern and pleasure-garden, perhaps named from the name of the proprietress and the fantastic way it was laid out. It was in the height of its popularity about 1750, and came to an end _circa_ 1804. When the railway was widened in 1863 all vestiges of it were swept away.
+Ebury Bridge is the oldest of the bridges over the railway and canal. It was known in early days as Chelsea, and afterwards as Waterworks Bridge, a wooden structure. A turnpike existed here until 1825. At the south end stood Jenny's Whim, a celebrated tavern and pleasure-garden, perhaps named from the name of the proprietress and the fantastic way it was laid out. It was in the height of its popularity about 1750, and came to an end circa 1804. When the railway was widened in 1863 all vestiges of it were swept away.
 
-St. George's Row was built as Monster Row _circa_ 1785, and renamed in 1833. Here was the site of the manor-house of Neyte. The Monster public-house commemorates the old Monster tavern and garden, the name being probably a corruption of monastery.
+St. George's Row was built as Monster Row circa 1785, and renamed in 1833. Here was the site of the manor-house of Neyte. The Monster public-house commemorates the old Monster tavern and garden, the name being probably a corruption of monastery.
 
 At the corner of Warwick Street are the Pimlico Rooms, containing a hall for entertainments, etc., and occupied by the Ebury Mission and Pimlico day-school for boys, girls, and infants. Adjoining the railway is a double row of industrial dwellings, built by the trustees of the Peabody fund under the name of Peabody's Buildings.
 
@@ -648,17 +628,13 @@ At the north end is St. Saviour's Church, built in 1864 from designs by Cundy in
 
 In Claverton Street (1852) is a Methodist Wesleyan chapel, in Classical style, with seats for 1,000.
 
-In Glasgow Terrace (1851), formerly Caledonia Street, are St. Saviour's and St. Gabriel's National Schools. This neighbourhood contains many works and offices, the largest of which is Taylor's repository for storing property. Along the river runs the Grosvenor Road, part of the Thames Embankment. The houses built on and near it were generally known in the last century as the Neat Houses. Terraces with various names--Albion Terrace, Pier Terrace, Erin Place (1826), Thames Parade (1827), Thames Bank (1828)--were incorporated with the road in recent years. Facing the river is All Saints' Church, a chapel of ease to St. Gabriel's, by Cundy, built _circa_ 1870 to replace a mission church; opposite it is the Pimlico Pier for river steamboats. Adjoining St. George's Square is the Army Clothing Factory, established in 1857 in the Vauxhall Bridge Road as an experiment to provide labour for women. The present establishment was opened in 1859, and has since been largely increased, occupying a space of about 7 acres. The east block is the Government store, the west the factory, the centre of which is occupied by a glass-roofed hall, three stories high, surrounded by spacious galleries.
-
-[Illustration: BELGRAVIA DISTRICT.
-
-Published by A. & C. Black, London.]
+In Glasgow Terrace (1851), formerly Caledonia Street, are St. Saviour's and St. Gabriel's National Schools. This neighbourhood contains many works and offices, the largest of which is Taylor's repository for storing property. Along the river runs the Grosvenor Road, part of the Thames Embankment. The houses built on and near it were generally known in the last century as the Neat Houses. Terraces with various names--Albion Terrace, Pier Terrace, Erin Place (1826), Thames Parade (1827), Thames Bank (1828)--were incorporated with the road in recent years. Facing the river is All Saints' Church, a chapel of ease to St. Gabriel's, by Cundy, built circa 1870 to replace a mission church; opposite it is the Pimlico Pier for river steamboats. Adjoining St. George's Square is the Army Clothing Factory, established in 1857 in the Vauxhall Bridge Road as an experiment to provide labour for women. The present establishment was opened in 1859, and has since been largely increased, occupying a space of about 7 acres. The east block is the Government store, the west the factory, the centre of which is occupied by a glass-roofed hall, three stories high, surrounded by spacious galleries.
 
 PADDINGTON
 
 BY G. E. MITTON
 
-_Derivation._
+Derivation.
 
 The origin of the word Paddington is very obscure. Mr. Edwards in his "Names of Places" gives "Pad, padi, A.S. equivalent to Paeda, King of Mercia; hence Paddington, the town of Paeda's descendants."
 
@@ -674,7 +650,7 @@ In Rocque's map (1748) only the Westbourne is marked, but we see Tyburn Turnpike
 
 In Rocque's 1748 map the district is nearly all open ground; part of the Harrow Road is marked, and there are a few houses on it near the Edgware Road. The Green Lane, now Warwick Road, runs into it from the north. The Pest House is marked prominently about where the chapel stands in Craven Terrace in the south of the parish. Below is marked "Bayswatering." Queen's Road is Westbourne Green Lane, and the green itself is very nearly where Royal Oak Station now stands. About it there are a few scattered houses.
 
-_History._
+History.
 
 "King Edgar gave the Manor of Paddington to Westminster Abbey;" this Lysons affirms without any comment. Dart varies the tradition slightly by asserting that it was Dunstan and not the King who presented the manor to the Abbey. But later writers have thrown discredit on both statements. Paddington is not mentioned in the Conqueror's Survey, which points to the fact that it was not at that date a separate manor. Robins, on the authority of the Rev. Richard Widmore, for many years librarian to the Dean and Chapter of Westminster, boldly states that the documents supposed to prove this gift are undoubted forgeries.
 
@@ -700,7 +676,7 @@ King Henry also held other lands here, which he had obtained by exchange or purc
 
 Westbourne remained in the possession of the Dean and Chapter of Westminster; thus the two manors parted company. Paddington was confiscated during the Commonwealth, but was claimed by Bishop Sheldon at the Restoration. It was restored to him, and he let it to his nephew, Sir Joseph Sheldon, knight, and Daniel Sheldon. It was held by the Sheldon family until 1740, when it was let by Gibson, the Bishop of London, to Sir John Frederick, in whose family it remained for many generations.
 
-_Perambulations._
+Perambulations.
 
 A survey of London in 1827 shows us very few streets in the quarter to the south of Praed Street and east of Westbourne Terrace and Street. Connaught Square and Connaught Place are marked, and the curious rectangular piece of ground of about 5 acres belonging to St. George's, Hanover Square. This was bought by St. George's Vestry in 1764, when the land was surrounded by fields, and was suitable for a cemetery. Among others buried there was Laurence Sterne, whose body is said to have been exhumed by body-snatchers. But this ground does not belong to Paddington. In the above-mentioned survey Cambridge Street is Sovereign Street, and the oval piece with Southwick Crescent at one end is Polygon Crescent, a name now only retained in Polygon Mews.
 
@@ -768,27 +744,27 @@ A house, No. 13, close by the hospital, is one of Dr. Stainer's Homes for Deaf a
 
 The Paddington charities may be here described. But it must be remembered that amounts where mentioned are only given in general terms, and are liable to variation.
 
-The _Bread and Cheese Charity_ is of very ancient origin, and is said to have been founded by two maiden ladies. The bequest was in the form of land, though the name of the donors and the date of the gift are unknown. With the rents of the land bread and cheese were purchased, and thrown from the church tower to poor people on the Sunday before Christmas. The annual income arising from this source is now divided, being expended partly upon education, partly upon apprenticeship, and a certain amount upon coals and blankets to be distributed among the poor of the parish.
+The Bread and Cheese Charity is of very ancient origin, and is said to have been founded by two maiden ladies. The bequest was in the form of land, though the name of the donors and the date of the gift are unknown. With the rents of the land bread and cheese were purchased, and thrown from the church tower to poor people on the Sunday before Christmas. The annual income arising from this source is now divided, being expended partly upon education, partly upon apprenticeship, and a certain amount upon coals and blankets to be distributed among the poor of the parish.
 
-_Johnson's Charity_ is a rent-charge of £1 a year, distributed in small sums among the poor of the parish. The date of this bequest is not known.
+Johnson's Charity is a rent-charge of £1 a year, distributed in small sums among the poor of the parish. The date of this bequest is not known.
 
-_Lyon's Charity_ is of very ancient date--namely, 1578. It consists of an estate in Kilburn and an estate in Paddington, and is distributed among many different parishes. The greater part of the income, which, of course, varies in amount, goes to the repairing of roads.
+Lyon's Charity is of very ancient date--namely, 1578. It consists of an estate in Kilburn and an estate in Paddington, and is distributed among many different parishes. The greater part of the income, which, of course, varies in amount, goes to the repairing of roads.
 
-_Harvest's Charity_ in 1610 bequeathed an estate to the parishes of Paddington and Marylebone for repairing the highways. The income derived from this source is devoted to the above-mentioned purpose.
+Harvest's Charity in 1610 bequeathed an estate to the parishes of Paddington and Marylebone for repairing the highways. The income derived from this source is devoted to the above-mentioned purpose.
 
-_Dr. Compton's and Margaret Robertson's, or Robinson's Charity._--This is supposed to have been partly the gift of Dr. Compton, Bishop of London. The first grant was made in 1717, which was after Dr. Compton's death, but it is possible that he promised the gift which was granted by his successor, Dr. Robinson. Lysons says "the donation was confirmed by Dr. Robinson." "The first admission to the land, the property of Margaret Robertson's Charity, was on the 18th day of April, 1721" (Charity Commissioners' Report). The same persons are trustees for both charities. The gross total income, which amounts to about £535, is distributed as follows: £321 for education purposes, £107 for apprenticing, and the same as the latter sum to be given to the poor of the parish in kind.
+Dr. Compton's and Margaret Robertson's, or Robinson's Charity.--This is supposed to have been partly the gift of Dr. Compton, Bishop of London. The first grant was made in 1717, which was after Dr. Compton's death, but it is possible that he promised the gift which was granted by his successor, Dr. Robinson. Lysons says "the donation was confirmed by Dr. Robinson." "The first admission to the land, the property of Margaret Robertson's Charity, was on the 18th day of April, 1721" (Charity Commissioners' Report). The same persons are trustees for both charities. The gross total income, which amounts to about £535, is distributed as follows: £321 for education purposes, £107 for apprenticing, and the same as the latter sum to be given to the poor of the parish in kind.
 
-_The Almshouse Charity._--Paddington is singularly deficient in almshouses, the only houses of the kind having been pulled down between 1860 and 1870. These stood opposite the Vestry Hall, and are mentioned below. The Almshouse Charity includes the charity of Frances King. It is described as having been mentioned first on the Court Rolls of the manor of Paddington in 1720, but Lysons, in referring to the same charity, says: "Several small almshouses were built at the parish expense in the year 1714." There were seventeen of these almshouses in all, inclusive of four built by Samuel Pepys Cockerell. Two of them were used as rooms by the master and mistress of the Charity School. Some of these houses must have been pulled down previous to the year 1853, for at that date the Vestry applied for permission to pull down the twelve almshouses in the Harrow Road, considering that the estate could be more advantageously administered. It was not until 1867, however, that the order of the Court of Chancery was finally obtained, and after the demolition part of the land was let on a building lease. Another part, with a frontage to the Harrow Road, was let also on a building lease 1869. The houses erected on this are Nos. 111, 113, 115, 117, 119, Harrow Road. Frances King's Charity was £200, given by will in 1845 to be expended in coals for the inhabitants of the above-mentioned almshouses. The total income of the Almshouse Charity is somewhere about £200; of this amount the trustees pay a yearly sum of £50 to the trustees of St. Mary's School, and the remainder is applied to necessary expenses, and to pensions of £10 to £12 a year to deserving candidates in the parish.
+The Almshouse Charity.--Paddington is singularly deficient in almshouses, the only houses of the kind having been pulled down between 1860 and 1870. These stood opposite the Vestry Hall, and are mentioned below. The Almshouse Charity includes the charity of Frances King. It is described as having been mentioned first on the Court Rolls of the manor of Paddington in 1720, but Lysons, in referring to the same charity, says: "Several small almshouses were built at the parish expense in the year 1714." There were seventeen of these almshouses in all, inclusive of four built by Samuel Pepys Cockerell. Two of them were used as rooms by the master and mistress of the Charity School. Some of these houses must have been pulled down previous to the year 1853, for at that date the Vestry applied for permission to pull down the twelve almshouses in the Harrow Road, considering that the estate could be more advantageously administered. It was not until 1867, however, that the order of the Court of Chancery was finally obtained, and after the demolition part of the land was let on a building lease. Another part, with a frontage to the Harrow Road, was let also on a building lease 1869. The houses erected on this are Nos. 111, 113, 115, 117, 119, Harrow Road. Frances King's Charity was £200, given by will in 1845 to be expended in coals for the inhabitants of the above-mentioned almshouses. The total income of the Almshouse Charity is somewhere about £200; of this amount the trustees pay a yearly sum of £50 to the trustees of St. Mary's School, and the remainder is applied to necessary expenses, and to pensions of £10 to £12 a year to deserving candidates in the parish.
 
 Denis Chirac left in 1777 a sum of £100 (Report Charity Commissioners; Lysons says £138) for the benefit of the poor children of the parish. This amount, together with £120 given by Baron Maseres, was applied to the building of a schoolroom. The old Charity School, still standing near the site of the almshouses, was built in 1822 upon copyhold land granted for the purpose by the Bishop. St. Mary's Schools at present stand near the spot in Church Place.
 
-_Abourne's Charity_ was left in 1767. It is at present £300 in stock, and produces an annual income of from £8 to £9, distributed in bread among the poor of the parish.
+Abourne's Charity was left in 1767. It is at present £300 in stock, and produces an annual income of from £8 to £9, distributed in bread among the poor of the parish.
 
-_Simmonds' Charity_ consists of the dividends on £600 stock, from which an annual income of from £16 to £20 is distributed among poor women of the parish in sums of 10s. 6d.
+Simmonds' Charity consists of the dividends on £600 stock, from which an annual income of from £16 to £20 is distributed among poor women of the parish in sums of 10s. 6d.
 
-_Marion Mayne's Charity._--In 1854 Marion Mayne left a sum of money by her will for keeping in repair certain tombstones, tablets, etc., including her own, and a sum for the maintenance of Paddington Green in good order, and a sum to be expended in annuities among the poor of the parish. The present income is derived from the dividends on £6,416 1s. 7d. stock, the latest income of which is expended as directed.
+Marion Mayne's Charity.--In 1854 Marion Mayne left a sum of money by her will for keeping in repair certain tombstones, tablets, etc., including her own, and a sum for the maintenance of Paddington Green in good order, and a sum to be expended in annuities among the poor of the parish. The present income is derived from the dividends on £6,416 1s. 7d. stock, the latest income of which is expended as directed.
 
-_Smith Charity._--Under Augustus Frederick Smith's will, proved March 19, 1881, dividends on £9,985 3s. 8d. were left to the parish. The income is between £200 and £300. This is distributed amongst poor women about sixty years of age resident in Paddington, in pensions of not more than £20, or less than £10 per annum.
+Smith Charity.--Under Augustus Frederick Smith's will, proved March 19, 1881, dividends on £9,985 3s. 8d. were left to the parish. The income is between £200 and £300. This is distributed amongst poor women about sixty years of age resident in Paddington, in pensions of not more than £20, or less than £10 per annum.
 
 Following St. Mary's Terrace northwards, we see on the east side a curious little passage leading to a small Welsh chapel, an iron building. Close by the chapel stands a genuine old cottage, whitewashed and thatched, a remnant of the time when Paddington was largely composed of open ground. This cottage is said by an antiquarian authority to be several centuries old. It was granted to the Welsh congregation by the Bishop of London in 1890. Not far from this, up another narrow opening, is an old brick house with quaint red-tiled roof. This is Claremont House. It is picturesque, but has no authentic history. Opening out of St. Mary's Terrace on the east side, Howley and Fulham Places and Porteus Road recall the ownership of the Bishops of London.
 
@@ -805,10 +781,6 @@ On July 13, 1872, while workmen were still busy with the roofing, the church cau
 Adjoining the orphanage is the large red-brick church of St. Augustine. This is a remarkable church both inside and out. It was designed by J. L. Pearson, who thereby obtained the distinction of adding the letters R.A. to his name. Through this building he also obtained the commission to build Truro Cathedral. The church, as above stated, is of red brick, in the first Pointed style, with long lancet windows. At the four corners are four Pointed towers enriched with stonework. The centre steeple has never been added, for want of funds, though the foundations for it are deeply laid. The interior is very picturesque. There is a triforium formed by the bays of the arches carried up from the centre aisle. The roof is groined, and the chancel-screen, pulpit, walls of the chancel, and the reredos are all stonework, with niches fitted with stone figures. In the transeptal chapels are some fine oil paintings executed on brick; that in the south chapel is the work of a prize pupil of the Royal Academy. The church was built entirely owing to the exertions of the present vicar, Mr. Kirkpatrick, who himself contributed largely. An iron church on the same site was erected in 1870, and was so constructed that the present building could be built over and enclose it; therefore service was never interrupted for one day during the process. In 1871 the greater part of the church was built, and in 1877 the nave was opened. It was completed in 1880.
 
 There is very little of interest in the remaining part of the district. St. Peter's Church, Elgin Avenue, was consecrated on August 12, 1872. The church is built of Kentish ragstone, and is in a plain Early English style, with an apse at the east end. The square tower, surmounted by a short steeple, was added a few years later. The pillars are of polished Aberdeen granite. St. Peter's National Schools lie to the south in Chippenham Road. In Fernhead Road there is a Wesleyan chapel, built in an ornate style with two square towers. Further north, just within the borough boundary, is St. Luke's Church, built of brick, with schools attached. This was consecrated in January, 1877, and is in a severe Gothic style.
-
-[Illustration: BAYSWATER DISTRICT.
-
-Published by A. & C. Black, London.]
 
 INDEX
 
@@ -2506,20 +2478,4 @@ Zoological Society, 21
 
 THE END
 
-* * * * *
-
 BILLING AND SONS, LTD., PRINTERS, GUILDFORD
-
-* * * * *
-
-Transcriber's note:
-
-The following errors in the original index have been corrected.
-
-Radcliffe, Mrs., 74 was Redcliffe, Mrs., and appeared between Reay and Reid.
-
-Savile Club, 52 was Savill Club, 52
-
-Stratford de Redclyffe, Lord, 13 was Stratford de Redcliffe, Lord, 13
-
-Stratheden, Lord, 37 was Strathden, Lord, 37

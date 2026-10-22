@@ -482,7 +482,121 @@ fn load_directory_rejects_path_that_is_not_a_directory() {
 
 
 
+fn tokenizer_test_corpus() -> String {
+    let words: [&str; 24] = [
+        "the", "detective", "examined", "window", "carefully", "because",
+        "yesterday", "morning", "station", "platform", "gentleman",
+        "revolver", "staircase", "evidence", "conclusion", "mysterious",
+        "telegram", "landlady", "coachman", "fortnight", "garden",
+        "lantern", "whispered", "silence",
+    ];
 
+    let mut state: u64 = 12345;
+    let mut text: String = String::new();
+
+    for _ in 0..600 {
+        for _ in 0..12 {
+            state = state
+                .wrapping_mul(6364136223846793005)
+                .wrapping_add(1442695040888963407);
+
+            let index: usize = (state >> 33) as usize % words.len();
+
+            text.push_str(words[index]);
+            text.push(' ');
+        }
+
+        text.push('\n');
+    }
+
+    text
+}
+
+fn train_test_tokenizer(name: &str, vocab_size: usize) -> (std::path::PathBuf, usize) {
+    let dir = make_temp_dir(name);
+
+    std::fs::write(dir.join("book.txt"), tokenizer_test_corpus()).unwrap();
+
+    let files = orange_aide::data::list_text_files(&dir).unwrap();
+    let output = dir.join("tokenizer.json");
+
+    let size: usize =
+        orange_aide::data::train_tokenizer_from(&files, &output, vocab_size).unwrap();
+
+    (dir, size)
+}
+
+#[test]
+fn tokenizer_tokens_do_not_span_word_boundaries() {
+    let (dir, _) = train_test_tokenizer("tok_no_span", 400);
+
+    let tokenizer =
+        tokenizers::Tokenizer::from_file(dir.join("tokenizer.json")).unwrap();
+
+    let encoding = tokenizer
+        .encode("the detective examined the window carefully because the gentleman", false)
+        .unwrap();
+
+    for token in encoding.get_tokens() {
+        // A token may start with the space marker, but must not contain
+        // a second one: that would glue several words together.
+        assert!(
+            !token.trim_start_matches('\u{120}').contains('\u{120}'),
+            "token {token:?} spans a word boundary"
+        );
+    }
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
+
+#[test]
+fn tokenizer_round_trips_characters_it_never_saw() {
+    let (dir, _) = train_test_tokenizer("tok_unseen", 400);
+
+    let tokenizer =
+        tokenizers::Tokenizer::from_file(dir.join("tokenizer.json")).unwrap();
+
+    let text: &str = "the cafe\u{e9} and na\u{ef}ve \u{65e5}\u{672c} detective";
+
+    let encoding = tokenizer.encode(text, false).unwrap();
+    let decoded: String = tokenizer.decode(encoding.get_ids(), false).unwrap();
+
+    assert_eq!(decoded, text);
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
+
+#[test]
+fn train_tokenizer_from_respects_requested_vocab_size() {
+    let (dir_small, small) = train_test_tokenizer("tok_small", 300);
+    let (dir_big, big) = train_test_tokenizer("tok_big", 600);
+
+    assert!(small <= 300);
+    assert!(big <= 600);
+    assert!(big > small);
+
+    let loaded =
+        tokenizers::Tokenizer::from_file(dir_big.join("tokenizer.json")).unwrap();
+    assert_eq!(loaded.get_vocab_size(true), big);
+
+    std::fs::remove_dir_all(&dir_small).unwrap();
+    std::fs::remove_dir_all(&dir_big).unwrap();
+}
+
+#[test]
+fn train_tokenizer_from_rejects_empty_file_list_and_zero_vocab() {
+    let dir = make_temp_dir("tok_rejects");
+    let output = dir.join("out.json");
+
+    let none: Vec<std::path::PathBuf> = Vec::new();
+    assert!(orange_aide::data::train_tokenizer_from(&none, &output, 300).is_err());
+
+    std::fs::write(dir.join("book.txt"), tokenizer_test_corpus()).unwrap();
+    let files = orange_aide::data::list_text_files(&dir).unwrap();
+    assert!(orange_aide::data::train_tokenizer_from(&files, &output, 0).is_err());
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
 
 
 

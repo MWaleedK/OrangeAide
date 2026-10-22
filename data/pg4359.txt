@@ -1,5 +1,3 @@
-Produced by Edited by Charles Aldarondo (aldarondo@yahoo.com)
-
 LOMBARD STREET
 
 A Description of the Money Market.
@@ -12,7 +10,7 @@ Introductory.
 
 I venture to call this Essay 'Lombard Street,' and not the 'Money Market,' or any such phrase, because I wish to deal, and to show that I mean to deal, with concrete realities. A notion prevails that the Money Market is something so impalpable that it can only be spoken of in very abstract words, and that therefore books on it must always be exceedingly difficult. But I maintain that the Money Market is as concrete and real as anything else; that it can be described in as plain words; that it is the writer's fault if what he says is not clear. In one respect, however, I admit that I am about to take perhaps an unfair advantage. Half, and more than half, of the supposed 'difficulty' of the Money Market has arisen out of the controversies as to 'Peel's Act,' and the abstract discussions on the theory on which that act is based, or supposed to be based. But in the ensuing pages I mean to speak as little as I can of the Act of 1844; and when I do speak of it, I shall deal nearly exclusively with its experienced effects, and scarcely at all, if at all, with its refined basis.
 
-For this I have several reasons,--one, that if you say anything about the Act of 1844, it is little matter what else you say, for few will attend to it. Most critics will seize on the passage as to the Act, either to attack it or defend it, as if it were the main point. There has been so much fierce controversy as to this Act of Parliament--and there is still so much animosity--that a single sentence respecting it is far more interesting to very many than a whole book on any other part of the subject. Two hosts of eager disputants on this subject ask of every new writer the one question--Are you with us or against us? and they care for little else. Of course if the Act of 1844 really were, as is commonly thought, the _primum mobile_ of the English Money Market, the source of all good according to some, and the source of all harm according to others, the extreme irritation excited by an opinion on it would be no reason for not giving a free opinion. A writer on any subject must not neglect its cardinal fact, for fear that others may abuse him. But, in my judgment, the Act of 1844 is only a subordinate matter in the Money Market; what has to be said on it has been said at disproportionate length; the phenomena connected with it have been magnified into greater relative importance than they at all deserve. We must never forget that a quarter of a century has passed since 1844, a period singularly remarkable for its material progress, and almost marvellous in its banking development. Even, therefore, if the facts so much referred to in 1844 had the importance then ascribed to them, and I believe that in some respects they were even then overstated, there would be nothing surprising in finding that in a new world new phenomena had arisen which now are larger and stronger. In my opinion this is the truth: since 1844, Lombard Street is so changed that we cannot judge of it without describing and discussing a most vigorous adult world which then was small and weak. On this account I wish to say as little as is fairly possible of the Act of 1844, and, as far as I can, to isolate and dwell exclusively on the 'Post-Peel' agencies, so that those who have had enough of that well-worn theme (and they are very many) may not be wearied, and that the new and neglected parts of the subject may be seen as they really are.
+For this I have several reasons,--one, that if you say anything about the Act of 1844, it is little matter what else you say, for few will attend to it. Most critics will seize on the passage as to the Act, either to attack it or defend it, as if it were the main point. There has been so much fierce controversy as to this Act of Parliament--and there is still so much animosity--that a single sentence respecting it is far more interesting to very many than a whole book on any other part of the subject. Two hosts of eager disputants on this subject ask of every new writer the one question--Are you with us or against us? and they care for little else. Of course if the Act of 1844 really were, as is commonly thought, the primum mobile of the English Money Market, the source of all good according to some, and the source of all harm according to others, the extreme irritation excited by an opinion on it would be no reason for not giving a free opinion. A writer on any subject must not neglect its cardinal fact, for fear that others may abuse him. But, in my judgment, the Act of 1844 is only a subordinate matter in the Money Market; what has to be said on it has been said at disproportionate length; the phenomena connected with it have been magnified into greater relative importance than they at all deserve. We must never forget that a quarter of a century has passed since 1844, a period singularly remarkable for its material progress, and almost marvellous in its banking development. Even, therefore, if the facts so much referred to in 1844 had the importance then ascribed to them, and I believe that in some respects they were even then overstated, there would be nothing surprising in finding that in a new world new phenomena had arisen which now are larger and stronger. In my opinion this is the truth: since 1844, Lombard Street is so changed that we cannot judge of it without describing and discussing a most vigorous adult world which then was small and weak. On this account I wish to say as little as is fairly possible of the Act of 1844, and, as far as I can, to isolate and dwell exclusively on the 'Post-Peel' agencies, so that those who have had enough of that well-worn theme (and they are very many) may not be wearied, and that the new and neglected parts of the subject may be seen as they really are.
 
 The briefest and truest way of describing Lombard Street is to say that it is by far the greatest combination of economical power and economical delicacy that the world has even seen. Of the greatness of the power there will be no doubt. Money is economical power. Everyone is aware that England is the greatest moneyed country in the world; everyone admits that it has much more immediately disposable and ready cash than any other country. But very few persons are aware how much greater the ready balance--the floating loan-fund which can be lent to anyone or for any purpose--is in England than it is anywhere else in the world. A very few figures will show how large the London loan-fund is, and how much greater it is than any other. The known deposits--the deposits of banks which publish their accounts--are, in
 
@@ -37,7 +35,7 @@ But these defects and others in the democratic structure of commerce are compens
 
 In this constant and chronic borrowing, Lombard Street is the great go-between. It is a sort of standing broker between quiet saving districts of the country and the active employing districts. Why particular trades settled in particular places it is often difficult to say; but one thing is certain, that when a trade has settled in any one spot, it is very difficult for another to oust it--impossible unless the second place possesses some very great intrinsic advantage. Commerce is curiously conservative in its homes, unless it is imperiously obliged to migrate. Partly from this cause, and partly from others, there are whole districts in England which cannot and do not employ their own money. No purely agricultural county does so. The savings of a county with good land but no manufactures and no trade much exceed what can be safely lent in the county. These savings are first lodged in the local banks, are by them sent to London, and are deposited with London bankers, or with the bill brokers. In either case the result is the same. The money thus sent up from the accumulating districts is employed in discounting the bills of the industrial districts. Deposits are made with the bankers and bill brokers in Lombard Street by the bankers of such counties as Somersetshire and Hampshire, and those bill brokers and bankers employ them in the discount of bills from Yorkshire and Lancashire. Lombard Street is thus a perpetual agent between the two great divisions of England, between the rapidly-growing districts, where almost any amount of money can be well and easily employed, and the stationary and the declining districts, where there is more money than can be used.
 
-This organisation is so useful because it is so easily adjusted. Political economists say that capital sets towards the most profitable trades, and that it rapidly leaves the less profitable and non-paying trades. But in ordinary countries this is a slow process, and some persons who want to have ocular demonstration of abstract truths have been inclined to doubt it because they could not see it. In England, however, the process would be visible enough if you could only see the books of the bill brokers and the bankers. Their bill cases as a rule are full of the bills drawn in the most profitable trades, and _caeteris paribus_ and in comparison empty of those drawn in the less profitable. If the iron trade ceases to be as profitable as usual, less iron is sold; the fewer the sales the fewer the bills; and in consequence the number of iron bills in Lombard street is diminished. On the other hand, if in consequence of a bad harvest the corn trade becomes on a sudden profitable, immediately 'corn bills' are created in great numbers, and if good are discounted in Lombard Street. Thus English capital runs as surely and instantly where it is most wanted, and where there is most to be made of it, as water runs to find its level.
+This organisation is so useful because it is so easily adjusted. Political economists say that capital sets towards the most profitable trades, and that it rapidly leaves the less profitable and non-paying trades. But in ordinary countries this is a slow process, and some persons who want to have ocular demonstration of abstract truths have been inclined to doubt it because they could not see it. In England, however, the process would be visible enough if you could only see the books of the bill brokers and the bankers. Their bill cases as a rule are full of the bills drawn in the most profitable trades, and caeteris paribus and in comparison empty of those drawn in the less profitable. If the iron trade ceases to be as profitable as usual, less iron is sold; the fewer the sales the fewer the bills; and in consequence the number of iron bills in Lombard street is diminished. On the other hand, if in consequence of a bad harvest the corn trade becomes on a sudden profitable, immediately 'corn bills' are created in great numbers, and if good are discounted in Lombard Street. Thus English capital runs as surely and instantly where it is most wanted, and where there is most to be made of it, as water runs to find its level.
 
 This efficient and instantly-ready organisation gives us an enormous advantage in competition with less advanced countries--less advanced, that is, in this particular respect of credit. In a new trade English capital is instantly at the disposal of persons capable of understanding the new opportunities and of making good use of them. In countries where there is little money to lend, and where that little is lent tardily and reluctantly, enterprising traders are long kept back, because they cannot at once borrow the capital, without which skill and knowledge are useless. All sudden trades come to England, and in so doing often disappoint both rational probability and the predictions of philosophers. The Suez Canal is a curious case of this. All predicted that the canal would undo what the discovery of the passage to India round the Cape effected. Before that all Oriental trade went to ports in the South of Europe, and was thence diffused through Europe. That London and Liverpool should be centres of East Indian commerce is a geographical anomaly, which the Suez Canal, it was said, would rectify. 'The Greeks,' said M. de Tocqueville, 'the Styrians, the Italians, the Dalmatians, and the Sicilians, are the people who will use the Canal if any use it.' But, on the contrary, the main use of the Canal has been by the English. None of the nations named by Tocqueville had the capital, or a tithe of it, ready to build the large screw steamers which alone can use the Canal profitably. Ultimately these plausible predictions may or may not be right, but as yet they have been quite wrong, not because England has rich people--there are wealthy people in all countries--but because she possesses an unequalled fund of floating money, which will help in a moment any merchant who sees a great prospect of new profit.
 
@@ -73,31 +71,11 @@ All which a banker wants to pay his creditors is a sufficient supply of the lega
 
 By the law of England the legal tenders are gold and silver coin (the last for small amounts only), and Bank of England notes. But the number of our attainable bank notes is not, like American 'greenbacks,' dependent on the will of the State; it is limited by the provisions of the Act of 1844. That Act separates the Bank of England into two halves. The Issue Department only issues notes, and can only issue 15,000,000 L. on Government securities; for all the rest it must have bullion deposited. Take, for example an account, which may be considered an average specimen of those of the last few years--that for the last week of 1869:
 
-_An account pursuant to the Act 7th and 8th Victoria, cap. 32, for the week ending on Wednesday, the 29th day of December, 1869._
+An account pursuant to the Act 7th and 8th Victoria, cap. 32, for the week ending on Wednesday, the 29th day of December, 1869.
 
 ISSUE DEPARTMENT.
 
-Notes issued 33,288,640 L| Government debt 11,015,100 L
-| Other securities 3,984,900 L
-| Gold coin and bullion 18,288,640 L
-| Silver bullion
-33,288,640| 33,288,640 L
-
 BANKING DEPARTMENT.
-
-Proprietors' capital 14,553,000 L| Government Securities 13,811,953 L
-Rest 3,103,301 L| Other securities 19,781,988 L
-Public deposits, | Notes 10,389,690 L
-including Exchequer, | Gold and silver coins 907,982 L
-Savings' Banks, |
-Commissioners of |
-National Debt, |
-and dividend |
-accounts 8,585,215 L|
-Other deposits 18,204,607 L|
-Seven-day and other |
-bills 445,490 L|
-44,891,613 L| 44,891,613 L
 
 GEO. FORBES, Chief Cashier.
 
@@ -112,7 +90,7 @@ What then, subject to this preliminary explanation, is the amount of legal tende
 Public deposits 8,585,000 L
 Private deposits 18,205,000 L
 Seven-day and other bills 445,000 L
-------------
+
 Total 27,235,000 L
 
 and a cash reserve of 11,297,000 L. And this is all the cash reserve, we must carefully remember, which, under the law, the Banking Department of the Bank of England--as we cumbrously call it the Bank of England for banking purposes--possesses. That department can no more multiply or manufacture bank notes than any other bank can multiply them. At that particular day the Bank of England had only 11,297,000 L. in its till against liabilities of nearly three times the amount. It had 'Consols' and other securities which it could offer for sale no doubt, and which, if sold, would augment its supply of bank notes--and the relation of such securities to real cash will be discussed presently; but of real cash, the Bank of England for this purpose--the banking bank--had then so much and no more.
@@ -121,9 +99,7 @@ And we may well think this a great deal, if we examine the position of other ban
 
 The London bill brokers do much the same. Indeed, they are only a special sort of bankers who allow daily interest on deposits, and who for most of their money give security. But we have no concern now with these differences of detail. The bill brokers lend most of their money, and deposit the remnant either with the Bank of England or some London banker. That London banker lends what he chooses of it, the rest he leaves at the Bank of England. You always come back to the Bank of England at last. But those who keep immense sums with a banker gain a convenience at the expense of a danger. They are liable to lose them if the bank fail. As all other bankers keep their banking reserve at the Bank of England, they are liable to fail if it fails. They are dependent on the management of the Bank of England in a day of difficulty and at a crisis for the spare money they keep to meet that difficulty and crisis. And in this there is certainly considerable risk. Three times 'Peel's Act' has been suspended because the Banking Department was empty. Before the Act was broken--
 
-In 1847, the Banking Department was reduced to L 1,994,000
-1857 " " L 1,462,000
-1866 " " L 3,000,000
+In 1847, the Banking Department was reduced to L 1,994,000 1857 " " L 1,462,000 1866 " " L 3,000,000
 
 In fact, in none of those years could the Banking Department of the Bank of England have survived if the law had not been broken. Nor must it be fancied that this danger is unreal, artificial, and created by law. There is a risk of our thinking so, because we hear that the danger can be cured by breaking an Act; but substantially the same danger existed before the Act. In 1825, when only coin was a legal tender, and when there was only one department in the Bank, the Bank had reduced its reserve to 1,027,000 L., and was within an ace of stopping payment.
 
@@ -133,7 +109,7 @@ We see then that the banking reserve of the Bank of England--some 10,000,000 L. 
 
 Of late there has been a still further increase in our liabilities. Since the Franco-German war, we may be said to keep the European reserve also. Deposit Banking is indeed so small on the Continent, that no large reserve need be held on account of it. A reserve of the same sort which is needed in England and Scotland is not needed abroad. But all great communities have at times to pay large sums in cash, and of that cash a great store must be kept somewhere. Formerly there were two such stores in Europe, one was the Bank of France, and the other the Bank of England. But since the suspension of specie payments by the Bank of France, its use as a reservoir of specie is at an end. No one can draw a cheque on it and be sure of getting gold or silver for that cheque. Accordingly the whole liability for such international payments in cash is thrown on the Bank of England. No doubt foreigners cannot take from us our own money; they must send here 'value in some shape or other for all they take away. But they need not send 'cash;' they may send good bills and discount them in Lombard Street and take away any part of the produce, or all the produce, in bullion. It is only putting the same point in other words to say that all exchange operations are centering more and more in London. Formerly for many purposes Paris was a European settling-house, but now it has ceased to be so. The note of the Bank of France has not indeed been depreciated enough to disorder ordinary transactions. But any depreciation, however small--even the liability to depreciation without its reality--is enough to disorder exchange transactions. They are calculated to such an extremity of fineness that the change of a decimal may be fatal, and may turn a profit into a loss. Accordingly London has become the sole great settling-house of exchange transactions in Europe, instead of being formerly one of two. And this pre-eminence London will probably maintain, for it is a natural pre-eminence. The number of mercantile bills drawn upon London incalculably surpasses those drawn on any other European city; London is the place which receives more than any other place, and pays more than any other place, and therefore it is the natural 'clearing house.' The pre-eminence of Paris partly arose from a distribution of political power, which is already disturbed; but that of London depends on the regular course of commerce, which is singularly stable and hard to change.
 
-Now that London is the clearing-house to foreign countries, London has a new liability to foreign countries. At whatever place many people have to make payments, at that place those people must keep money. A large deposit of foreign money in London is now necessary for the business of the world. During the immense payments from France to Germany, the sum _in transitu_--the sum in London has perhaps been unusually large. But it will ordinarily be very great. The present political circumstances no doubt will soon change. We shall soon hold in Lombard Street far less of the money of foreign governments; but we shall hold more and more of the money of private persons; for the deposit at a clearing-house necessary to settle the balance of commerce must tend to increase as that commerce itself increases.
+Now that London is the clearing-house to foreign countries, London has a new liability to foreign countries. At whatever place many people have to make payments, at that place those people must keep money. A large deposit of foreign money in London is now necessary for the business of the world. During the immense payments from France to Germany, the sum in transitu--the sum in London has perhaps been unusually large. But it will ordinarily be very great. The present political circumstances no doubt will soon change. We shall soon hold in Lombard Street far less of the money of foreign governments; but we shall hold more and more of the money of private persons; for the deposit at a clearing-house necessary to settle the balance of commerce must tend to increase as that commerce itself increases.
 
 And this foreign deposit is evidently of a delicate and peculiar nature. It depends on the good opinion of foreigners, and that opinion may diminish or may change into a bad opinion. After the panic of 1866, especially after the suspension of Peel's Act (which many foreigners confound with a suspension of cash payments), a large amount of foreign money was withdrawn from London. And we may reasonably presume that in proportion as we augment the deposits of cash by foreigners in London, we augment both the chances and the disasters of a 'run' upon England.
 
@@ -147,7 +123,7 @@ The practice of the Bank has, as we all know, been much and greatly improved. Th
 
 The position of the Bank directors is indeed most singular. On the one side a great city opinion--a great national opinion, I may say, for the nation has learnt much from many panics--requires the directors to keep a large reserve. The newspapers, on behalf of the nation, are always warning the directors to keep it, and watching that they do keep it; but, on the other hand, another less visible but equally constant pressure pushes the directors in exactly the reverse way, and inclines them to diminish the reserve.
 
-This is the natural desire of all directors to make a good dividend for their shareholders. The more money lying idle the less, _caeteris paribus_, is the dividend; the less money lying idle the greater is the dividend. And at almost every meeting of the proprietors of the Bank of England, there is a conversation on this subject. Some proprietor says that he does not see why so much money is kept idle, and hints that the dividend ought to be more.
+This is the natural desire of all directors to make a good dividend for their shareholders. The more money lying idle the less, caeteris paribus, is the dividend; the less money lying idle the greater is the dividend. And at almost every meeting of the proprietors of the Bank of England, there is a conversation on this subject. Some proprietor says that he does not see why so much money is kept idle, and hints that the dividend ought to be more.
 
 Indeed, it cannot be wondered at that the Bank proprietors do not quite like their position. Theirs is the oldest bank in the City, but their profits do not increase, while those of other banks most rapidly increase. In 1844, the dividend on the stock of the Bank of England was 7 per cent, and the price of the stock itself 212; the dividend now is 9 per cent, and the price of the stock 232. But in the same time the shares of the London and Westminster Bank, in spite of an addition of 100 per cent to the capital, have risen from 27 to 66, and the dividend from 6 per cent to 20 per cent. That the Bank proprietors should not like to see other companies getting richer than their company is only natural.
 
@@ -157,7 +133,7 @@ In most banks there would be a wholesome dread restraining the desire of the sha
 
 Since then the Bank of England, as a bank, is exempted from the perpetual apprehension that makes other bankers keep a large reserve the apprehension of discredit--it would seem particularly necessary that its managers should be themselves specially interested in keeping that reserve, and specially competent to keep it. But I need not say that the Bank directors have not their personal fortune at stake in the management of the Bank. They are rich City merchants, and their stake in the Bank is trifling in comparison with the rest of their wealth. If the Bank were wound up, most of them would hardly in their income feel the difference. And what is more, the Bank directors are not trained bankers; they were not bred to the trade, and do not in general give the main power of their minds to it. They are merchants, most of whose time and most of whose real mind are occupied in making money in their own business and for themselves.
 
-It might be expected that as this great public duty was cast upon the Banking Department of the Bank, the principal statesmen (if not Parliament itself) would have enjoined on them to perform it. But no distinct resolution of Parliament has ever enjoined it; scarcely any stray word of any influential statesman. And, on the contrary, there is a whole _catena_ of authorities, beginning with Sir Robert Peel and ending with Mr. Lowe, which say that the Banking Department of the Bank of England is only a Bank like any other bank--a Company like other companies; that in this capacity it has no peculiar position, and no public duties at all. Nine-tenths of English statesmen, if they were asked as to the management of the Banking Department of the Bank of England, would reply that it was no business of theirs or of Parliament at all; that the Banking Department alone must look to it.
+It might be expected that as this great public duty was cast upon the Banking Department of the Bank, the principal statesmen (if not Parliament itself) would have enjoined on them to perform it. But no distinct resolution of Parliament has ever enjoined it; scarcely any stray word of any influential statesman. And, on the contrary, there is a whole catena of authorities, beginning with Sir Robert Peel and ending with Mr. Lowe, which say that the Banking Department of the Bank of England is only a Bank like any other bank--a Company like other companies; that in this capacity it has no peculiar position, and no public duties at all. Nine-tenths of English statesmen, if they were asked as to the management of the Banking Department of the Bank of England, would reply that it was no business of theirs or of Parliament at all; that the Banking Department alone must look to it.
 
 The result is that we have placed the exclusive custody of our entire banking reserve in the hands of a single board of directors not particularly trained for the duty--who might be called 'amateurs,' who have no particular interest above other people in keeping it undiminished--who acknowledge no obligation to keep it undiminished who have never been told by any great statesman or public authority that they are so to keep it or that they have anything to do with it who are named by and are agents for a proprietary which would have a greater income if it was diminished, who do not fear, and who need not fear, ruin, even if it were all gone and wasted.
 
@@ -197,7 +173,7 @@ When reduced to abstract principle, the subject comes to this. An 'alarm' is an 
 
 Not that the help so given by the banks holding that reserve necessarily diminishes it. Very commonly the panic extends as far, or almost as far, as the bank or banks which hold the reserve, but does not touch it or them at all. In this case it is enough if the dominant bank or banks, so to speak, pledge their credit for those who want it. Under our present system it is often quite enough that a merchant or a banker gets the advance made to him put to his credit in the books of the Bank of England; he may never draw a cheque on it, or, if he does, that cheque may come in again to the credit of some other customer, who lets it remain on his account. An increase of loans at such times is often an increase of the liabilities of the bank, not a diminution of its reserve. Just so before 1844, an issue of notes, as in to quell a panic entirely internal did not diminish the bullion reserve. The notes went out, but they did not return. They were issued as loans to the public, but the public wanted no more; they never presented them for payment; they never asked that sovereigns should be given for them. But the acceptance of a great liability during an augmenting alarm, though not as bad as an equal advance of cash, is the thing next worst. At any moment the cash may be demanded. Supposing the panic to grow, it will be demanded, and the reserve will be lessened accordingly.
 
-No doubt all precautions may, in the end, be unavailing. 'On extraordinary occasions,' says Ricardo, 'a general panic may seize the country, when every one becomes desirous of possessing himself of the precious metals as the most convenient mode of realising or concealing his property, against such panic banks have no security _on any system_.' The bank or banks which hold the reserve may last a little longer than the others; but if apprehension pass a certain bound, they must perish too. The use of credit is, that it enables debtors to use a certain part of the money their creditors have lent them. If all those creditors demand all that money at once, they cannot have it, for that which their debtors have used, is for the time employed, and not to be obtained. With the advantages of credit we must take the disadvantages too; but to lessen them as much as we can, we must keep a great store of ready money always available, and advance out of it very freely in periods of panic, and in times of incipient alarm.
+No doubt all precautions may, in the end, be unavailing. 'On extraordinary occasions,' says Ricardo, 'a general panic may seize the country, when every one becomes desirous of possessing himself of the precious metals as the most convenient mode of realising or concealing his property, against such panic banks have no security on any system.' The bank or banks which hold the reserve may last a little longer than the others; but if apprehension pass a certain bound, they must perish too. The use of credit is, that it enables debtors to use a certain part of the money their creditors have lent them. If all those creditors demand all that money at once, they cannot have it, for that which their debtors have used, is for the time employed, and not to be obtained. With the advantages of credit we must take the disadvantages too; but to lessen them as much as we can, we must keep a great store of ready money always available, and advance out of it very freely in periods of panic, and in times of incipient alarm.
 
 The management of the Money Market is the more difficult, because, as has been said, periods of internal panic and external demand for bullion commonly occur together. The foreign drain empties the Bank till, and that emptiness, and the resulting rise in the rate of discount, tend to frighten the market. The holders of the reserve have, therefore, to treat two opposite maladies at once--one requiring stringent remedies, and especially a rapid rise in the rate of interest; and the other, an alleviative treatment with large and ready loans.
 
@@ -217,10 +193,7 @@ The case is worse if the alarm is not confined to the great towns, but is diffus
 
 If we remember that the liabilities of Lombard Street payable on demand are far larger than those of any like market, and that the liabilities of the country are greater still, we can conceive the magnitude of the pressure on the Bank of England when both Lombard Street and the country suddenly and at once come upon it for aid. No other bank was ever exposed to a demand so formidable, for none ever before kept the banking reserve for such a nation as the English. The mode in which the Bank of England meets this great responsibility is very curious. It unquestionably does make enormous advances in every panic
 
-In 1847 the loans on 'private securities'
-increased from 18,963,000 L to 20,409,000 L
-1857 ditto ditto 20,404,000 L to 31,350,000 L
-1866 ditto ditto 18,507,000 L to 33,447,000 L
+In 1847 the loans on 'private securities' increased from 18,963,000 L to 20,409,000 L 1857 ditto ditto 20,404,000 L to 31,350,000 L 1866 ditto ditto 18,507,000 L to 33,447,000 L
 
 But, on the other hand, as we have seen, though the Bank, more or less, does its duty, it does not distinctly acknowledge that it is its duty. We are apt to be solemnly told that the Banking Department of the Bank of England is only a bank like other banks--that it has no peculiar duty in times of panic--that it then is to look to itself alone, as other banks look. And there is this excuse for the Bank. Hitherto questions of banking have been so little discussed in comparison with questions of currency, that the duty of the Bank in time of panic has been put on a wrong ground.
 
@@ -436,7 +409,7 @@ So long as the savings remain in possession of their owners, these hazardous gam
 
 The rise of prices is quickest in an improving state of credit. Prices in general are mostly determined by wholesale transactions. The retail dealer adds a percentage to the wholesale prices, not, of course, always the same percentage, but still mostly the same. Given the wholesale price of most articles, you can commonly tell their retail price. Now wholesale transactions are commonly not cash transactions, but bill transactions. The duration of the bill varies with the custom of the trade; it may be two, three months, or six weeks, but there is always a bill. Times of credit mean times in which the bills of many people are taken readily; times of bad credit, times when the bills of much fewer people are taken, and even of those suspiciously. In times of good credit there are a great number of strong purchasers, and in times of bad credit only a smaller number of weak ones; and, therefore, years of improving credit, if there be no disturbing cause, are years of rising price, and years of decaying credit, years of falling price.
 
-This is the meaning of the saying 'John Bull can stand many things, but he cannot stand two per cent:' it means that the greatest effect of the three great causes is nearly peculiar to England; here, and here almost alone, the excess of savings over investments is deposited in banks; here, and here only, is it made use of so as to affect trade at large; here, and here only, are prices gravely affected. In these circumstances, a low rate of interest, long protracted, is equivalent to a total depreciation of the precious metals. In his book on the effect of the great gold discoveries, Professor Jevons showed, and so far as I know, was the first to show, the necessity of eliminating these temporary changes of value in gold before you could judge properly of the permanent depreciation. He proved, that in the years preceding both 1847 and 1857 there was a general rise of prices; and in the years succeeding these years, a great fall. The same might be shown of the years before and after 1866, _mutatis mutandis_.
+This is the meaning of the saying 'John Bull can stand many things, but he cannot stand two per cent:' it means that the greatest effect of the three great causes is nearly peculiar to England; here, and here almost alone, the excess of savings over investments is deposited in banks; here, and here only, is it made use of so as to affect trade at large; here, and here only, are prices gravely affected. In these circumstances, a low rate of interest, long protracted, is equivalent to a total depreciation of the precious metals. In his book on the effect of the great gold discoveries, Professor Jevons showed, and so far as I know, was the first to show, the necessity of eliminating these temporary changes of value in gold before you could judge properly of the permanent depreciation. He proved, that in the years preceding both 1847 and 1857 there was a general rise of prices; and in the years succeeding these years, a great fall. The same might be shown of the years before and after 1866, mutatis mutandis.
 
 And at the present moment we have a still more remarkable example, which was thus analysed in the Economist of the 30th December, 1871, in an article which I venture to quote as a whole:
 
@@ -444,60 +417,23 @@ And at the present moment we have a still more remarkable example, which was thu
 
 'Most persons are aware that the trade of the country is in a state of great activity. All the usual tests indicate that--the state of the Revenue, the Bankers' Clearing-house figures, the returns of exports and imports are all plain, and all speak the same language. But few have, we think, considered one most remarkable feature of the present time, or have sufficiently examined its consequences. That feature is the great rise in the price of most of the leading articles of trade during the past year. We give at the foot of this paper a list of articles, comprising most first-rate articles of commerce, and it will be seen that the rise of price, though not universal and not uniform, is nevertheless very striking and very general. The most remarkable cases are--
 
-January December
-L, s. d. L, s. d.
-Wool--South Down hogs per pack 13 0 0 21 15 0
-Cotton--Upland ordinary per lb. 0 0 7-1/4 0 0 8-3/8
-No. 40 mule yarn, &c. per lb. 0 1 1-1/2 0 1 2-1/2
-Iron--Bars, British per ton 7 2 6 8 17 6
-Pig, No. 1 Clyde per ton 2 13 3 3 16 0
-Lead per ton 18 7 6 8 17 6
-Tin per ton 137 0 0 157 0 0
-Copper--Sheeting per ton 75 10 0 95 0 0
-Wheat (GAZETTE average) per qr. 2 12 0 2 15 8
-
 --and in other cases there is a tendency upwards in price much more often than there is a tendency downwards.
 
 'This general rise of price must be due either to a diminution in the supply of the quoted articles, or to an increased demand for them. In some cases there has no doubt been a short supply. Thus in wool, the diminution in the home breed of sheep has had a great effect on the price--
 
-In 1869 the home stock of sheep was 29,538,000
-In 1871 27,133,000
-----------
-Diminution 2,405,000
-Equal to 8.1 per cent
+In 1869 the home stock of sheep was 29,538,000 In 1871 27,133,000
+
+Diminution 2,405,000 Equal to 8.1 per cent
 
 and in the case of some other articles there may be a similar cause operating. But taking the whole mass of the supply of commodities in this country, as shown by the plain test of the quantities imported, it has not diminished, but augmented. The returns of the Board of Trade prove this in the most striking manner, and we give below a table of some of the important articles. The rise in prices must, therefore, be due to an increased demand, and the first question is, to what is that demand due?
 
-'We believe it to be due to the combined operation of three causes cheap money, cheap corn, and improved credit. As to the first indeed, it might be said at first sight that so general an increase must be due to a depreciation of the precious metals. Certainly in many controversies facts far less striking have been alleged as proving it. And indeed there plainly is a diminution in the purchasing power of money, though that diminution is not general and permanent, but local and temporary. The peculiarity of the precious metals is that their value depends for unusually long periods on the quantity of them which is in the market. In the long run, their value, like that of all others, is determined by the cost at which they can be brought to market. But for all temporary purposes, it is the supply in the market which governs the price, and that supply in this country is exceedingly variable. After a commercial crisis, 1866 for example, two things happen: first, we call in the debts which are owing to us in foreign countries; and we require these debts to be paid to us, not in commodities, but in money. From this cause principally, and omitting minor causes, the bullion in the Bank of England, which was 13,156,000 L. in May 1866, rose to 19,413,000 L. in January 1867, being an increase of over 6,000,000 L. And then there comes also a second cause, tending in the same direction. During a depressed period the savings of the country increase considerably faster than the outlet for them. A person who has made savings does not know what to do with them. And this new unemployed saving means additional money. Till a saving is invested or employed it exists only in the form of money: a farmer who has sold his wheat and has 100 L. 'to the good,' holds that 100 L. in money, or some equivalent for money, till he sees some advantageous use to be made of it. Probably he places it in a bank, and this enables it to do more work. If 3,000,000 L. of coin be deposited in a bank, and it need only keep 1,000,000 L. as a reserve, that sets 2,000,000 L. free, and is for the time equivalent to an increase of so much coin. As a principle it may be laid down that all new unemployed savings require _either an increased stock of the precious metals, or an increase in the efficiency of the banking expedients by which these metals are economised_. In other words, in a saving and uninvesting period of the national industry, we accumulate gold, and augment the efficiency of our gold. If therefore such a saving period follows close upon an occasion when foreign credits have been diminished and foreign debts called in, the augmentation in the effective quantity of gold in the country is extremely great. The old money called in from abroad and the new money representing the new saving co-operate with one another. And their natural tendency is to cause a general rise in price, and what is the same thing, a diffused diminution in the purchasing power of money.
+'We believe it to be due to the combined operation of three causes cheap money, cheap corn, and improved credit. As to the first indeed, it might be said at first sight that so general an increase must be due to a depreciation of the precious metals. Certainly in many controversies facts far less striking have been alleged as proving it. And indeed there plainly is a diminution in the purchasing power of money, though that diminution is not general and permanent, but local and temporary. The peculiarity of the precious metals is that their value depends for unusually long periods on the quantity of them which is in the market. In the long run, their value, like that of all others, is determined by the cost at which they can be brought to market. But for all temporary purposes, it is the supply in the market which governs the price, and that supply in this country is exceedingly variable. After a commercial crisis, 1866 for example, two things happen: first, we call in the debts which are owing to us in foreign countries; and we require these debts to be paid to us, not in commodities, but in money. From this cause principally, and omitting minor causes, the bullion in the Bank of England, which was 13,156,000 L. in May 1866, rose to 19,413,000 L. in January 1867, being an increase of over 6,000,000 L. And then there comes also a second cause, tending in the same direction. During a depressed period the savings of the country increase considerably faster than the outlet for them. A person who has made savings does not know what to do with them. And this new unemployed saving means additional money. Till a saving is invested or employed it exists only in the form of money: a farmer who has sold his wheat and has 100 L. 'to the good,' holds that 100 L. in money, or some equivalent for money, till he sees some advantageous use to be made of it. Probably he places it in a bank, and this enables it to do more work. If 3,000,000 L. of coin be deposited in a bank, and it need only keep 1,000,000 L. as a reserve, that sets 2,000,000 L. free, and is for the time equivalent to an increase of so much coin. As a principle it may be laid down that all new unemployed savings require either an increased stock of the precious metals, or an increase in the efficiency of the banking expedients by which these metals are economised. In other words, in a saving and uninvesting period of the national industry, we accumulate gold, and augment the efficiency of our gold. If therefore such a saving period follows close upon an occasion when foreign credits have been diminished and foreign debts called in, the augmentation in the effective quantity of gold in the country is extremely great. The old money called in from abroad and the new money representing the new saving co-operate with one another. And their natural tendency is to cause a general rise in price, and what is the same thing, a diffused diminution in the purchasing power of money.
 
 'Up to this point there is nothing special in the recent history of the money market. Similar events happened both after the panic of 1847, and after that of 1857. But there is another cause of the same kind, and acting in the same direction, which is peculiar to the present time; this cause is the amount of the foreign money, and especially of the money of foreign Governments, now in London. No Government probably ever had nearly as much at its command as the German Government now has. Speaking broadly, two things happened: during the war England was the best place of shelter for foreign money, and this made money more cheap here than it would otherwise have been; after the war England became the most convenient paying place, and the most convenient resting place for money, and this again has made money cheaper. The commercial causes, for which there are many precedents, have been aided by a political cause for the efficacy of which there is no precedent.
 
 'But though plentiful money is necessary to high prices, and though it has a natural tendency to produce these prices, yet it is not of itself sufficient to produce them. In the cases we are dealing with, in order to lower prices there must not only be additional money, but a satisfactory mode of employing that additional money. This is obvious if we remember whence that augmented money is derived. It is derived from the savings of the people, and will only be invested in the manner which the holders for the time being consider suitable to such savings. It will not be used in mere expenditure; it would be contrary to the very nature of it so to use it. A new channel of demand is required to take off the new money, or that new money will not raise prices. It will lie idle in the banks, as we have often seen it. We should still see the frequent, the common phenomenon of dull trade and cheap money existing side by side.
 
 'The demand in this case arose in the most effective of all ways. In 1867 and the first half of 1868 corn was dear, as the following figures show:
-
-GAZETTE AVERAGE PRICE OF WHEAT.
-s. d.
-December, 1866 60 3
-January, 1867 61 4
-February 60 10
-March 59 9
-April 61 6
-May 64 8
-June 65 8
-July 65 0
-August 67 8
-September 62 8
-October 1867 66 6
-November 69 5
-December 67 4
-January, 1868 70 3
-February 73 0
-March 73 0
-April 73 3
-May 73 9
-June 67 11
-July 65 5
 
 From that time it fell, and it was very cheap during the whole of 1869 and 1870. The effect of this cheapness is great in every department of industry. The working classes, having cheaper food, need to spend so much less on that food, and have more to spend on other things. In consequence, there is a gentle augmentation of demand through almost all departments of trade. And this almost always causes a great augmentation in what may be called the instrumental trades--that is, in the trades which deal in machines and instruments used in many branches of commerce, and in the materials for such. Take, for instance, the iron trade--
 
@@ -507,7 +443,7 @@ In the year 1869 we exported 2,568,000 tons
 " 1867 " 1,881,000 tons
 " 1868 " 1,944,000 tons
 -------------- 3,826,000 tons
---------------
+
 Increase 1,458,000 tons
 
 that is to say, cheap corn operating throughout the world, created a new demand for many kinds of articles; the production of a large number of such articles being aided by iron in some one of its many forms, iron to that extent was exported. And the effect is cumulative. The manufacture of iron being stimulated, all persons concerned in that great manufacture are well off, have more to spend, and by spending it encourage other branches of manufacture, which again propagate the demand; they receive and so encourage industries in a third degree dependent and removed.
@@ -554,7 +490,7 @@ At first, it seems exceedingly strange that so important a responsibility should
 
 'THE GREAT IMPORTANCE OF THE LATE MEETING OF THE PROPRIETORS OF THE BANK OF ENGLAND.
 
-'The late meeting of the proprietors of the Bank of England has a very unusual importance. There can be no effectual inquiry now into the history of the late crisis. A Parliamentary committee next year would, unless something strange occur in the interval, be a great waste of time. Men of business have keen sensations but short memories, and they will care no more next February for the events of last May than they now care for the events of October 1864. A _pro forma_ inquiry, on which no real mind is spent, and which everyone knows will lead to nothing, is far worse than no inquiry at all. Under these circumstances the official statements of the Governor of the Bank are the only authentic expositions we shall have of the policy of the Bank Directors, whether as respects the past or the future. And when we examine the proceedings with care, we shall find that they contain matter of the gravest import.
+'The late meeting of the proprietors of the Bank of England has a very unusual importance. There can be no effectual inquiry now into the history of the late crisis. A Parliamentary committee next year would, unless something strange occur in the interval, be a great waste of time. Men of business have keen sensations but short memories, and they will care no more next February for the events of last May than they now care for the events of October 1864. A pro forma inquiry, on which no real mind is spent, and which everyone knows will lead to nothing, is far worse than no inquiry at all. Under these circumstances the official statements of the Governor of the Bank are the only authentic expositions we shall have of the policy of the Bank Directors, whether as respects the past or the future. And when we examine the proceedings with care, we shall find that they contain matter of the gravest import.
 
 'This meeting may be considered to admit and recognise the fact that the Bank of England keeps the sole banking reserve of the country. We do not now mix up this matter with the country circulation, or the question whether there should be many issuers of notes or only one. We speak not of the currency reserve, but of the banking reserve--the reserve held against deposits, and not the reserve held against notes. We have often insisted in these columns that the Bank of England does keep the sole real reserve--the sole considerable unoccupied mass of cash in the country; but there has been no universal agreement about it. Great authorities have been unwilling to admit it. They have not, indeed, formally and explicitly contended against it. If they had, they must have pointed out some other great store of unused cash besides that at the Bank, and they could not find such store. But they have attempted distinctions; have said that the doctrine that the Bank of England keeps the sole banking reserve of the country was "not a good way of putting it," was exaggerated, and was calculated to mislead.
 
@@ -792,7 +728,7 @@ Between 15 and 20 per cent 20 5,439,439
 " 10 and 15 per cent 36 14,056,950
 " 5 and 10 per cent 36 14,182,379
 Under 5 per cent 3 1,350,000
------------------
+
 110 40,331,535
 
 that is to say, above 25 per cent of the capital employed in these banks pays over 15 per cent, and 62 1/2 per cent of the capital pays more than 10 per cent. So striking a result is not to be shown in any other joint stock trade.
@@ -805,19 +741,6 @@ that is to say, above 25 per cent of the capital employed in these banks pays ov
 
 'The value of the opportunity too is proportioned to what has to be paid for it. Some old banks have to pay interest for all their money; some have much for which they pay nothing. Those who give much to their customers have of course less left for their shareholders. Thus Scotland, where there is always a daily interest, has no bank in the lists paying over 15 per cent. The profits of Scotch banks run thus:
 
-Capital Dividend
-L
-Bank of Scotland 1,500,000 12
-British Linen Company 1,000,000 3
-Caledonian 125,000 10
-Clydesdale 900,000 10
-Commercial Bank of Scotland 1,000,000 13
-National Bank of Scotland 1,000,000 112
-North of Scotland 280,000 10
-Union Bank of Scotland 1,000,000 10
-City of Glasgow 870,000 8
-Royal Bank 2,000,000 8
----------
 9,675,000
 
 Good profits enough, but not at all like the profits of the London and Westminster, or the other most lucrative banks of the South.
@@ -854,7 +777,7 @@ Some such committees are vaguely known to exist in most, if not all, our large j
 
 A certain number of directors attending daily by rotation is, it should be said, no substitute for a permanent committee. It has no sufficient responsibility. A changing body cannot have any responsibility. The transactions which were agreed to by one set of directors present on the Monday might be exactly those which would be much disapproved by directors present on the Wednesday. It is essential to the decisions of most business, and not least of the banking business, that they should be made constantly by the same persons; the chain of transactions must pass through the same minds. A large business may be managed tolerably by a quiet group of second-rate men if those men be always the same; but it cannot be managed at all by a fluctuating body, even of the very cleverest men. You might as well attempt to guide the affairs of the nation by means of a cabinet similarly changing.
 
-Our great joint stock bands are imprudent in so carefully concealing the details of their government, and in secluding those details from the risk of discussion. The answer, no doubt will be, 'Let well alone; as you have admitted, there hardly ever before was so great a success as these banks of ours: what more do you or can you want?' I can only say that I want further to confirm this great success and to make it secure for the future. At present there is at least the possibility of a great reaction. Supposing that, owing to defects in its government, one even of the greater London joint stock banks failed, there would be an instant suspicion of the whole system. One _terra incognita_ being seen to be faulty, every other _terra incognita_ would be suspected. If the real government of these banks had for years been known, and if the subsisting banks had been known not to be ruled by the bad mode of government which had ruined the bank that had fallen, then the ruin of that bank would not be hurtful. The other banks would be seen to be exempt from the cause which had destroyed it. But at present the ruin of one of these great banks would greatly impair the credit of all. Scarcely any one knows the precise government of any one; in no case has that government been described on authority; and the fall of one by grave misgovernment would be taken to show that the others might as easily be misgoverned also. And a tardy disclosure even of an admirable constitution would not much help the surviving banks: as it was extracted by necessity, it would be received with suspicion. A sceptical world would say 'of course they say they are all perfect now; it would not do for them to say anything else.'
+Our great joint stock bands are imprudent in so carefully concealing the details of their government, and in secluding those details from the risk of discussion. The answer, no doubt will be, 'Let well alone; as you have admitted, there hardly ever before was so great a success as these banks of ours: what more do you or can you want?' I can only say that I want further to confirm this great success and to make it secure for the future. At present there is at least the possibility of a great reaction. Supposing that, owing to defects in its government, one even of the greater London joint stock banks failed, there would be an instant suspicion of the whole system. One terra incognita being seen to be faulty, every other terra incognita would be suspected. If the real government of these banks had for years been known, and if the subsisting banks had been known not to be ruled by the bad mode of government which had ruined the bank that had fallen, then the ruin of that bank would not be hurtful. The other banks would be seen to be exempt from the cause which had destroyed it. But at present the ruin of one of these great banks would greatly impair the credit of all. Scarcely any one knows the precise government of any one; in no case has that government been described on authority; and the fall of one by grave misgovernment would be taken to show that the others might as easily be misgoverned also. And a tardy disclosure even of an admirable constitution would not much help the surviving banks: as it was extracted by necessity, it would be received with suspicion. A sceptical world would say 'of course they say they are all perfect now; it would not do for them to say anything else.'
 
 And not only the depositors and the shareholders of these large banks have a grave interest in their good government, but the public also. We have seen that our banking reserve is, as compared with our liabilities, singularly small; we have seen that the rise of these great banks has lessened the proportion of that reserve to those liabilities; we have seen that the greatest strain on the banking reserve is a 'panic.' Now, no cause is more capable of producing a panic, perhaps none is so capable, as the failure of a first-rate joint stock bank in London. Such an event would have something like the effect of the failure of Overend, Gurney and Co.; scarcely any other event would have an equal effect. And therefore, under the existing constitution of our banking system the government of these great banks is of primary importance to us all.
 
@@ -1058,12 +981,10 @@ Deposits of Bank of England, less
 estimated Joint Stock Bank balances, at December 31, 1872 L 29,000,000
 Deposits of London Joint Stock Banks
 at December 31 1872 (see 'Economist,' February 8, 1873) L 91,000,000
-------------
+
 Total liabilities L 120,000,000
-=============
-Reserve of Cash
-Banking Reserve in Bank of England. L 13,500,000
-=============
+
+Reserve of Cash Banking Reserve in Bank of England. L 13,500,000
 
 Making proportion of cash reserve to liabilities to the public about 11'2 per cent.
 
@@ -1072,9 +993,8 @@ Making proportion of cash reserve to liabilities to the public about 11'2 per ce
 Liabilities
 Circulation L 110,000,000
 Deposits L 15,000,000
--------------
+
 Total liabilities L 125,000,000
-=============
 
 Reserve of Cash.
 
@@ -1089,13 +1009,12 @@ Liabilities
 Circulation L 63,000,000
 Deposits L 8,000,000
 Acceptances and Indorsements L 17,000,000
-------------
+
 Total liabilities L 88,000,000
-============
 
 Reserves of Cash
 
-Cash in Hand L 41,000,000 ============
+Cash in Hand L 41,000,000
 
 Making proportion of cash reserve to liabilities to the public about per cent.
 
@@ -1103,15 +1022,13 @@ Making proportion of cash reserve to liabilities to the public about per cent.
 
 Liabilities
 
-Circulation L 67,000,000
-Deposits L 145,000,000
--------------
+Circulation L 67,000,000 Deposits L 145,000,000
+
 Total liabilities L 212,000,000
-=============
 
 Reserve of Cash
 
-Coin and legal tenders in hand L 26,000,000 ============
+Coin and legal tenders in hand L 26,000,000
 
 Making proportion of cash reserve to liabilities to the public about 12.3 per cent.
 
@@ -1221,9 +1138,7 @@ Extract from Evidence Given by Mr. Alderman Salomons before House of Commons Sel
 
 1190. Do you consider that when your deposits are materially on the increase it is necessary to keep a larger amount of money in reserve than you would keep at other times?--I may say that, as a general rule, our reserve would always bear some proportion to our deposits.
 
-_Total Lodgments with London and Westminster Bank; also Amount of Cash in Hand, Moneys with Bill-Brokers at Call, and Government Securities held by the Bank._
-
-DATE Deposits Cash Money Government TOTAL. in Hand at Call Securities L L L L L 31 December 1845 3,590,014 563,072 628,500 1,039,745 2,231,317 31 December 1846 3,280,864 634,575 423,060 938,717 1,996,352 31 December 1847 2,733,753 7,231,325 350,108 791,899 1,863,332 30 June 1848 3,170,118 588,871 159,724 1,295,047 2,043,642 31 December 1848 3,089,659 645,468 176,824 1,189,213 2,011,505 30 June 1849 3,392,857 552,642 246,494 964,800 1,763,936 31 December 1849 3,680,623 686,761 264,577 973,691 1,224,029 30 June 1850 3,821,022 654,649 258,177 972,055 1,884,881 31 December 1850 3,969,648 566,039 334,982 1,089,794 1,990,815 30 June 1851 4,414,179 691,719 424,195 1,054,018 2,169,932 31 December 1851 4,677,298 653,946 378,337 1,054,018 2,080,301 30 June 1852 5,245,135 861,778 136,687 1,054,018 2,122,483 31 December 1852 5,581,706 855,057 397,087 1,119,477 2,371,621 30 June 1853 6,219,817 904,252 499,467 1,218,852 2,622,571 31 December 1853 6,259,540 791,699 677,392 1,468,902 2,937,993 30 June 1854 6,892,470 827,397 917,557 1,457,415 3,202,369 31 December 1854 7,177,244 694,309 486,400 1,451,074 2,631,783 30 June 1855 8,166,553 722,243 483,890 1,754,074 2,960,207 31 December 1855 8,744,095 847,856 451,575 1,949,074 3,248,505 30 June 1856 11,170,010 906,876 601,800 1,980,489 3,489,165 31 December 1856 11,438,461 1,119,591 432,000 2,922,625 4,474,216 30 June 1857 13,913,058 967,078 687,730 3,353,179 5,007,987 31 December 1857 113,889,021 2,226,441 1,115,883 3,582,797 6,923,121
+Total Lodgments with London and Westminster Bank; also Amount of Cash in Hand, Moneys with Bill-Brokers at Call, and Government Securities held by the Bank.
 
 1191. Do you employ your money in the discounting of bills for other persons than your own customers?--Discount brokers.
 

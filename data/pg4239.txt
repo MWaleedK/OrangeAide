@@ -1,5 +1,3 @@
-Produced by Charles Aldarondo. HTML version by Al Haines.
-
 An Essay on the Principle of Population
 
 Thomas Malthus
@@ -300,7 +298,12 @@ By great attention to cleanliness, the plague seems at length to be completely e
 
 IN THE KINGDOM OF PRUSSIA, AND DUKEDOM OF LITHUANIA
 
-Proportion Proportion Births Burials Marriages of Births to of Births to Marriages Burials 10 Yrs to 1702 21,963 14,718 5,928 37 to 10 150 to 100 5 Yrs to 1716 21,602 11,984 4,968 37 to 10 180 to 100 5 Yrs to 1756 28,392 19,154 5,599 50 to 10 148 to 100
+Proportion Proportion
+Births Burials Marriages of Births to of Births to
+Marriages Burials
+10 Yrs to 1702 21,963 14,718 5,928 37 to 10 150 to 100
+5 Yrs to 1716 21,602 11,984 4,968 37 to 10 180 to 100
+5 Yrs to 1756 28,392 19,154 5,599 50 to 10 148 to 100
 
 "N.B. In 1709 and 1710, a pestilence carried off 247,733 of the inhabitants of this country, and in 1736 and 1737, epidemics prevailed, which again checked its increase."
 
@@ -308,21 +311,29 @@ It may be remarked, that the greatest proportion of births to burials, was in th
 
 DUCHY OF POMERANIA
 
-Proportion Proportion Annual Average Births Burials Marriages of Births to of Births to Marriages Burials 6 yrs to 1702 6,540 4,647 1,810 36 to 10 140 to 100 6 yrs to 1708 7,455 4,208 1,875 39 to 10 177 to 100 6 yrs to 1726 8,432 5,627 2,131 39 to 10 150 to 100 6 yrs to 1756 12,767 9,281 2,957 43 to 10 137 to 100
-
 "In this instance the inhabitants appear to have been almost doubled in fifty-six years, no very bad epidemics having once interrupted the increase, but the three years immediately follow ing the last period (to 1759) were so sickly that the births were sunk to 10,229 and the burials raised to 15,068."
 
 Is it not probable that in this case the number of inhabitants had increased faster than the food and the accommodations necessary to preserve them in health? The mass of the people would, upon this supposition, be obliged to live harder, and a greater number would be crowded together in one house, and it is not surely improbable that these were among the natural causes that produced the three sickly years. These causes may produce such an effect, though the country, absolutely considered, may not be extremely crowded and populous. In a country even thinly inhabited, if an increase of population take place, before more food is raised, and more houses are built, the inhabitants must be distressed in some degree for room and subsistence. Were the marriages in England, for the next eight or ten years, to be more prolifick than usual, or even were a greater number of marriages than usual to take place, supposing the number of houses to remain the same, instead of five or six to a cottage, there must be seven or eight, and this, added to the necessity of harder living, would probably have a very unfavourable effect on the health of the common people.
 
 NEUMARK OF BRANDENBURGH
 
-Proportion Proportion Annual Average Births Burials Marriages of Births to of Births to Marriages Burials 5 yrs to 1701 5,433 3,483 1,436 37 to 10 155 to 100 5 yrs to 1726 7,012 4,254 1,713 40 to 10 164 to 100 5 yrs to 1756 7,978 5,567 1,891 42 to 10 143 to 100
+Proportion Proportion
+Annual Average Births Burials Marriages of Births to of Births to
+Marriages Burials
+5 yrs to 1701 5,433 3,483 1,436 37 to 10 155 to 100
+5 yrs to 1726 7,012 4,254 1,713 40 to 10 164 to 100
+5 yrs to 1756 7,978 5,567 1,891 42 to 10 143 to 100
 
 "Epidemics prevailed for six years, from 1736, to 1741, which checked the increase."
 
 DUKEDOM OF MAGDEBURGH
 
-Proportion Proportion Annual Average Births Burials Marriages of Births to of Births to Marriages Burials 5 yrs to 1702 6,431 4,103 1,681 38 to 10 156 to 100 5 yrs to 1717 7,590 5,335 2,076 36 to 10 142 to 100 5 yrs to 1756 8,850 8,069 2,193 40 to 10 109 to 100
+Proportion Proportion
+Annual Average Births Burials Marriages of Births to of Births to
+Marriages Burials
+5 yrs to 1702 6,431 4,103 1,681 38 to 10 156 to 100
+5 yrs to 1717 7,590 5,335 2,076 36 to 10 142 to 100
+5 yrs to 1756 8,850 8,069 2,193 40 to 10 109 to 100
 
 "The years 1738, 1740, 1750, and 1751, were particularly sickly."
 
