@@ -151,6 +151,41 @@ pub fn sample_from_logits(
     Ok(*ranked.last().unwrap() as u32)
 }
 
+/// Lowers the score of tokens that were already used recently, so the model
+/// is less likely to repeat itself ("and the same, and the same, ...").
+///
+/// Every distinct token among the last `window` ids has `penalty` subtracted
+/// from its logit, once, however many times it occurred. A `penalty` of 0 or
+/// a `window` of 0 changes nothing. Ids outside the vocabulary are ignored.
+pub fn apply_presence_penalty(
+    logits: &mut [f32],
+    recent_ids: &[u32],
+    penalty: f32,
+    window: usize,
+) -> Result<()> {
+    if !penalty.is_finite() || penalty < 0.0 {
+        anyhow::bail!("Presence penalty must be finite and not negative");
+    }
+
+    if penalty == 0.0 || window == 0 {
+        return Ok(());
+    }
+
+    let start: usize = recent_ids.len().saturating_sub(window);
+    let mut seen: Vec<bool> = vec![false; logits.len()];
+
+    for &id in &recent_ids[start..] {
+        let index: usize = id as usize;
+
+        if index < logits.len() && !seen[index] {
+            seen[index] = true;
+            logits[index] -= penalty;
+        }
+    }
+
+    Ok(())
+}
+
 /// Generates text by sampling (temperature + top-k) instead of always
 /// taking the most likely token. The same seed gives the same output.
 pub fn generate_sampled(
@@ -162,8 +197,39 @@ pub fn generate_sampled(
     seed: u64,
     device: &Device,
 ) -> Result<Vec<u32>> {
+    generate_sampled_penalized(
+        model,
+        prompt_ids,
+        max_new_tokens,
+        temperature,
+        top_k,
+        0.0,
+        0,
+        seed,
+        device,
+    )
+}
+
+/// Like `generate_sampled`, but also subtracts `presence_penalty` from the
+/// score of every token seen among the last `penalty_window` tokens
+/// (prompt included). Temperature 0 gives greedy decoding with the penalty.
+pub fn generate_sampled_penalized(
+    model: &OrangeAideModel,
+    prompt_ids: &[u32],
+    max_new_tokens: usize,
+    temperature: f32,
+    top_k: usize,
+    presence_penalty: f32,
+    penalty_window: usize,
+    seed: u64,
+    device: &Device,
+) -> Result<Vec<u32>> {
     if prompt_ids.is_empty() {
         anyhow::bail!("Prompt cannot be empty");
+    }
+
+    if !presence_penalty.is_finite() || presence_penalty < 0.0 {
+        anyhow::bail!("Presence penalty must be finite and not negative");
     }
 
     if prompt_ids
@@ -211,10 +277,17 @@ pub fn generate_sampled(
 
         let last_position: usize = logits.dim(1)? - 1;
 
-        let next_token_logits: Vec<f32> =
+        let mut next_token_logits: Vec<f32> =
             logits.i((0, last_position, ..))?
                 .to_dtype(DType::F32)?
                 .to_vec1::<f32>()?;
+
+        apply_presence_penalty(
+            &mut next_token_logits,
+            &generated_ids,
+            presence_penalty,
+            penalty_window,
+        )?;
 
         let next_token_id: u32 = sample_from_logits(
             &next_token_logits,
@@ -228,3 +301,10 @@ pub fn generate_sampled(
 
     Ok(generated_ids)
 }
+
+
+
+
+
+
+

@@ -1609,3 +1609,118 @@ fn gpt_init_rejects_zero_layers() {
 
     assert!(apply_gpt_init(&varmap, 0, &device).is_err());
 }
+
+#[test]
+fn create_optimizer_uses_gpt_style_settings() {
+    use orange_aide::train::create_optimizer;
+
+    let device = candle_core::Device::Cpu;
+    let (varmap, _model) = tiny_model_with_layers(&device, 2);
+
+    let optimizer = create_optimizer(varmap.all_vars(), 0.002).unwrap();
+    let params = optimizer.params();
+
+    assert!((params.lr - 0.002).abs() < 1e-12);
+    assert!((params.beta1 - 0.9).abs() < 1e-12);
+    assert!((params.beta2 - 0.95).abs() < 1e-12);
+    assert!((params.weight_decay - 0.1).abs() < 1e-12);
+    assert!((params.eps - 1e-8).abs() < 1e-15);
+}
+
+#[test]
+fn optimizer_from_create_optimizer_reduces_training_loss() {
+    use candle_core::Tensor;
+    use orange_aide::train::{create_optimizer, train_step};
+
+    let device = candle_core::Device::Cpu;
+    let (varmap, model) = tiny_model_with_layers(&device, 2);
+
+    let mut optimizer = create_optimizer(varmap.all_vars(), 0.01).unwrap();
+
+    let inputs: Tensor =
+        Tensor::new(&[[1u32, 2, 3, 4, 5, 6, 7, 8], [8u32, 7, 6, 5, 4, 3, 2, 1]], &device)
+            .unwrap();
+    let targets: Tensor =
+        Tensor::new(&[[2u32, 3, 4, 5, 6, 7, 8, 9], [7u32, 6, 5, 4, 3, 2, 1, 0]], &device)
+            .unwrap();
+
+    let first: f32 = train_step(&model, &mut optimizer, &inputs, &targets).unwrap();
+
+    let mut last: f32 = first;
+    for _ in 0..40 {
+        last = train_step(&model, &mut optimizer, &inputs, &targets).unwrap();
+    }
+
+    assert!(last < first, "loss did not fall: {first} -> {last}");
+}
+
+
+
+#[test]
+fn evenly_spaced_subset_returns_everything_when_under_the_cap() {
+    use orange_aide::train::evenly_spaced_subset;
+
+    let starts: Vec<usize> = vec![0, 10, 20, 30];
+
+    assert_eq!(evenly_spaced_subset(&starts, 4), starts);
+    assert_eq!(evenly_spaced_subset(&starts, 100), starts);
+}
+
+#[test]
+fn evenly_spaced_subset_picks_items_spread_across_the_whole_list() {
+    use orange_aide::train::evenly_spaced_subset;
+
+    let starts: Vec<usize> = (0..100).collect();
+    let subset: Vec<usize> = evenly_spaced_subset(&starts, 10);
+
+    assert_eq!(subset.len(), 10);
+    assert_eq!(subset[0], 0);
+    assert!(*subset.last().unwrap() >= 80);
+    assert!(subset.windows(2).all(|pair| pair[0] < pair[1]));
+}
+
+#[test]
+fn evaluate_loss_capped_matches_full_evaluation_when_the_cap_is_large() {
+    use orange_aide::train::{evaluate_loss, evaluate_loss_capped};
+
+    let device = candle_core::Device::Cpu;
+    let (_varmap, model) = tiny_model_with_layers(&device, 2);
+
+    let tokens: Vec<u32> = (0..400u32).map(|i| i % 10).collect();
+
+    let full = evaluate_loss(&model, &tokens, 8, 4, &device).unwrap();
+    let capped = evaluate_loss_capped(&model, &tokens, 8, 4, 10_000, &device).unwrap();
+
+    assert_eq!(full, capped);
+}
+
+#[test]
+fn evaluate_loss_capped_with_a_cap_of_one_uses_the_first_window() {
+    use orange_aide::train::{evaluate_loss, evaluate_loss_capped};
+
+    let device = candle_core::Device::Cpu;
+    let (_varmap, model) = tiny_model_with_layers(&device, 2);
+
+    let tokens: Vec<u32> = (0..400u32).map(|i| (i * 7) % 13).collect();
+
+    // Window 0 needs sequence_length + 1 = 9 tokens.
+    let first_window = evaluate_loss(&model, &tokens[..9], 8, 4, &device).unwrap();
+    let capped = evaluate_loss_capped(&model, &tokens, 8, 4, 1, &device).unwrap();
+
+    assert_eq!(first_window, capped);
+}
+
+#[test]
+fn evaluate_loss_capped_rejects_a_zero_cap() {
+    use orange_aide::train::evaluate_loss_capped;
+
+    let device = candle_core::Device::Cpu;
+    let (_varmap, model) = tiny_model_with_layers(&device, 2);
+
+    let tokens: Vec<u32> = (0..400u32).map(|i| i % 10).collect();
+
+    assert!(evaluate_loss_capped(&model, &tokens, 8, 4, 0, &device).is_err());
+}
+
+
+

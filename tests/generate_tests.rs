@@ -450,6 +450,145 @@ fn sampled_generation_rejects_bad_prompts() -> Result<()> {
     Ok(())
 }
 
+#[test]
+fn presence_penalty_lowers_the_logits_of_recent_tokens() {
+    use orange_aide::generate::apply_presence_penalty;
+
+    let mut logits: Vec<f32> = vec![1.0, 2.0, 3.0, 4.0];
+
+    apply_presence_penalty(&mut logits, &[1, 3], 1.5, 64).unwrap();
+
+    assert_eq!(logits, vec![1.0, 0.5, 3.0, 2.5]);
+}
+
+#[test]
+fn presence_penalty_counts_each_token_once() {
+    use orange_aide::generate::apply_presence_penalty;
+
+    let mut once: Vec<f32> = vec![1.0, 2.0, 3.0];
+    let mut many: Vec<f32> = vec![1.0, 2.0, 3.0];
+
+    apply_presence_penalty(&mut once, &[1], 1.0, 64).unwrap();
+    apply_presence_penalty(&mut many, &[1, 1, 1, 1], 1.0, 64).unwrap();
+
+    assert_eq!(once, many);
+}
+
+#[test]
+fn presence_penalty_only_looks_at_the_recent_window() {
+    use orange_aide::generate::apply_presence_penalty;
+
+    let mut logits: Vec<f32> = vec![5.0, 5.0, 5.0, 5.0];
+
+    // Only the last two ids (2 and 3) are inside the window.
+    apply_presence_penalty(&mut logits, &[0, 1, 2, 3], 2.0, 2).unwrap();
+
+    assert_eq!(logits, vec![5.0, 5.0, 3.0, 3.0]);
+}
+
+#[test]
+fn presence_penalty_ignores_ids_outside_the_vocabulary() {
+    use orange_aide::generate::apply_presence_penalty;
+
+    let mut logits: Vec<f32> = vec![1.0, 2.0, 3.0];
+
+    apply_presence_penalty(&mut logits, &[99, 1000], 1.0, 64).unwrap();
+
+    assert_eq!(logits, vec![1.0, 2.0, 3.0]);
+}
+
+#[test]
+fn presence_penalty_of_zero_or_window_of_zero_changes_nothing() {
+    use orange_aide::generate::apply_presence_penalty;
+
+    let mut zero_penalty: Vec<f32> = vec![1.0, 2.0, 3.0];
+    apply_presence_penalty(&mut zero_penalty, &[0, 1, 2], 0.0, 64).unwrap();
+    assert_eq!(zero_penalty, vec![1.0, 2.0, 3.0]);
+
+    let mut zero_window: Vec<f32> = vec![1.0, 2.0, 3.0];
+    apply_presence_penalty(&mut zero_window, &[0, 1, 2], 1.0, 0).unwrap();
+    assert_eq!(zero_window, vec![1.0, 2.0, 3.0]);
+}
+
+#[test]
+fn presence_penalty_rejects_negative_and_non_finite_values() {
+    use orange_aide::generate::apply_presence_penalty;
+
+    let mut logits: Vec<f32> = vec![1.0, 2.0];
+
+    assert!(apply_presence_penalty(&mut logits, &[0], -0.5, 8).is_err());
+    assert!(apply_presence_penalty(&mut logits, &[0], f32::NAN, 8).is_err());
+    assert!(apply_presence_penalty(&mut logits, &[0], f32::INFINITY, 8).is_err());
+}
+
+#[test]
+fn penalized_generation_without_a_penalty_matches_plain_sampling() -> Result<()> {
+    use orange_aide::generate::{generate_sampled, generate_sampled_penalized};
+
+    let device: Device = Device::Cpu;
+    let model: OrangeAideModel = create_test_model(&device, 20, 8)?;
+
+    let prompt_ids: Vec<u32> = vec![1, 2, 3];
+
+    let plain: Vec<u32> =
+        generate_sampled(&model, &prompt_ids, 15, 1.0, 5, 42, &device)?;
+
+    let penalized: Vec<u32> = generate_sampled_penalized(
+        &model, &prompt_ids, 15, 1.0, 5, 0.0, 64, 42, &device,
+    )?;
+
+    assert_eq!(plain, penalized);
+
+    Ok(())
+}
+
+#[test]
+fn a_strong_penalty_stops_the_model_repeating_tokens() -> Result<()> {
+    use orange_aide::generate::generate_sampled_penalized;
+
+    let device: Device = Device::Cpu;
+    let model: OrangeAideModel = create_test_model(&device, 20, 8)?;
+
+    let prompt_ids: Vec<u32> = vec![1, 2, 3];
+
+    // Temperature 0 = always the best-scoring token; a huge penalty makes
+    // every token already used unattractive. 3 + 12 tokens fit in a
+    // vocabulary of 20, so nothing has to repeat.
+    let generated: Vec<u32> = generate_sampled_penalized(
+        &model, &prompt_ids, 12, 0.0, 0, 1000.0, 64, 7, &device,
+    )?;
+
+    let new_tokens: &[u32] = &generated[prompt_ids.len()..];
+    let mut unique: Vec<u32> = new_tokens.to_vec();
+    unique.sort();
+    unique.dedup();
+
+    assert_eq!(unique.len(), new_tokens.len(), "a token repeated: {new_tokens:?}");
+    assert!(new_tokens.iter().all(|id| !prompt_ids.contains(id)));
+
+    Ok(())
+}
+
+#[test]
+fn penalized_generation_rejects_a_bad_penalty() -> Result<()> {
+    use orange_aide::generate::generate_sampled_penalized;
+
+    let device: Device = Device::Cpu;
+    let model: OrangeAideModel = create_test_model(&device, 20, 8)?;
+
+    assert!(
+        generate_sampled_penalized(&model, &[1, 2], 5, 1.0, 0, -1.0, 8, 1, &device)
+            .is_err()
+    );
+
+    Ok(())
+}
+
+
+
+
+
+
 
 
 

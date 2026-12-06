@@ -598,8 +598,301 @@ fn train_tokenizer_from_rejects_empty_file_list_and_zero_vocab() {
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
+#[test]
+fn interleaved_split_puts_every_nth_chunk_in_validation() {
+    let tokens: Vec<u32> = (0..1000).collect();
+
+    let (train, validation) =
+        orange_aide::data::split_tokens_interleaved(&tokens, 100, 5).unwrap();
+
+    let expected_validation: Vec<u32> =
+        (400..500).chain(900..1000).collect();
+
+    assert_eq!(validation, expected_validation);
+    assert_eq!(train.len(), 800);
+    assert_eq!(&train[..5], &[0, 1, 2, 3, 4]);
+}
+
+#[test]
+fn interleaved_split_uses_every_token_exactly_once() {
+    let tokens: Vec<u32> = (0..1234).collect();
+
+    let (train, validation) =
+        orange_aide::data::split_tokens_interleaved(&tokens, 100, 4).unwrap();
+
+    assert_eq!(train.len() + validation.len(), tokens.len());
+
+    let mut combined: Vec<u32> = train.clone();
+    combined.extend(validation.iter().copied());
+    combined.sort();
+
+    assert_eq!(combined, tokens);
+}
+
+#[test]
+fn interleaved_split_keeps_the_partial_last_chunk_in_training() {
+    // 1050 tokens: ten full chunks of 100 plus a partial chunk of 50.
+    let tokens: Vec<u32> = (0..1050).collect();
+
+    let (train, validation) =
+        orange_aide::data::split_tokens_interleaved(&tokens, 100, 5).unwrap();
+
+    assert_eq!(validation.len() % 100, 0);
+    assert!(train.contains(&1049));
+}
+
+#[test]
+fn interleaved_split_rejects_a_split_whose_only_validation_chunk_is_partial() {
+    // The only candidate validation chunk (index 10) holds just 50 tokens.
+    let tokens: Vec<u32> = (0..1050).collect();
+
+    assert!(orange_aide::data::split_tokens_interleaved(&tokens, 100, 11).is_err());
+}
+
+#[test]
+fn interleaved_split_spreads_validation_across_every_book() {
+    // Ten "books" of 1000 tokens each, labelled by their first digit.
+    let tokens: Vec<u32> = (0..10_000).collect();
+
+    let (_train, validation) =
+        orange_aide::data::split_tokens_interleaved(&tokens, 100, 10).unwrap();
+
+    for book in 0..10u32 {
+        let range = (book * 1000)..((book + 1) * 1000);
+        assert!(
+            validation.iter().any(|token| range.contains(token)),
+            "book {book} has no validation tokens"
+        );
+    }
+}
+
+#[test]
+fn interleaved_split_rejects_invalid_settings() {
+    let tokens: Vec<u32> = (0..1000).collect();
+
+    assert!(orange_aide::data::split_tokens_interleaved(&tokens, 0, 5).is_err());
+    assert!(orange_aide::data::split_tokens_interleaved(&tokens, 100, 1).is_err());
+    assert!(orange_aide::data::split_tokens_interleaved(&tokens, 100, 0).is_err());
+
+    // Too few tokens to contain even one validation chunk.
+    let few: Vec<u32> = (0..250).collect();
+    assert!(orange_aide::data::split_tokens_interleaved(&few, 100, 5).is_err());
+}
 
 
+fn write_books(dir: &std::path::Path, texts: &[&str]) -> Vec<std::path::PathBuf> {
+    let mut paths: Vec<std::path::PathBuf> = Vec::new();
+
+    for (index, text) in texts.iter().enumerate() {
+        let path = dir.join(format!("book_{index:03}.txt"));
+        std::fs::write(&path, text).unwrap();
+        paths.push(path);
+    }
+
+    paths
+}
+
+const BOOK_A: &str = "The old man said that he would go home. It was a dark night.";
+const BOOK_B: &str = "She looked at the window and thought of the long road ahead.";
+const BOOK_C: &str = "Holmes sat in silence while the detective examined the room.";
+
+#[test]
+fn tokenize_files_matches_tokenizing_each_file_separately() {
+    let dir = make_temp_dir("tokenize_files_separate");
+    let files = write_books(&dir, &[BOOK_A, BOOK_B, BOOK_C]);
+    let tokenizer = orange_aide::data::load_tokenizer().unwrap();
+
+    let mut expected: Vec<u32> = Vec::new();
+    for text in [BOOK_A, BOOK_B, BOOK_C] {
+        expected.extend(orange_aide::data::tokenize_text(&tokenizer, text).unwrap());
+    }
+
+    let actual = orange_aide::data::tokenize_files(&tokenizer, &files, 1_000_000).unwrap();
+
+    assert_eq!(actual, expected);
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
+
+#[test]
+fn tokenize_files_gives_the_same_result_for_any_batch_size() {
+    let dir = make_temp_dir("tokenize_files_batches");
+    let files = write_books(&dir, &[BOOK_A, BOOK_B, BOOK_C, BOOK_A, BOOK_B]);
+    let tokenizer = orange_aide::data::load_tokenizer().unwrap();
+
+    let one_at_a_time = orange_aide::data::tokenize_files(&tokenizer, &files, 1).unwrap();
+    let all_at_once = orange_aide::data::tokenize_files(&tokenizer, &files, 10_000_000).unwrap();
+
+    assert_eq!(one_at_a_time, all_at_once);
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
+
+#[test]
+fn tokenize_files_skips_blank_files() {
+    let dir = make_temp_dir("tokenize_files_blank");
+    let files = write_books(&dir, &[BOOK_A, "   \n  ", BOOK_B]);
+    let tokenizer = orange_aide::data::load_tokenizer().unwrap();
+
+    let with_blank = orange_aide::data::tokenize_files(&tokenizer, &files, 1_000_000).unwrap();
+    let without = orange_aide::data::tokenize_files(
+        &tokenizer,
+        &[files[0].clone(), files[2].clone()],
+        1_000_000,
+    )
+    .unwrap();
+
+    assert_eq!(with_blank, without);
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
+
+#[test]
+fn tokenize_files_rejects_empty_input_and_a_zero_batch() {
+    let dir = make_temp_dir("tokenize_files_rejects");
+    let files = write_books(&dir, &[BOOK_A]);
+    let tokenizer = orange_aide::data::load_tokenizer().unwrap();
+
+    let none: Vec<std::path::PathBuf> = Vec::new();
+
+    assert!(orange_aide::data::tokenize_files(&tokenizer, &none, 1000).is_err());
+    assert!(orange_aide::data::tokenize_files(&tokenizer, &files, 0).is_err());
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
+
+#[test]
+fn token_cache_round_trips() {
+    let dir = make_temp_dir("token_cache_round_trip");
+    let path = dir.join("tokens.bin");
+    let ids: Vec<u32> = (0..10_000u32).map(|i| i % 1999).collect();
+
+    orange_aide::data::save_token_cache(&path, 42, &ids).unwrap();
+
+    let loaded = orange_aide::data::load_token_cache(&path, 42).unwrap();
+
+    assert_eq!(loaded, Some(ids));
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
+
+#[test]
+fn token_cache_with_a_different_fingerprint_is_ignored() {
+    let dir = make_temp_dir("token_cache_fingerprint");
+    let path = dir.join("tokens.bin");
+
+    orange_aide::data::save_token_cache(&path, 42, &[1, 2, 3]).unwrap();
+
+    assert_eq!(orange_aide::data::load_token_cache(&path, 43).unwrap(), None);
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
+
+#[test]
+fn token_cache_that_is_missing_or_cut_off_is_ignored() {
+    let dir = make_temp_dir("token_cache_cut_off");
+    let path = dir.join("tokens.bin");
+
+    assert_eq!(orange_aide::data::load_token_cache(&path, 1).unwrap(), None);
+
+    orange_aide::data::save_token_cache(&path, 1, &(0..1000u32).collect::<Vec<u32>>())
+        .unwrap();
+
+    let bytes = std::fs::read(&path).unwrap();
+    std::fs::write(&path, &bytes[..bytes.len() - 10]).unwrap();
+
+    assert_eq!(orange_aide::data::load_token_cache(&path, 1).unwrap(), None);
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
+
+#[test]
+fn token_fingerprint_changes_when_a_book_changes() {
+    let dir = make_temp_dir("token_fingerprint");
+    let files = write_books(&dir, &[BOOK_A, BOOK_B]);
+    let tokenizer_path = std::path::Path::new("tokenizer/tokenizer.json");
+
+    let first = orange_aide::data::token_fingerprint(tokenizer_path, &files).unwrap();
+    let again = orange_aide::data::token_fingerprint(tokenizer_path, &files).unwrap();
+    assert_eq!(first, again);
+
+    std::fs::write(&files[1], format!("{BOOK_B} And one more sentence.")).unwrap();
+
+    let changed = orange_aide::data::token_fingerprint(tokenizer_path, &files).unwrap();
+    assert_ne!(first, changed);
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
+
+#[test]
+fn load_or_tokenize_builds_then_reuses_then_refreshes_the_cache() {
+    let dir = make_temp_dir("load_or_tokenize");
+    let files = write_books(&dir, &[BOOK_A, BOOK_B]);
+    let cache = dir.join("cache").join("tokens.bin");
+    let tokenizer = orange_aide::data::load_tokenizer().unwrap();
+    let tokenizer_path = std::path::Path::new("tokenizer/tokenizer.json");
+
+    let first = orange_aide::data::load_or_tokenize(
+        &tokenizer, tokenizer_path, &files, &cache, 1_000_000,
+    )
+    .unwrap();
+
+    assert!(cache.is_file());
+    assert_eq!(
+        first,
+        orange_aide::data::tokenize_files(&tokenizer, &files, 1_000_000).unwrap()
+    );
+
+    let second = orange_aide::data::load_or_tokenize(
+        &tokenizer, tokenizer_path, &files, &cache, 1_000_000,
+    )
+    .unwrap();
+    assert_eq!(first, second);
+
+    // Changing a book must not return the stale cache.
+    std::fs::write(&files[0], format!("{BOOK_A} Another sentence appears here.")).unwrap();
+
+    let third = orange_aide::data::load_or_tokenize(
+        &tokenizer, tokenizer_path, &files, &cache, 1_000_000,
+    )
+    .unwrap();
+    assert_ne!(first, third);
+    assert_eq!(
+        third,
+        orange_aide::data::tokenize_files(&tokenizer, &files, 1_000_000).unwrap()
+    );
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
+
+#[test]
+fn files_sampled_for_the_tokenizer_respect_the_limit_and_spread_out() {
+    let dir = make_temp_dir("sample_files");
+    let texts: Vec<String> = (0..100).map(|_| "x".repeat(1000)).collect();
+    let refs: Vec<&str> = texts.iter().map(String::as_str).collect();
+    let files = write_books(&dir, &refs);
+
+    let everything = orange_aide::data::sample_files_up_to_bytes(&files, 1_000_000).unwrap();
+    assert_eq!(everything, files);
+
+    let sample = orange_aide::data::sample_files_up_to_bytes(&files, 10_000).unwrap();
+
+    assert!(!sample.is_empty());
+    assert!(sample.len() <= 10);
+    assert_eq!(sample[0], files[0]);
+
+    let last_index = files.iter().position(|f| f == sample.last().unwrap()).unwrap();
+    assert!(last_index >= 80, "sample is bunched at the start: {last_index}");
+
+    let mut sorted = sample.clone();
+    sorted.sort();
+    assert_eq!(sample, sorted);
+
+    let none: Vec<std::path::PathBuf> = Vec::new();
+    assert!(orange_aide::data::sample_files_up_to_bytes(&none, 100).is_err());
+
+    std::fs::remove_dir_all(&dir).unwrap();
+}
 
 
 

@@ -1,7 +1,6 @@
-
 use orange_aide::{config, data, generate, model, train};
 
-use anyhow::{bail, Result};
+use anyhow::{Result, bail};
 use candle_core::{DType, Device};
 use candle_nn::{AdamW, VarBuilder, VarMap};
 use std::env;
@@ -68,8 +67,7 @@ fn create_model(
     device: &Device,
     varmap: &VarMap,
 ) -> Result<OrangeAideModel> {
-    let var_builder: VarBuilder =
-        VarBuilder::from_varmap(varmap, DType::F32, device);
+    let var_builder: VarBuilder = VarBuilder::from_varmap(varmap, DType::F32, device);
 
     let model: OrangeAideModel = OrangeAideModel::new(
         vocab_size,
@@ -93,25 +91,38 @@ fn train_model(fresh: bool) -> Result<()> {
     println!("OrangeAide training");
     println!(
         "Device: {}",
-        if device.is_cuda() {
-            "CUDA GPU"
-        } else {
-            "CPU"
-        }
+        if device.is_cuda() { "CUDA GPU" } else { "CPU" }
     );
 
-    let corpus_dir: &Path = Path::new("data");
-    let corpus: String = data::load_directory(corpus_dir)?;
+        let files: Vec<std::path::PathBuf> = data::list_text_files(Path::new("data"))?;
 
-    if corpus.trim().is_empty() {
-        bail!("The training corpus is empty.");
+    if files.is_empty() {
+        bail!("No .txt files found in the data folder.");
     }
 
+    println!("Books found: {}", files.len());
+
     let tokenizer = data::load_tokenizer()?;
-    let token_ids: Vec<u32> = data::tokenize_text(&tokenizer, &corpus)?;
+
+    // Books are read and tokenized a few at a time and the result is cached
+    // in tokens/tokens.bin, so the whole text is never held in memory and
+    // later runs start almost instantly.
+    let token_ids: Vec<u32> = data::load_or_tokenize(
+        &tokenizer,
+        Path::new("tokenizer/tokenizer.json"),
+        &files,
+        Path::new("tokens/tokens.bin"),
+        16_000_000,
+    )?;
+
+    let total_tokens: usize = token_ids.len();
 
     let (training_tokens, validation_tokens) =
-        data::split_tokens(&token_ids, 0.2)?;
+        data::split_tokens_interleaved(&token_ids, 20_000, 10)?;
+
+    // Free the original copy; only the two parts are needed from here on.
+    drop(token_ids);
+
 
     let minimum_tokens: usize = config.sequence_length + config.batch_size;
 
@@ -134,11 +145,9 @@ fn train_model(fresh: bool) -> Result<()> {
     let vocab_size: usize = tokenizer.get_vocab_size(true);
     let mut varmap: VarMap = VarMap::new();
 
-    let model: OrangeAideModel =
-        create_model(&config, vocab_size, &device, &varmap)?;
+    let model: OrangeAideModel = create_model(&config, vocab_size, &device, &varmap)?;
 
-    let checkpoint_path: &Path =
-        Path::new("checkpoints/orange_aide.safetensors");
+    let checkpoint_path: &Path = Path::new("checkpoints/orange_aide.safetensors");
 
     if !fresh && checkpoint_path.exists() {
         println!("Loading existing checkpoint...");
@@ -148,11 +157,10 @@ fn train_model(fresh: bool) -> Result<()> {
         println!("Starting with fresh GPT-style initialized weights.");
     }
 
-    let mut optimizer: AdamW =
-        AdamW::new_lr(varmap.all_vars(), config.learning_rate)?;
+    let mut optimizer: AdamW = train::create_optimizer(varmap.all_vars(), config.learning_rate)?;
 
     println!("Vocabulary size: {vocab_size}");
-    println!("Total tokens: {}", token_ids.len());
+    println!("Total tokens: {}", total_tokens);
     println!("Training tokens: {}", training_tokens.len());
     println!("Validation tokens: {}", validation_tokens.len());
     println!("Training steps: {}", config.training_steps);
@@ -161,14 +169,11 @@ fn train_model(fresh: bool) -> Result<()> {
 
     std::fs::create_dir_all("checkpoints")?;
 
-    let best_checkpoint: &Path =
-        Path::new("checkpoints/orange_aide_best.safetensors");
+    let best_checkpoint: &Path = Path::new("checkpoints/orange_aide_best.safetensors");
 
-    let latest_checkpoint: &Path =
-        Path::new("checkpoints/orange_aide_latest.safetensors");
+    let latest_checkpoint: &Path = Path::new("checkpoints/orange_aide_latest.safetensors");
 
-    let previous_checkpoint: &Path =
-        Path::new("checkpoints/orange_aide_previous.safetensors");
+    let previous_checkpoint: &Path = Path::new("checkpoints/orange_aide_previous.safetensors");
 
     // Do not reuse a best checkpoint left over from an earlier run.
     if best_checkpoint.exists() {
@@ -176,9 +181,9 @@ fn train_model(fresh: bool) -> Result<()> {
     }
 
     let monitor: train::MonitorConfig = train::MonitorConfig {
-        eval_interval: 100,
-        checkpoint_interval: 500,
-        patience: 10,
+        eval_interval: 1_00,
+        checkpoint_interval: 1_000,
+        patience: 5,
         best_checkpoint,
         latest_checkpoint,
     };
@@ -190,12 +195,11 @@ fn train_model(fresh: bool) -> Result<()> {
     // - Third consecutive miss: reduce LR by 50%, then reset the counter.
     // - A new best validation loss resets the miss counter.
     // - Never reduce below 10% of the base learning rate.
-    let schedule: train::LearningRateSchedule =
-        train::LearningRateSchedule {
-            base_lr: config.learning_rate,
-            warmup_steps: 100.min(config.training_steps),
-            min_lr_fraction: 0.1,
-        };
+    let schedule: train::LearningRateSchedule = train::LearningRateSchedule {
+        base_lr: config.learning_rate,
+        warmup_steps: 100.min(config.training_steps),
+        min_lr_fraction: 0.1,
+    };
 
     let seed: u64 = std::time::SystemTime::now()
         .duration_since(std::time::UNIX_EPOCH)
@@ -258,8 +262,7 @@ fn generate_text(prompt: &str, greedy: bool) -> Result<()> {
     let config: TrainingConfig = TrainingConfig::default();
     let device: Device = train::best_device()?;
 
-    let checkpoint_path: &Path =
-        Path::new("checkpoints/orange_aide.safetensors");
+    let checkpoint_path: &Path = Path::new("checkpoints/orange_aide.safetensors");
 
     if !checkpoint_path.exists() {
         bail!(
@@ -273,13 +276,11 @@ fn generate_text(prompt: &str, greedy: bool) -> Result<()> {
     let vocab_size: usize = tokenizer.get_vocab_size(true);
     let mut varmap: VarMap = VarMap::new();
 
-    let model: OrangeAideModel =
-        create_model(&config, vocab_size, &device, &varmap)?;
+    let model: OrangeAideModel = create_model(&config, vocab_size, &device, &varmap)?;
 
     train::load_checkpoint(&mut varmap, checkpoint_path)?;
 
-    let prompt_ids: Vec<u32> =
-        data::tokenize_text(&tokenizer, prompt)?;
+    let prompt_ids: Vec<u32> = data::tokenize_text(&tokenizer, prompt)?;
 
     if prompt_ids.is_empty() {
         bail!("The prompt produced no tokens.");
@@ -297,32 +298,37 @@ fn generate_text(prompt: &str, greedy: bool) -> Result<()> {
     let generated_ids: Vec<u32> = if greedy {
         println!("Generation mode: greedy");
 
-        generate::generate_greedy(
-            &model,
-            &prompt_ids,
-            100,
-            &device,
-        )?
+        generate::generate_greedy(&model, &prompt_ids, 100, &device)?
     } else {
-        println!("Generation mode: sampled (temperature 0.8, top-k 40)");
-
+        // Repeat penalty: raise presence_penalty (try 1.0 to 2.0) if the text
+        // still loops; lower it (try 0.2) if the grammar starts to suffer.
         let temperature: f32 = 0.8;
         let top_k: usize = 40;
+        let presence_penalty: f32 = 0.5;
+        let penalty_window: usize = 32;
+
+        println!(
+            "Generation mode: sampled (temperature {temperature}, top-k {top_k}, \
+             repeat penalty {presence_penalty} over the last {penalty_window} tokens)"
+        );
 
         let seed: u64 = std::time::SystemTime::now()
             .duration_since(std::time::UNIX_EPOCH)
             .map(|elapsed| elapsed.as_nanos() as u64)
             .unwrap_or(1);
 
-        generate::generate_sampled(
+                generate::generate_sampled_penalized(
             &model,
             &prompt_ids,
             100,
             temperature,
             top_k,
+            presence_penalty,
+            penalty_window,
             seed,
             &device,
         )?
+    
     };
 
     let output: String = tokenizer

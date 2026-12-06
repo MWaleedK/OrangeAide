@@ -23,10 +23,10 @@ impl Default for TrainingConfig {
             num_layers: 4,
 
             learning_rate: 0.001,
-            training_steps: 50000,
-            batch_size: 64,
+            training_steps: 20_000,
+            batch_size: 32,
 
-            layer_norm_eps: 1e-5,
+            layer_norm_eps: 1e-6,
         }
     }
 }

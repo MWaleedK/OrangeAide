@@ -1,4 +1,3 @@
-
 use anyhow::Result;
 use candle_core::{Device, Tensor};
 use candle_nn::{AdamW, Optimizer, VarMap};
@@ -36,8 +35,7 @@ pub fn cross_entropy_loss(logits: &Tensor, targets: &Tensor) -> Result<Tensor> {
     let logits_flat: Tensor = logits.reshape((batch_size * sequence_length, vocab_size))?;
     let targets_flat: Tensor = targets.reshape(batch_size * sequence_length)?;
 
-    let log_probs: Tensor =
-        candle_nn::ops::log_softmax(&logits_flat, candle_core::D::Minus1)?;
+    let log_probs: Tensor = candle_nn::ops::log_softmax(&logits_flat, candle_core::D::Minus1)?;
 
     let target_log_probs: Tensor = log_probs
         .gather(&targets_flat.unsqueeze(1)?, 1)?
@@ -155,9 +153,7 @@ pub fn train_corpus(
 
             input_sequences.push(token_ids[start..start + sequence_length].to_vec());
 
-            target_sequences.push(
-                token_ids[start + 1..start + sequence_length + 1].to_vec(),
-            );
+            target_sequences.push(token_ids[start + 1..start + sequence_length + 1].to_vec());
         }
 
         let (inputs, targets) =
@@ -205,32 +201,28 @@ pub fn validation_window_starts(token_count: usize, sequence_length: usize) -> V
         .collect()
 }
 
-pub fn evaluate_loss(
+pub const MAX_VALIDATION_WINDOWS: usize = 2_000;
+
+/// At most `max_count` items from `starts`, spread evenly across the whole
+/// list (first item included). Returns everything when it already fits.
+pub fn evenly_spaced_subset(starts: &[usize], max_count: usize) -> Vec<usize> {
+    if starts.len() <= max_count {
+        return starts.to_vec();
+    }
+
+    (0..max_count)
+        .map(|index| starts[index * starts.len() / max_count])
+        .collect()
+}
+
+pub fn evaluate_loss_on_starts(
     model: &OrangeAideModel,
     token_ids: &[u32],
+    window_starts: &[usize],
     sequence_length: usize,
     batch_size: usize,
     device: &Device,
 ) -> Result<f32> {
-    if token_ids.is_empty() {
-        anyhow::bail!("Validation token IDs cannot be empty");
-    }
-
-    if sequence_length == 0 {
-        anyhow::bail!("Sequence length cannot be zero");
-    }
-
-    if batch_size == 0 {
-        anyhow::bail!("Batch size cannot be zero");
-    }
-
-    if token_ids.len() <= sequence_length {
-        anyhow::bail!("Validation corpus must contain more tokens than the sequence length");
-    }
-
-    let window_starts: Vec<usize> =
-        validation_window_starts(token_ids.len(), sequence_length);
-
     let mut total_loss: f64 = 0.0;
     let mut total_sequences: usize = 0;
 
@@ -243,9 +235,7 @@ pub fn evaluate_loss(
         for &index in batch_starts {
             inputs.push(token_ids[index..index + sequence_length].to_vec());
 
-            targets.push(
-                token_ids[index + 1..index + sequence_length + 1].to_vec(),
-            );
+            targets.push(token_ids[index + 1..index + sequence_length + 1].to_vec());
         }
 
         let (input_tensor, target_tensor) =
@@ -269,6 +259,84 @@ pub fn evaluate_loss(
     }
 
     Ok((total_loss / total_sequences as f64) as f32)
+}
+
+fn check_validation_inputs(
+    token_ids: &[u32],
+    sequence_length: usize,
+    batch_size: usize,
+) -> Result<()> {
+    if token_ids.is_empty() {
+        anyhow::bail!("Validation token IDs cannot be empty");
+    }
+
+    if sequence_length == 0 {
+        anyhow::bail!("Sequence length cannot be zero");
+    }
+
+    if batch_size == 0 {
+        anyhow::bail!("Batch size cannot be zero");
+    }
+
+    if token_ids.len() <= sequence_length {
+        anyhow::bail!("Validation corpus must contain more tokens than the sequence length");
+    }
+
+    Ok(())
+}
+
+/// Validation loss over every non-overlapping window.
+pub fn evaluate_loss(
+    model: &OrangeAideModel,
+    token_ids: &[u32],
+    sequence_length: usize,
+    batch_size: usize,
+    device: &Device,
+) -> Result<f32> {
+    check_validation_inputs(token_ids, sequence_length, batch_size)?;
+
+    let window_starts: Vec<usize> = validation_window_starts(token_ids.len(), sequence_length);
+
+    evaluate_loss_on_starts(
+        model,
+        token_ids,
+        &window_starts,
+        sequence_length,
+        batch_size,
+        device,
+    )
+}
+
+/// Validation loss over at most `max_windows` windows spread evenly across
+/// the validation data. With a huge validation set this costs a fixed
+/// amount of time instead of growing with the data, and the numbers stay
+/// comparable from one check to the next.
+pub fn evaluate_loss_capped(
+    model: &OrangeAideModel,
+    token_ids: &[u32],
+    sequence_length: usize,
+    batch_size: usize,
+    max_windows: usize,
+    device: &Device,
+) -> Result<f32> {
+    if max_windows == 0 {
+        anyhow::bail!("Maximum number of validation windows cannot be zero");
+    }
+
+    check_validation_inputs(token_ids, sequence_length, batch_size)?;
+
+    let all_starts: Vec<usize> = validation_window_starts(token_ids.len(), sequence_length);
+
+    let window_starts: Vec<usize> = evenly_spaced_subset(&all_starts, max_windows);
+
+    evaluate_loss_on_starts(
+        model,
+        token_ids,
+        &window_starts,
+        sequence_length,
+        batch_size,
+        device,
+    )
 }
 
 /// True when step_number is a multiple of interval.
@@ -390,10 +458,7 @@ impl LearningRateSchedule {
             / decay_steps as f64)
             .clamp(0.0, 1.0);
 
-        min_lr
-            + 0.5
-                * (self.base_lr - min_lr)
-                * (1.0 + (std::f64::consts::PI * progress).cos())
+        min_lr + 0.5 * (self.base_lr - min_lr) * (1.0 + (std::f64::consts::PI * progress).cos())
     }
 }
 
@@ -433,8 +498,7 @@ fn xorshift64(state: &mut u64) -> u64 {
 
 /// Turns a seed into a well-mixed, non-zero random state.
 pub fn rng_state_from_seed(seed: u64) -> u64 {
-    let mut state: u64 =
-        seed.wrapping_mul(0x9E37_79B9_7F4A_7C15) ^ 0xA5A5_1234_9876_FEDC;
+    let mut state: u64 = seed.wrapping_mul(0x9E37_79B9_7F4A_7C15) ^ 0xA5A5_1234_9876_FEDC;
 
     if state == 0 {
         state = 0xA5A5_1234_9876_FEDC;
@@ -448,11 +512,7 @@ pub fn rng_state_from_seed(seed: u64) -> u64 {
 }
 
 /// Samples window starts from `0..max_start`.
-pub fn sample_window_starts(
-    rng_state: &mut u64,
-    max_start: usize,
-    count: usize,
-) -> Vec<usize> {
+pub fn sample_window_starts(rng_state: &mut u64, max_start: usize, count: usize) -> Vec<usize> {
     (0..count)
         .map(|_| (xorshift64(rng_state) as usize) % max_start)
         .collect()
@@ -535,11 +595,12 @@ pub fn train_corpus_with_schedule(
 
     let max_start: usize = training_tokens.len() - sequence_length;
 
-    let starting_validation_loss: f32 = evaluate_loss(
+    let starting_validation_loss: f32 = evaluate_loss_capped(
         model,
         validation_tokens,
         sequence_length,
         batch_size,
+        MAX_VALIDATION_WINDOWS,
         device,
     )?;
 
@@ -568,9 +629,7 @@ pub fn train_corpus_with_schedule(
             anyhow::bail!("Base learning rate must be finite and positive");
         }
 
-        if !s.min_lr_fraction.is_finite()
-            || !(0.0..=1.0).contains(&s.min_lr_fraction)
-        {
+        if !s.min_lr_fraction.is_finite() || !(0.0..=1.0).contains(&s.min_lr_fraction) {
             anyhow::bail!("Minimum learning-rate fraction must be between 0.0 and 1.0");
         }
     }
@@ -603,20 +662,15 @@ pub fn train_corpus_with_schedule(
             }
         }
 
-        let starts: Vec<usize> =
-            sample_window_starts(&mut rng_state, max_start, batch_size);
+        let starts: Vec<usize> = sample_window_starts(&mut rng_state, max_start, batch_size);
 
         let mut input_sequences: Vec<Vec<u32>> = Vec::with_capacity(batch_size);
         let mut target_sequences: Vec<Vec<u32>> = Vec::with_capacity(batch_size);
 
         for start in starts {
-            input_sequences.push(
-                training_tokens[start..start + sequence_length].to_vec(),
-            );
+            input_sequences.push(training_tokens[start..start + sequence_length].to_vec());
 
-            target_sequences.push(
-                training_tokens[start + 1..start + sequence_length + 1].to_vec(),
-            );
+            target_sequences.push(training_tokens[start + 1..start + sequence_length + 1].to_vec());
         }
 
         let (inputs, targets) =
@@ -637,11 +691,12 @@ pub fn train_corpus_with_schedule(
         interval_steps += 1;
 
         if is_interval_step(step_number, monitor.eval_interval) {
-            let validation_loss: f32 = evaluate_loss(
+            let validation_loss: f32 = evaluate_loss_capped(
                 model,
                 validation_tokens,
                 sequence_length,
                 batch_size,
+                MAX_VALIDATION_WINDOWS,
                 device,
             )?;
 
@@ -721,11 +776,7 @@ pub fn train_corpus_with_schedule(
 /// Biases are zero; layer-normalization parameters are left unchanged.
 ///
 /// Call only on a fresh model, never after loading a checkpoint.
-pub fn apply_gpt_init(
-    varmap: &VarMap,
-    num_layers: usize,
-    device: &Device,
-) -> Result<()> {
+pub fn apply_gpt_init(varmap: &VarMap, num_layers: usize, device: &Device) -> Result<()> {
     if num_layers == 0 {
         anyhow::bail!("Number of layers cannot be zero");
     }
@@ -762,4 +813,19 @@ pub fn apply_gpt_init(
     }
 
     Ok(())
+}
+
+/// Creates the AdamW optimizer with GPT-style settings: beta2 of 0.95
+/// (reacts faster to recent gradients than candle's default 0.999) and a
+/// weight decay of 0.1 (a gentle pull that keeps weights from growing).
+pub fn create_optimizer(vars: Vec<candle_core::Var>, learning_rate: f64) -> Result<AdamW> {
+    let params: candle_nn::ParamsAdamW = candle_nn::ParamsAdamW {
+        lr: learning_rate,
+        beta1: 0.9,
+        beta2: 0.95,
+        eps: 1e-8,
+        weight_decay: 0.1,
+    };
+
+    Ok(AdamW::new(vars, params)?)
 }
